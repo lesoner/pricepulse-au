@@ -12,10 +12,13 @@ import { Header } from './components/Header';
 import { useDeals, useProductHistory, useTheme } from './hooks/useDeals';
 import './styles/app.css';
 
+const PAGE_SIZE = 48;
+
 export default function App() {
   const { feed, loading, error, reload } = useDeals();
   const { theme, toggleTheme } = useTheme();
   const [filters, setFilters] = useState<FilterState>(DEFAULT_FILTER_STATE);
+  const [visibleCount, setVisibleCount] = useState<number>(PAGE_SIZE);
   const [selectedDeal, setSelectedDeal] = useState<DealItem | null>(null);
 
   const { history, loading: historyLoading } = useProductHistory(
@@ -27,6 +30,16 @@ export default function App() {
     return filterAndSortDeals(feed.deals, filters);
   }, [feed, filters]);
 
+  const visibleDeals = useMemo(
+    () => filteredDeals.slice(0, visibleCount),
+    [filteredDeals, visibleCount]
+  );
+
+  const handleFiltersChange = (next: FilterState) => {
+    setFilters(next);
+    setVisibleCount(PAGE_SIZE);
+  };
+
   return (
     <div className="app-shell">
       <Header
@@ -37,7 +50,7 @@ export default function App() {
       />
 
       <main className="app-main">
-        <FilterBar filters={filters} onChange={setFilters} />
+        <FilterBar filters={filters} onChange={handleFiltersChange} />
 
         {loading && (
           <div className="feed-state" role="status">
@@ -60,7 +73,7 @@ export default function App() {
             <button
               type="button"
               className="reset-btn"
-              onClick={() => setFilters(DEFAULT_FILTER_STATE)}
+              onClick={() => handleFiltersChange(DEFAULT_FILTER_STATE)}
             >
               Reset filters
             </button>
@@ -68,15 +81,32 @@ export default function App() {
         )}
 
         {!loading && !error && filteredDeals.length > 0 && (
-          <section className="deals-grid" aria-label="Discounted electronics">
-            {filteredDeals.map((deal) => (
-              <DealCard
-                key={deal.id}
-                deal={deal}
-                onSelect={setSelectedDeal}
-              />
-            ))}
-          </section>
+          <>
+            <section className="deals-grid" aria-label="Discounted electronics">
+              {visibleDeals.map((deal) => (
+                <DealCard
+                  key={deal.id}
+                  deal={deal}
+                  onSelect={setSelectedDeal}
+                />
+              ))}
+            </section>
+
+            {visibleCount < filteredDeals.length && (
+              <div className="pagination-bar">
+                <p className="pagination-status">
+                  Showing {visibleCount} of {filteredDeals.length} deals
+                </p>
+                <button
+                  type="button"
+                  className="load-more-btn"
+                  onClick={() => setVisibleCount((count) => count + PAGE_SIZE)}
+                >
+                  Load more deals
+                </button>
+              </div>
+            )}
+          </>
         )}
       </main>
 

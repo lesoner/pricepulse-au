@@ -12,6 +12,8 @@ import {
   type StoreOffer,
 } from '../../shared/types.js';
 import { AmazonAuAdapter } from './adapters/amazon.js';
+import { BigWAdapter } from './adapters/bigw.js';
+import { CentreComAdapter } from './adapters/centrecom.js';
 import { GoodGuysAdapter } from './adapters/goodguys.js';
 import { HarveyNormanAdapter } from './adapters/harveynorman.js';
 import { JbHiFiAdapter } from './adapters/jbhifi.js';
@@ -27,6 +29,7 @@ const DEFAULT_OUT_DIR = path.resolve(__dirname, '../../web/public/data');
 interface CliOptions {
   categories: CategoryId[];
   maxPerCategory: number;
+  maxAmazon: number;
   outDir: string;
   skipAmazon: boolean;
 }
@@ -34,7 +37,8 @@ interface CliOptions {
 function parseCliArgs(argv: string[]): CliOptions {
   const validCategories = new Set<string>(CATEGORIES.map((c) => c.id));
   let categories: CategoryId[] = CATEGORIES.map((c) => c.id);
-  let maxPerCategory = 25;
+  let maxPerCategory = 150;
+  let maxAmazon = 30;
   let outDir = DEFAULT_OUT_DIR;
   let skipAmazon = false;
 
@@ -43,6 +47,11 @@ function parseCliArgs(argv: string[]): CliOptions {
       const parsed = Number(arg.slice('--max-per-category='.length));
       if (Number.isFinite(parsed) && parsed > 0) {
         maxPerCategory = Math.floor(parsed);
+      }
+    } else if (arg.startsWith('--max-amazon=')) {
+      const parsed = Number(arg.slice('--max-amazon='.length));
+      if (Number.isFinite(parsed) && parsed >= 0) {
+        maxAmazon = Math.floor(parsed);
       }
     } else if (arg.startsWith('--categories=')) {
       const requested = arg
@@ -60,7 +69,7 @@ function parseCliArgs(argv: string[]): CliOptions {
     }
   }
 
-  return { categories, maxPerCategory, outDir, skipAmazon };
+  return { categories, maxPerCategory, maxAmazon, outDir, skipAmazon };
 }
 
 async function runWithConcurrency<T, R>(
@@ -127,6 +136,8 @@ export async function runCollector(opts: CliOptions): Promise<DealsFeed> {
   const jbAdapter = new JbHiFiAdapter();
   const goodGuysAdapter = new GoodGuysAdapter();
   const officeworksAdapter = new OfficeworksAdapter();
+  const bigWAdapter = new BigWAdapter();
+  const centreComAdapter = new CentreComAdapter();
   const amazonAdapter = new AmazonAuAdapter();
   const harveyNormanAdapter = new HarveyNormanAdapter();
 
@@ -134,6 +145,8 @@ export async function runCollector(opts: CliOptions): Promise<DealsFeed> {
     jbhifi: { ok: false, mode: 'error', itemCount: 0 },
     goodguys: { ok: false, mode: 'error', itemCount: 0 },
     officeworks: { ok: false, mode: 'error', itemCount: 0 },
+    bigw: { ok: false, mode: 'error', itemCount: 0 },
+    centrecom: { ok: false, mode: 'error', itemCount: 0 },
     amazon: { ok: false, mode: 'fallback', itemCount: 0 },
     harveynorman: {
       ok: true,
@@ -198,6 +211,8 @@ export async function runCollector(opts: CliOptions): Promise<DealsFeed> {
   const fastCompareAdapters: RetailerAdapter[] = [
     spineAdapter.id === 'jbhifi' ? goodGuysAdapter : jbAdapter,
     officeworksAdapter,
+    bigWAdapter,
+    centreComAdapter,
   ];
 
   const offersByProductId = new Map<string, StoreOffer[]>();
@@ -207,10 +222,10 @@ export async function runCollector(opts: CliOptions): Promise<DealsFeed> {
     ]);
   }
 
-  // Run fast Algolia comparison adapters with bounded concurrency
+  // Run fast JSON API comparison adapters with bounded concurrency
   for (const adapter of fastCompareAdapters) {
     let matchedCount = 0;
-    await runWithConcurrency(products, 5, async (product) => {
+    await runWithConcurrency(products, 10, async (product) => {
       try {
         const offer = await adapter.findMatch(product);
         if (!offer.isSearchFallback && offer.price !== null) {
@@ -228,13 +243,15 @@ export async function runCollector(opts: CliOptions): Promise<DealsFeed> {
     };
   }
 
-  // Run Amazon AU sequentially (polite pacing + built-in CAPTCHA circuit breaker)
+  // Run Amazon AU sequentially (polite pacing + built-in CAPTCHA circuit breaker + per-run cap)
   let amazonMatched = 0;
+  let amazonAttempted = 0;
   for (const product of products) {
-    if (opts.skipAmazon) {
+    if (opts.skipAmazon || amazonAttempted >= opts.maxAmazon) {
       offersByProductId.get(product.id)!.push(makeFallbackOffer(amazonAdapter, product, nowIso));
       continue;
     }
+    amazonAttempted++;
     try {
       const offer = await amazonAdapter.findMatch(product);
       if (!offer.isSearchFallback && offer.price !== null) {

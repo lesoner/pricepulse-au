@@ -29,6 +29,8 @@ export type RetailerId =
   | 'jbhifi'
   | 'goodguys'
   | 'officeworks'
+  | 'bigw'
+  | 'centrecom'
   | 'amazon'
   | 'harveynorman';
 
@@ -36,6 +38,8 @@ export const RETAILERS: ReadonlyArray<{ id: RetailerId; label: string; color: st
   { id: 'jbhifi', label: 'JB Hi-Fi', color: '#FACC15' },
   { id: 'goodguys', label: 'The Good Guys', color: '#38BDF8' },
   { id: 'officeworks', label: 'Officeworks', color: '#60A5FA' },
+  { id: 'bigw', label: 'Big W', color: '#22D3EE' },
+  { id: 'centrecom', label: 'Centre Com', color: '#F472B6' },
   { id: 'amazon', label: 'Amazon AU', color: '#FB923C' },
   { id: 'harveynorman', label: 'Harvey Norman', color: '#A78BFA' },
 ] as const;

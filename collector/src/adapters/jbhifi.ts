@@ -15,8 +15,8 @@ const ALGOLIA_API_KEY = '1d989f0839a992bbece9099e1b091f07';
 const BASE_FILTER =
   'price > 0 AND product_published = 1 AND availability.displayProduct = 1 AND isMarketplace = 0';
 
-const DEFAULT_MAX_PER_CATEGORY = 35;
-const MAX_PAGES_PER_CATEGORY = 5;
+const DEFAULT_MAX_PER_CATEGORY = 150;
+const MAX_PAGES_PER_CATEGORY = 10;
 const MAX_COMPARISON_HITS = 8;
 const DEFAULT_TIMEOUT_MS = 10_000;
 
