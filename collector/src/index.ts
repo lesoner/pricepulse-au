@@ -208,11 +208,11 @@ export async function runCollector(opts: CliOptions): Promise<DealsFeed> {
   const products = Array.from(byId.values());
 
   // Step 3: Cross-store price comparison
-  const fastCompareAdapters: RetailerAdapter[] = [
-    spineAdapter.id === 'jbhifi' ? goodGuysAdapter : jbAdapter,
-    officeworksAdapter,
-    bigWAdapter,
-    centreComAdapter,
+  const fastCompareConfigs: Array<{ adapter: RetailerAdapter; concurrency: number; timeoutMs: number; budgetMs: number }> = [
+    { adapter: spineAdapter.id === 'jbhifi' ? goodGuysAdapter : jbAdapter, concurrency: 15, timeoutMs: 5000, budgetMs: 180_000 },
+    { adapter: officeworksAdapter, concurrency: 15, timeoutMs: 5000, budgetMs: 180_000 },
+    { adapter: bigWAdapter, concurrency: 10, timeoutMs: 4000, budgetMs: 180_000 },
+    { adapter: centreComAdapter, concurrency: 10, timeoutMs: 4000, budgetMs: 180_000 },
   ];
 
   const offersByProductId = new Map<string, StoreOffer[]>();
@@ -222,26 +222,44 @@ export async function runCollector(opts: CliOptions): Promise<DealsFeed> {
     ]);
   }
 
-  // Run fast JSON API comparison adapters with bounded concurrency
-  for (const adapter of fastCompareAdapters) {
-    let matchedCount = 0;
-    await runWithConcurrency(products, 10, async (product) => {
-      try {
-        const offer = await adapter.findMatch(product);
-        if (!offer.isSearchFallback && offer.price !== null) {
-          matchedCount++;
+  console.log(`[PricePulse] Spine (${spineAdapter.id}) ready: ${products.length} deals. Comparing across 4 live JSON retailers in parallel...`);
+
+  // Run all 4 fast JSON API comparison adapters concurrently with per-adapter time budget
+  await Promise.all(
+    fastCompareConfigs.map(async ({ adapter, concurrency, timeoutMs, budgetMs }) => {
+      const adapterStart = Date.now();
+      let matchedCount = 0;
+      let budgetExceeded = false;
+
+      await runWithConcurrency(products, concurrency, async (product) => {
+        if (Date.now() - adapterStart > budgetMs) {
+          budgetExceeded = true;
+          offersByProductId.get(product.id)!.push(makeFallbackOffer(adapter, product, nowIso));
+          return;
         }
-        offersByProductId.get(product.id)!.push(offer);
-      } catch {
-        offersByProductId.get(product.id)!.push(makeFallbackOffer(adapter, product, nowIso));
-      }
-    });
-    retailerStatus[adapter.id] = {
-      ok: true,
-      mode: matchedCount > 0 ? 'live' : 'fallback',
-      itemCount: matchedCount,
-    };
-  }
+        try {
+          const offer = await adapter.findMatch(product, { timeoutMs });
+          if (!offer.isSearchFallback && offer.price !== null) {
+            matchedCount++;
+          }
+          offersByProductId.get(product.id)!.push(offer);
+        } catch {
+          offersByProductId.get(product.id)!.push(makeFallbackOffer(adapter, product, nowIso));
+        }
+      });
+
+      const sec = ((Date.now() - adapterStart) / 1000).toFixed(1);
+      console.log(
+        `[PricePulse] ${adapter.id}: ${matchedCount}/${products.length} matched in ${sec}s${budgetExceeded ? ' (time budget reached, remainder fallback)' : ''}`
+      );
+      retailerStatus[adapter.id] = {
+        ok: true,
+        mode: matchedCount > 0 ? 'live' : 'fallback',
+        itemCount: matchedCount,
+        ...(budgetExceeded ? { message: 'Partial live comparison (time budget cap)' } : {}),
+      };
+    })
+  );
 
   // Run Amazon AU sequentially (polite pacing + built-in CAPTCHA circuit breaker + per-run cap)
   let amazonMatched = 0;
