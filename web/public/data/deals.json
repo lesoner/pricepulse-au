@@ -1,0 +1,3513 @@
+{
+  "generatedAt": "2026-11-27T22:03:21.520Z",
+  "spineRetailer": "jbhifi",
+  "retailerStatus": {
+    "jbhifi": {
+      "ok": true,
+      "mode": "live",
+      "itemCount": 50
+    },
+    "goodguys": {
+      "ok": true,
+      "mode": "live",
+      "itemCount": 28
+    },
+    "officeworks": {
+      "ok": true,
+      "mode": "live",
+      "itemCount": 23
+    },
+    "amazon": {
+      "ok": true,
+      "mode": "fallback",
+      "itemCount": 0
+    },
+    "harveynorman": {
+      "ok": true,
+      "mode": "fallback",
+      "itemCount": 50,
+      "message": "Pre-filled search link fallback (Imperva challenge)"
+    }
+  },
+  "deals": [
+    {
+      "id": "sennheiser-597879",
+      "title": "Sennheiser Momentum Wireless 4 (Black) Over-Ear ANC Headphones",
+      "brand": "SENNHEISER",
+      "modelCode": null,
+      "category": "headphones",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0024/9803/5810/products/597879-Product-0-I-637956528182648516_d152e2b9-d327-4945-8226-94d39b62e7eb.jpg?v=1660042366",
+      "rrp": 579,
+      "bestPrice": 249,
+      "bestRetailerId": "jbhifi",
+      "savingsDollars": 330,
+      "savingsPercent": 57,
+      "trackedLow": 249,
+      "trackedAvg": 249,
+      "dropVsAvgPercent": 0,
+      "daysOnSale": 1,
+      "firstSeenOnSale": "2026-11-28",
+      "lastUpdated": "2026-11-27T22:03:21.520Z",
+      "offers": [
+        {
+          "retailerId": "jbhifi",
+          "retailerName": "JB Hi-Fi",
+          "price": 249,
+          "wasPrice": 579,
+          "url": "https://www.jbhifi.com.au/products/sennheiser-momentum-wireless-4-black-over-ear-anc-headphones",
+          "isSearchFallback": false,
+          "inStock": true,
+          "lastChecked": "2026-11-27T22:03:21.520Z",
+          "matchConfidence": "spine"
+        },
+        {
+          "retailerId": "amazon",
+          "retailerName": "Amazon AU",
+          "price": null,
+          "url": "https://www.amazon.com.au/s?k=SENNHEISER%20Sennheiser%20Momentum%20Wireless%204%20(Black)%20Over-Ear",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:38.672Z",
+          "matchConfidence": "fallback"
+        },
+        {
+          "retailerId": "harveynorman",
+          "retailerName": "Harvey Norman",
+          "price": null,
+          "url": "https://www.harveynorman.com.au/catalogsearch/result/?q=Sennheiser%20Momentum%20Wireless%204%20(Black)%20Over-Ear%20ANC%20Headphones",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:48.839Z",
+          "matchConfidence": "fallback"
+        },
+        {
+          "retailerId": "officeworks",
+          "retailerName": "Officeworks",
+          "price": null,
+          "url": "https://www.officeworks.com.au/shop/officeworks/search?q=Sennheiser%20Momentum%20Wireless%204%20(Black)%20Over-Ear",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:23.607Z",
+          "matchConfidence": "fallback"
+        },
+        {
+          "retailerId": "goodguys",
+          "retailerName": "The Good Guys",
+          "price": null,
+          "url": "https://www.thegoodguys.com.au/search?q=SENNHEISER%20Sennheiser%20Momentum%20Wireless%204%20(Black)%20Over-Ear%20ANC%20Headphones",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:22.709Z",
+          "matchConfidence": "fallback"
+        }
+      ]
+    },
+    {
+      "id": "garmin-0100286211",
+      "title": "Garmin VivoActive 5 Smart Watch (Ivory/Cream Gold)",
+      "brand": "GARMIN",
+      "modelCode": "010-02862-11",
+      "category": "smartwatches",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0024/9803/5810/products/665845-Product-0-I-638307611405584735.jpg?v=1695164714",
+      "rrp": 499,
+      "bestPrice": 247,
+      "bestRetailerId": "officeworks",
+      "savingsDollars": 252,
+      "savingsPercent": 51,
+      "trackedLow": 247,
+      "trackedAvg": 247,
+      "dropVsAvgPercent": 0,
+      "daysOnSale": 1,
+      "firstSeenOnSale": "2026-11-28",
+      "lastUpdated": "2026-11-27T22:03:21.520Z",
+      "offers": [
+        {
+          "retailerId": "officeworks",
+          "retailerName": "Officeworks",
+          "price": 247,
+          "url": "https://www.officeworks.com.au/shop/officeworks/p/garmin-vivoactive-5-fitness-smartwatch-ivory-gold-garv5cgld",
+          "isSearchFallback": false,
+          "inStock": true,
+          "lastChecked": "2026-11-27T22:03:23.798Z",
+          "matchConfidence": "exact-model"
+        },
+        {
+          "retailerId": "jbhifi",
+          "retailerName": "JB Hi-Fi",
+          "price": 248,
+          "wasPrice": 499,
+          "url": "https://www.jbhifi.com.au/products/garmin-vivoactive-5-smart-watch-ivory-cream-gold",
+          "isSearchFallback": false,
+          "inStock": true,
+          "lastChecked": "2026-11-27T22:03:21.520Z",
+          "matchConfidence": "spine"
+        },
+        {
+          "retailerId": "goodguys",
+          "retailerName": "The Good Guys",
+          "price": 249,
+          "wasPrice": 499,
+          "url": "https://www.thegoodguys.com.au/garmin-vivoactive-5-ivorycream-gold-010-02862-11",
+          "isSearchFallback": false,
+          "inStock": true,
+          "lastChecked": "2026-11-27T22:03:23.127Z",
+          "matchConfidence": "exact-model"
+        },
+        {
+          "retailerId": "amazon",
+          "retailerName": "Amazon AU",
+          "price": null,
+          "url": "https://www.amazon.com.au/s?k=010-02862-11",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:48.838Z",
+          "matchConfidence": "fallback"
+        },
+        {
+          "retailerId": "harveynorman",
+          "retailerName": "Harvey Norman",
+          "price": null,
+          "url": "https://www.harveynorman.com.au/catalogsearch/result/?q=010-02862-11",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:48.839Z",
+          "matchConfidence": "fallback"
+        }
+      ]
+    },
+    {
+      "id": "dell-sds14260bts01maurh",
+      "title": "Dell 14S 14\" WUXGA OLED AI PC Laptop (Intel Core Ultra 5 - 322)[512GB/16GB]",
+      "brand": "DELL",
+      "modelCode": "SDS14260BTS01MAURH",
+      "category": "computers",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/906456-Product-0-I-639209935808535553.jpg?v=1785396846",
+      "rrp": 2799,
+      "bestPrice": 1388,
+      "bestRetailerId": "jbhifi",
+      "savingsDollars": 1411,
+      "savingsPercent": 50,
+      "trackedLow": 1388,
+      "trackedAvg": 1388,
+      "dropVsAvgPercent": 0,
+      "daysOnSale": 1,
+      "firstSeenOnSale": "2026-11-28",
+      "lastUpdated": "2026-11-27T22:03:21.520Z",
+      "offers": [
+        {
+          "retailerId": "jbhifi",
+          "retailerName": "JB Hi-Fi",
+          "price": 1388,
+          "wasPrice": 2799,
+          "url": "https://www.jbhifi.com.au/products/dell-14s-14-wuxga-oled-ai-pc-laptop-intel-core-ultra-5-322512gb-16gb",
+          "isSearchFallback": false,
+          "inStock": true,
+          "lastChecked": "2026-11-27T22:03:21.520Z",
+          "matchConfidence": "spine"
+        },
+        {
+          "retailerId": "goodguys",
+          "retailerName": "The Good Guys",
+          "price": 1599,
+          "wasPrice": 2299,
+          "url": "https://www.thegoodguys.com.au/dell-14s-14-inches-core-ultra-5-16gb-512gb-laptop-sds14260bts01maurh",
+          "isSearchFallback": false,
+          "inStock": true,
+          "lastChecked": "2026-11-27T22:03:22.331Z",
+          "matchConfidence": "exact-model"
+        },
+        {
+          "retailerId": "amazon",
+          "retailerName": "Amazon AU",
+          "price": null,
+          "url": "https://www.amazon.com.au/s?k=SDS14260BTS01MAURH",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:27.454Z",
+          "matchConfidence": "fallback"
+        },
+        {
+          "retailerId": "harveynorman",
+          "retailerName": "Harvey Norman",
+          "price": null,
+          "url": "https://www.harveynorman.com.au/catalogsearch/result/?q=SDS14260BTS01MAURH",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:48.839Z",
+          "matchConfidence": "fallback"
+        },
+        {
+          "retailerId": "officeworks",
+          "retailerName": "Officeworks",
+          "price": null,
+          "url": "https://www.officeworks.com.au/shop/officeworks/search?q=DELL%20SDS14260BTS01MAURH",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:23.403Z",
+          "matchConfidence": "fallback"
+        }
+      ]
+    },
+    {
+      "id": "hp-c3el3paabg",
+      "title": "HP 15-fd0758TU 15.6\" Full HD Laptop (Intel Core i5-1334U)[256GB/8GB]",
+      "brand": "HP",
+      "modelCode": "C3EL3PA#ABG",
+      "category": "computers",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/897360-Product-0-I-639192559806661990.jpg?v=1783659246",
+      "rrp": 1399,
+      "bestPrice": 697,
+      "bestRetailerId": "jbhifi",
+      "savingsDollars": 702,
+      "savingsPercent": 50,
+      "trackedLow": 697,
+      "trackedAvg": 697,
+      "dropVsAvgPercent": 0,
+      "daysOnSale": 1,
+      "firstSeenOnSale": "2026-11-28",
+      "lastUpdated": "2026-11-27T22:03:21.520Z",
+      "offers": [
+        {
+          "retailerId": "jbhifi",
+          "retailerName": "JB Hi-Fi",
+          "price": 697,
+          "wasPrice": 1399,
+          "url": "https://www.jbhifi.com.au/products/hp-15-fd0758tu-15-6-full-hd-laptop-intel-core-i5-1334u256gb-8gb",
+          "isSearchFallback": false,
+          "inStock": true,
+          "lastChecked": "2026-11-27T22:03:21.520Z",
+          "matchConfidence": "spine"
+        },
+        {
+          "retailerId": "amazon",
+          "retailerName": "Amazon AU",
+          "price": null,
+          "url": "https://www.amazon.com.au/s?k=C3EL3PA%23ABG",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:27.962Z",
+          "matchConfidence": "fallback"
+        },
+        {
+          "retailerId": "harveynorman",
+          "retailerName": "Harvey Norman",
+          "price": null,
+          "url": "https://www.harveynorman.com.au/catalogsearch/result/?q=C3EL3PA%23ABG",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:48.839Z",
+          "matchConfidence": "fallback"
+        },
+        {
+          "retailerId": "officeworks",
+          "retailerName": "Officeworks",
+          "price": null,
+          "url": "https://www.officeworks.com.au/shop/officeworks/search?q=HP%20C3EL3PA%23ABG",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:23.409Z",
+          "matchConfidence": "fallback"
+        },
+        {
+          "retailerId": "goodguys",
+          "retailerName": "The Good Guys",
+          "price": null,
+          "url": "https://www.thegoodguys.com.au/search?q=C3EL3PA%23ABG",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:22.340Z",
+          "matchConfidence": "fallback"
+        }
+      ]
+    },
+    {
+      "id": "garmin-0100281010",
+      "title": "Garmin Forerunner® 265 Sports Watch (Black)",
+      "brand": "GARMIN",
+      "modelCode": "010-02810-10",
+      "category": "smartwatches",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/808797-Product-0-I-638790555612860359.jpg?v=1743459011",
+      "rrp": 799,
+      "bestPrice": 397,
+      "bestRetailerId": "jbhifi",
+      "savingsDollars": 402,
+      "savingsPercent": 50,
+      "trackedLow": 397,
+      "trackedAvg": 397,
+      "dropVsAvgPercent": 0,
+      "daysOnSale": 1,
+      "firstSeenOnSale": "2026-11-28",
+      "lastUpdated": "2026-11-27T22:03:21.520Z",
+      "offers": [
+        {
+          "retailerId": "jbhifi",
+          "retailerName": "JB Hi-Fi",
+          "price": 397,
+          "wasPrice": 799,
+          "url": "https://www.jbhifi.com.au/products/garmin-forerunner-265-sports-watch-black",
+          "isSearchFallback": false,
+          "inStock": true,
+          "lastChecked": "2026-11-27T22:03:21.520Z",
+          "matchConfidence": "spine"
+        },
+        {
+          "retailerId": "amazon",
+          "retailerName": "Amazon AU",
+          "price": null,
+          "url": "https://www.amazon.com.au/s?k=010-02810-10",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:47.311Z",
+          "matchConfidence": "fallback"
+        },
+        {
+          "retailerId": "harveynorman",
+          "retailerName": "Harvey Norman",
+          "price": null,
+          "url": "https://www.harveynorman.com.au/catalogsearch/result/?q=010-02810-10",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:48.839Z",
+          "matchConfidence": "fallback"
+        },
+        {
+          "retailerId": "officeworks",
+          "retailerName": "Officeworks",
+          "price": null,
+          "url": "https://www.officeworks.com.au/shop/officeworks/search?q=GARMIN%20010-02810-10",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:23.756Z",
+          "matchConfidence": "fallback"
+        },
+        {
+          "retailerId": "goodguys",
+          "retailerName": "The Good Guys",
+          "price": null,
+          "url": "https://www.thegoodguys.com.au/search?q=010-02810-10",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:23.071Z",
+          "matchConfidence": "fallback"
+        }
+      ]
+    },
+    {
+      "id": "garmin-0100281014",
+      "title": "Garmin Forerunner® 265S Sports Watch (Whitestone)",
+      "brand": "GARMIN",
+      "modelCode": "010-02810-14",
+      "category": "smartwatches",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/808811-Product-0-I-638787344402442424.jpg?v=1743137709",
+      "rrp": 799,
+      "bestPrice": 397,
+      "bestRetailerId": "jbhifi",
+      "savingsDollars": 402,
+      "savingsPercent": 50,
+      "trackedLow": 397,
+      "trackedAvg": 397,
+      "dropVsAvgPercent": 0,
+      "daysOnSale": 1,
+      "firstSeenOnSale": "2026-11-28",
+      "lastUpdated": "2026-11-27T22:03:21.520Z",
+      "offers": [
+        {
+          "retailerId": "jbhifi",
+          "retailerName": "JB Hi-Fi",
+          "price": 397,
+          "wasPrice": 799,
+          "url": "https://www.jbhifi.com.au/products/garmin-forerunner-265s-sports-watch-whitestone",
+          "isSearchFallback": false,
+          "inStock": true,
+          "lastChecked": "2026-11-27T22:03:21.520Z",
+          "matchConfidence": "spine"
+        },
+        {
+          "retailerId": "amazon",
+          "retailerName": "Amazon AU",
+          "price": null,
+          "url": "https://www.amazon.com.au/s?k=010-02810-14",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:48.328Z",
+          "matchConfidence": "fallback"
+        },
+        {
+          "retailerId": "harveynorman",
+          "retailerName": "Harvey Norman",
+          "price": null,
+          "url": "https://www.harveynorman.com.au/catalogsearch/result/?q=010-02810-14",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:48.839Z",
+          "matchConfidence": "fallback"
+        },
+        {
+          "retailerId": "officeworks",
+          "retailerName": "Officeworks",
+          "price": null,
+          "url": "https://www.officeworks.com.au/shop/officeworks/search?q=GARMIN%20010-02810-14",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:23.790Z",
+          "matchConfidence": "fallback"
+        },
+        {
+          "retailerId": "goodguys",
+          "retailerName": "The Good Guys",
+          "price": null,
+          "url": "https://www.thegoodguys.com.au/search?q=010-02810-14",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:23.113Z",
+          "matchConfidence": "fallback"
+        }
+      ]
+    },
+    {
+      "id": "lenovo-68f2gacbau",
+      "title": "Lenovo LOQ 27-10 27\" FHD 200Hz Gaming Monitor",
+      "brand": "LENOVO",
+      "modelCode": "68F2GACBAU",
+      "category": "monitors",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/907048-Product-0-I-639216750005133081.jpg?v=1786078266",
+      "rrp": 249,
+      "bestPrice": 124,
+      "bestRetailerId": "jbhifi",
+      "savingsDollars": 125,
+      "savingsPercent": 50,
+      "trackedLow": 124,
+      "trackedAvg": 124,
+      "dropVsAvgPercent": 0,
+      "daysOnSale": 1,
+      "firstSeenOnSale": "2026-11-28",
+      "lastUpdated": "2026-11-27T22:03:21.520Z",
+      "offers": [
+        {
+          "retailerId": "jbhifi",
+          "retailerName": "JB Hi-Fi",
+          "price": 124,
+          "wasPrice": 249,
+          "url": "https://www.jbhifi.com.au/products/lenovo-loq-27-10-27-fhd-200hz-gaming-monitor",
+          "isSearchFallback": false,
+          "inStock": true,
+          "lastChecked": "2026-11-27T22:03:21.520Z",
+          "matchConfidence": "spine"
+        },
+        {
+          "retailerId": "goodguys",
+          "retailerName": "The Good Guys",
+          "price": 129,
+          "wasPrice": 249,
+          "url": "https://www.thegoodguys.com.au/lenovo-loq-27-10-27-inches-fhd-gaming-monitor-68f2gacbau",
+          "isSearchFallback": false,
+          "inStock": true,
+          "lastChecked": "2026-11-27T22:03:22.490Z",
+          "matchConfidence": "exact-model"
+        },
+        {
+          "retailerId": "amazon",
+          "retailerName": "Amazon AU",
+          "price": null,
+          "url": "https://www.amazon.com.au/s?k=68F2GACBAU",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:31.038Z",
+          "matchConfidence": "fallback"
+        },
+        {
+          "retailerId": "harveynorman",
+          "retailerName": "Harvey Norman",
+          "price": null,
+          "url": "https://www.harveynorman.com.au/catalogsearch/result/?q=68F2GACBAU",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:48.839Z",
+          "matchConfidence": "fallback"
+        },
+        {
+          "retailerId": "officeworks",
+          "retailerName": "Officeworks",
+          "price": null,
+          "url": "https://www.officeworks.com.au/shop/officeworks/search?q=LENOVO%2068F2GACBAU",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:23.481Z",
+          "matchConfidence": "fallback"
+        }
+      ]
+    },
+    {
+      "id": "logitech-920011563mxbundle",
+      "title": "Logitech MX Master 4 Combo",
+      "brand": "LOGITECH",
+      "modelCode": "920-011563(MX-BUNDLE)",
+      "category": "keyboards-mice",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/812443-Product-0-I-639143271604311608.jpg?v=1778730426",
+      "rrp": 349,
+      "bestPrice": 179,
+      "bestRetailerId": "goodguys",
+      "savingsDollars": 170,
+      "savingsPercent": 49,
+      "trackedLow": 179,
+      "trackedAvg": 179,
+      "dropVsAvgPercent": 0,
+      "daysOnSale": 1,
+      "firstSeenOnSale": "2026-11-28",
+      "lastUpdated": "2026-11-27T22:03:21.520Z",
+      "offers": [
+        {
+          "retailerId": "goodguys",
+          "retailerName": "The Good Guys",
+          "price": 179,
+          "wasPrice": 199,
+          "url": "https://www.thegoodguys.com.au/logitech-mx-master-4-wireless-mouse-graphite-910-007565",
+          "isSearchFallback": false,
+          "inStock": true,
+          "lastChecked": "2026-11-27T22:03:22.860Z",
+          "matchConfidence": "title-brand"
+        },
+        {
+          "retailerId": "jbhifi",
+          "retailerName": "JB Hi-Fi",
+          "price": 329,
+          "wasPrice": 349,
+          "url": "https://www.jbhifi.com.au/products/logitech-mx-master-4-combo",
+          "isSearchFallback": false,
+          "inStock": true,
+          "lastChecked": "2026-11-27T22:03:21.520Z",
+          "matchConfidence": "spine"
+        },
+        {
+          "retailerId": "amazon",
+          "retailerName": "Amazon AU",
+          "price": null,
+          "url": "https://www.amazon.com.au/s?k=920-011563(MX-BUNDLE)",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:42.739Z",
+          "matchConfidence": "fallback"
+        },
+        {
+          "retailerId": "harveynorman",
+          "retailerName": "Harvey Norman",
+          "price": null,
+          "url": "https://www.harveynorman.com.au/catalogsearch/result/?q=920-011563(MX-BUNDLE)",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:48.839Z",
+          "matchConfidence": "fallback"
+        },
+        {
+          "retailerId": "officeworks",
+          "retailerName": "Officeworks",
+          "price": null,
+          "url": "https://www.officeworks.com.au/shop/officeworks/search?q=LOGITECH%20920-011563(MX-BUNDLE)",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:23.686Z",
+          "matchConfidence": "fallback"
+        }
+      ]
+    },
+    {
+      "id": "hp-d6fe3paabg",
+      "title": "HP Laptop 15-fc0820AU 15.6\" Full HD Laptop (Ryzen 5)[512GB/8GB]",
+      "brand": "HP",
+      "modelCode": "D6FE3PA#ABG",
+      "category": "computers",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/840510-Product-0-I-639227822412124459.jpg?v=1787185507",
+      "rrp": 1499,
+      "bestPrice": 787,
+      "bestRetailerId": "jbhifi",
+      "savingsDollars": 712,
+      "savingsPercent": 47,
+      "trackedLow": 787,
+      "trackedAvg": 787,
+      "dropVsAvgPercent": 0,
+      "daysOnSale": 1,
+      "firstSeenOnSale": "2026-11-28",
+      "lastUpdated": "2026-11-27T22:03:21.520Z",
+      "offers": [
+        {
+          "retailerId": "jbhifi",
+          "retailerName": "JB Hi-Fi",
+          "price": 787,
+          "wasPrice": 1499,
+          "url": "https://www.jbhifi.com.au/products/hp-laptop-15-fc0820au-15-6-full-hd-laptop-ryzen-5512gb-8gb",
+          "isSearchFallback": false,
+          "inStock": true,
+          "lastChecked": "2026-11-27T22:03:21.520Z",
+          "matchConfidence": "spine"
+        },
+        {
+          "retailerId": "amazon",
+          "retailerName": "Amazon AU",
+          "price": null,
+          "url": "https://www.amazon.com.au/s?k=D6FE3PA%23ABG",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:26.433Z",
+          "matchConfidence": "fallback"
+        },
+        {
+          "retailerId": "harveynorman",
+          "retailerName": "Harvey Norman",
+          "price": null,
+          "url": "https://www.harveynorman.com.au/catalogsearch/result/?q=D6FE3PA%23ABG",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:48.839Z",
+          "matchConfidence": "fallback"
+        },
+        {
+          "retailerId": "officeworks",
+          "retailerName": "Officeworks",
+          "price": null,
+          "url": "https://www.officeworks.com.au/shop/officeworks/search?q=HP%20D6FE3PA%23ABG",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:23.377Z",
+          "matchConfidence": "fallback"
+        },
+        {
+          "retailerId": "goodguys",
+          "retailerName": "The Good Guys",
+          "price": null,
+          "url": "https://www.thegoodguys.com.au/search?q=D6FE3PA%23ABG",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:22.316Z",
+          "matchConfidence": "fallback"
+        }
+      ]
+    },
+    {
+      "id": "dell-sdc1525585001maurh",
+      "title": "Dell 15 DC15255 15.6\" FHD 120Hz Laptop (Ryzen 5)[512GB/8GB]",
+      "brand": "DELL",
+      "modelCode": "SDC1525585001MAURH",
+      "category": "computers",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/839373-Product-0-I-638947245005077975.jpg?v=1759127766",
+      "rrp": 1399,
+      "bestPrice": 748,
+      "bestRetailerId": "jbhifi",
+      "savingsDollars": 651,
+      "savingsPercent": 47,
+      "trackedLow": 748,
+      "trackedAvg": 748,
+      "dropVsAvgPercent": 0,
+      "daysOnSale": 1,
+      "firstSeenOnSale": "2026-11-28",
+      "lastUpdated": "2026-11-27T22:03:21.520Z",
+      "offers": [
+        {
+          "retailerId": "jbhifi",
+          "retailerName": "JB Hi-Fi",
+          "price": 748,
+          "wasPrice": 1399,
+          "url": "https://www.jbhifi.com.au/products/dell-15-dc15255-15-6-fhd-120hz-laptop-ryzen-5512gb-8gb",
+          "isSearchFallback": false,
+          "inStock": true,
+          "lastChecked": "2026-11-27T22:03:21.520Z",
+          "matchConfidence": "spine"
+        },
+        {
+          "retailerId": "amazon",
+          "retailerName": "Amazon AU",
+          "price": null,
+          "url": "https://www.amazon.com.au/s?k=SDC1525585001MAURH",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:28.476Z",
+          "matchConfidence": "fallback"
+        },
+        {
+          "retailerId": "harveynorman",
+          "retailerName": "Harvey Norman",
+          "price": null,
+          "url": "https://www.harveynorman.com.au/catalogsearch/result/?q=SDC1525585001MAURH",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:48.839Z",
+          "matchConfidence": "fallback"
+        },
+        {
+          "retailerId": "officeworks",
+          "retailerName": "Officeworks",
+          "price": null,
+          "url": "https://www.officeworks.com.au/shop/officeworks/search?q=DELL%20SDC1525585001MAURH",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:23.415Z",
+          "matchConfidence": "fallback"
+        },
+        {
+          "retailerId": "goodguys",
+          "retailerName": "The Good Guys",
+          "price": null,
+          "url": "https://www.thegoodguys.com.au/search?q=SDC1525585001MAURH",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:22.357Z",
+          "matchConfidence": "fallback"
+        }
+      ]
+    },
+    {
+      "id": "hp-a1nf6paabg",
+      "title": "HP 14a-nf0005TU 14\" HD Touchscreen Chromebook Laptop (Intel N100/64GB/4GB)",
+      "brand": "HP",
+      "modelCode": "A1NF6PA#ABG",
+      "category": "computers",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/659559-Product-0-I-638484822004365582_d9ec7ec6-bffd-4a54-92f6-84e33d3e0219.jpg?v=1758168546",
+      "rrp": 549,
+      "bestPrice": 329,
+      "bestRetailerId": "jbhifi",
+      "savingsDollars": 220,
+      "savingsPercent": 40,
+      "trackedLow": 329,
+      "trackedAvg": 329,
+      "dropVsAvgPercent": 0,
+      "daysOnSale": 1,
+      "firstSeenOnSale": "2026-11-28",
+      "lastUpdated": "2026-11-27T22:03:21.520Z",
+      "offers": [
+        {
+          "retailerId": "jbhifi",
+          "retailerName": "JB Hi-Fi",
+          "price": 329,
+          "wasPrice": 549,
+          "url": "https://www.jbhifi.com.au/products/hp-14a-nf0005tu-14-hd-touchscreen-chromebook-laptop-intel-n100-64gb-4gb",
+          "isSearchFallback": false,
+          "inStock": true,
+          "lastChecked": "2026-11-27T22:03:21.520Z",
+          "matchConfidence": "spine"
+        },
+        {
+          "retailerId": "officeworks",
+          "retailerName": "Officeworks",
+          "price": 347,
+          "url": "https://www.officeworks.com.au/shop/officeworks/p/hp-14-touch-chromebook-laptop-n100-4-64gb-grey-hpnf0005tu",
+          "isSearchFallback": false,
+          "inStock": false,
+          "lastChecked": "2026-11-27T22:03:23.382Z",
+          "matchConfidence": "exact-model"
+        },
+        {
+          "retailerId": "amazon",
+          "retailerName": "Amazon AU",
+          "price": null,
+          "url": "https://www.amazon.com.au/s?k=A1NF6PA%23ABG",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:26.950Z",
+          "matchConfidence": "fallback"
+        },
+        {
+          "retailerId": "harveynorman",
+          "retailerName": "Harvey Norman",
+          "price": null,
+          "url": "https://www.harveynorman.com.au/catalogsearch/result/?q=A1NF6PA%23ABG",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:48.839Z",
+          "matchConfidence": "fallback"
+        },
+        {
+          "retailerId": "goodguys",
+          "retailerName": "The Good Guys",
+          "price": null,
+          "url": "https://www.thegoodguys.com.au/search?q=A1NF6PA%23ABG",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:22.330Z",
+          "matchConfidence": "fallback"
+        }
+      ]
+    },
+    {
+      "id": "samsung-smx230nzaaxsa",
+      "title": "Samsung Galaxy Tab A11+ 11\" Wi-Fi 128GB (Grey)",
+      "brand": "SAMSUNG",
+      "modelCode": "SM-X230NZAAXSA",
+      "category": "tablets",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/848957-Product-0-I-638995498209159155.jpg?v=1763953085",
+      "rrp": 479,
+      "bestPrice": 289,
+      "bestRetailerId": "officeworks",
+      "savingsDollars": 190,
+      "savingsPercent": 40,
+      "trackedLow": 289,
+      "trackedAvg": 289,
+      "dropVsAvgPercent": 0,
+      "daysOnSale": 1,
+      "firstSeenOnSale": "2026-11-28",
+      "lastUpdated": "2026-11-27T22:03:21.520Z",
+      "offers": [
+        {
+          "retailerId": "officeworks",
+          "retailerName": "Officeworks",
+          "price": 289,
+          "url": "https://www.officeworks.com.au/shop/officeworks/p/samsung-galaxy-tab-a11-wifi-128gb-grey-samtaba115",
+          "isSearchFallback": false,
+          "inStock": true,
+          "lastChecked": "2026-11-27T22:03:23.547Z",
+          "matchConfidence": "exact-model"
+        },
+        {
+          "retailerId": "jbhifi",
+          "retailerName": "JB Hi-Fi",
+          "price": 299,
+          "wasPrice": 479,
+          "url": "https://www.jbhifi.com.au/products/samsung-galaxy-tab-a11-11-wi-fi-128gb-grey",
+          "isSearchFallback": false,
+          "inStock": true,
+          "lastChecked": "2026-11-27T22:03:21.520Z",
+          "matchConfidence": "spine"
+        },
+        {
+          "retailerId": "goodguys",
+          "retailerName": "The Good Guys",
+          "price": 299,
+          "wasPrice": 479,
+          "url": "https://www.thegoodguys.com.au/samsung-galaxy-tab-a11-plus-wi-fi-6gb-128gb-grey-sm-x230nzaaxsa",
+          "isSearchFallback": false,
+          "inStock": true,
+          "lastChecked": "2026-11-27T22:03:22.587Z",
+          "matchConfidence": "exact-model"
+        },
+        {
+          "retailerId": "amazon",
+          "retailerName": "Amazon AU",
+          "price": null,
+          "url": "https://www.amazon.com.au/s?k=SM-X230NZAAXSA",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:34.090Z",
+          "matchConfidence": "fallback"
+        },
+        {
+          "retailerId": "harveynorman",
+          "retailerName": "Harvey Norman",
+          "price": null,
+          "url": "https://www.harveynorman.com.au/catalogsearch/result/?q=SM-X230NZAAXSA",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:48.839Z",
+          "matchConfidence": "fallback"
+        }
+      ]
+    },
+    {
+      "id": "dell-se2726d",
+      "title": "Dell SE2726D 27\" QHD 144Hz Monitor",
+      "brand": "DELL",
+      "modelCode": "SE2726D",
+      "category": "monitors",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/895127-Product-0-I-639112096203602704.jpg?v=1775612886",
+      "rrp": 299,
+      "bestPrice": 179,
+      "bestRetailerId": "jbhifi",
+      "savingsDollars": 120,
+      "savingsPercent": 40,
+      "trackedLow": 179,
+      "trackedAvg": 179,
+      "dropVsAvgPercent": 0,
+      "daysOnSale": 1,
+      "firstSeenOnSale": "2026-11-28",
+      "lastUpdated": "2026-11-27T22:03:21.520Z",
+      "offers": [
+        {
+          "retailerId": "jbhifi",
+          "retailerName": "JB Hi-Fi",
+          "price": 179,
+          "wasPrice": 299,
+          "url": "https://www.jbhifi.com.au/products/dell-se2726d-27-qhd-144hz-monitor",
+          "isSearchFallback": false,
+          "inStock": true,
+          "lastChecked": "2026-11-27T22:03:21.520Z",
+          "matchConfidence": "spine"
+        },
+        {
+          "retailerId": "goodguys",
+          "retailerName": "The Good Guys",
+          "price": 179,
+          "wasPrice": 299,
+          "url": "https://www.thegoodguys.com.au/dell-27-qhd-144hz-monitor-se2726d",
+          "isSearchFallback": false,
+          "inStock": true,
+          "lastChecked": "2026-11-27T22:03:22.452Z",
+          "matchConfidence": "exact-model"
+        },
+        {
+          "retailerId": "amazon",
+          "retailerName": "Amazon AU",
+          "price": null,
+          "url": "https://www.amazon.com.au/s?k=SE2726D",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:30.022Z",
+          "matchConfidence": "fallback"
+        },
+        {
+          "retailerId": "harveynorman",
+          "retailerName": "Harvey Norman",
+          "price": null,
+          "url": "https://www.harveynorman.com.au/catalogsearch/result/?q=SE2726D",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:48.839Z",
+          "matchConfidence": "fallback"
+        },
+        {
+          "retailerId": "officeworks",
+          "retailerName": "Officeworks",
+          "price": null,
+          "url": "https://www.officeworks.com.au/shop/officeworks/search?q=DELL%20SE2726D",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:23.449Z",
+          "matchConfidence": "fallback"
+        }
+      ]
+    },
+    {
+      "id": "msi-g32c4x",
+      "title": "MSI G32C4X 32\" Full HD 250Hz Curved Gaming Monitor",
+      "brand": "MSI",
+      "modelCode": "G32C4X",
+      "category": "monitors",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0024/9803/5810/products/633097-Product-0-I-638267204435364603.jpg?v=1691124552",
+      "rrp": 449,
+      "bestPrice": 289,
+      "bestRetailerId": "jbhifi",
+      "savingsDollars": 160,
+      "savingsPercent": 36,
+      "trackedLow": 289,
+      "trackedAvg": 289,
+      "dropVsAvgPercent": 0,
+      "daysOnSale": 1,
+      "firstSeenOnSale": "2026-11-28",
+      "lastUpdated": "2026-11-27T22:03:21.520Z",
+      "offers": [
+        {
+          "retailerId": "jbhifi",
+          "retailerName": "JB Hi-Fi",
+          "price": 289,
+          "wasPrice": 449,
+          "url": "https://www.jbhifi.com.au/products/msi-g32c4x-32-full-hd-250hz-curved-gaming-monitor",
+          "isSearchFallback": false,
+          "inStock": true,
+          "lastChecked": "2026-11-27T22:03:21.520Z",
+          "matchConfidence": "spine"
+        },
+        {
+          "retailerId": "amazon",
+          "retailerName": "Amazon AU",
+          "price": null,
+          "url": "https://www.amazon.com.au/s?k=G32C4X",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:30.530Z",
+          "matchConfidence": "fallback"
+        },
+        {
+          "retailerId": "harveynorman",
+          "retailerName": "Harvey Norman",
+          "price": null,
+          "url": "https://www.harveynorman.com.au/catalogsearch/result/?q=G32C4X",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:48.839Z",
+          "matchConfidence": "fallback"
+        },
+        {
+          "retailerId": "officeworks",
+          "retailerName": "Officeworks",
+          "price": null,
+          "url": "https://www.officeworks.com.au/shop/officeworks/search?q=MSI%20G32C4X",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:23.466Z",
+          "matchConfidence": "fallback"
+        },
+        {
+          "retailerId": "goodguys",
+          "retailerName": "The Good Guys",
+          "price": null,
+          "url": "https://www.thegoodguys.com.au/search?q=G32C4X",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:22.471Z",
+          "matchConfidence": "fallback"
+        }
+      ]
+    },
+    {
+      "id": "samsung-buds4",
+      "title": "Samsung Galaxy Buds4 Pro (Black)",
+      "brand": "SAMSUNG",
+      "modelCode": "BUDS4",
+      "category": "headphones",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/889945-Product-0-I-639068902202654754.jpg?v=1771293485",
+      "rrp": 399,
+      "bestPrice": 255,
+      "bestRetailerId": "jbhifi",
+      "savingsDollars": 144,
+      "savingsPercent": 36,
+      "trackedLow": 255,
+      "trackedAvg": 255,
+      "dropVsAvgPercent": 0,
+      "daysOnSale": 1,
+      "firstSeenOnSale": "2026-11-28",
+      "lastUpdated": "2026-11-27T22:03:21.520Z",
+      "offers": [
+        {
+          "retailerId": "jbhifi",
+          "retailerName": "JB Hi-Fi",
+          "price": 255,
+          "wasPrice": 399,
+          "url": "https://www.jbhifi.com.au/products/samsung-galaxy-buds4-pro-black",
+          "isSearchFallback": false,
+          "inStock": true,
+          "lastChecked": "2026-11-27T22:03:21.520Z",
+          "matchConfidence": "spine"
+        },
+        {
+          "retailerId": "officeworks",
+          "retailerName": "Officeworks",
+          "price": 255,
+          "url": "https://www.officeworks.com.au/shop/officeworks/p/samsung-galaxy-buds4-pro-black-samgbud4pb",
+          "isSearchFallback": false,
+          "inStock": true,
+          "lastChecked": "2026-11-27T22:03:23.577Z",
+          "matchConfidence": "exact-model"
+        },
+        {
+          "retailerId": "goodguys",
+          "retailerName": "The Good Guys",
+          "price": 259,
+          "wasPrice": 399,
+          "url": "https://www.thegoodguys.com.au/samsung-galaxy-buds4-pro-sm-r640nzkaxsa",
+          "isSearchFallback": false,
+          "inStock": true,
+          "lastChecked": "2026-11-27T22:03:22.655Z",
+          "matchConfidence": "exact-model"
+        },
+        {
+          "retailerId": "amazon",
+          "retailerName": "Amazon AU",
+          "price": null,
+          "url": "https://www.amazon.com.au/s?k=BUDS4",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:36.633Z",
+          "matchConfidence": "fallback"
+        },
+        {
+          "retailerId": "harveynorman",
+          "retailerName": "Harvey Norman",
+          "price": null,
+          "url": "https://www.harveynorman.com.au/catalogsearch/result/?q=BUDS4",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:48.839Z",
+          "matchConfidence": "fallback"
+        }
+      ]
+    },
+    {
+      "id": "logitech-920012475mk950",
+      "title": "Logitech MK950 Slim Wireless Keyboard & Mouse Combo (Graphite)",
+      "brand": "LOGITECH",
+      "modelCode": "920-012475(MK950)",
+      "category": "keyboards-mice",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0024/9803/5810/products/677444-Product-0-I-638435718607905068.jpg?v=1707975130",
+      "rrp": 169,
+      "bestPrice": 109,
+      "bestRetailerId": "jbhifi",
+      "savingsDollars": 60,
+      "savingsPercent": 36,
+      "trackedLow": 109,
+      "trackedAvg": 109,
+      "dropVsAvgPercent": 0,
+      "daysOnSale": 1,
+      "firstSeenOnSale": "2026-11-28",
+      "lastUpdated": "2026-11-27T22:03:21.520Z",
+      "offers": [
+        {
+          "retailerId": "jbhifi",
+          "retailerName": "JB Hi-Fi",
+          "price": 109,
+          "wasPrice": 169,
+          "url": "https://www.jbhifi.com.au/products/logitech-mk950-slim-wireless-keyboard-mouse-combo-graphite",
+          "isSearchFallback": false,
+          "inStock": true,
+          "lastChecked": "2026-11-27T22:03:21.520Z",
+          "matchConfidence": "spine"
+        },
+        {
+          "retailerId": "officeworks",
+          "retailerName": "Officeworks",
+          "price": 109,
+          "url": "https://www.officeworks.com.au/shop/officeworks/p/logitech-mk950-wireless-keyboard-and-mouse-combo-graphite-lomk950gr",
+          "isSearchFallback": false,
+          "inStock": true,
+          "lastChecked": "2026-11-27T22:03:23.697Z",
+          "matchConfidence": "title-brand"
+        },
+        {
+          "retailerId": "amazon",
+          "retailerName": "Amazon AU",
+          "price": null,
+          "url": "https://www.amazon.com.au/s?k=920-012475(MK950)",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:43.756Z",
+          "matchConfidence": "fallback"
+        },
+        {
+          "retailerId": "harveynorman",
+          "retailerName": "Harvey Norman",
+          "price": null,
+          "url": "https://www.harveynorman.com.au/catalogsearch/result/?q=920-012475(MK950)",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:48.839Z",
+          "matchConfidence": "fallback"
+        },
+        {
+          "retailerId": "goodguys",
+          "retailerName": "The Good Guys",
+          "price": null,
+          "url": "https://www.thegoodguys.com.au/search?q=920-012475(MK950)",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:22.933Z",
+          "matchConfidence": "fallback"
+        }
+      ]
+    },
+    {
+      "id": "lg-oled77c6psa",
+      "title": "LG 77\" OLED EVO AI C6 4K Smart TV [2026]",
+      "brand": "LG",
+      "modelCode": "OLED77C6PSA",
+      "category": "tvs",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/892000-Product-0-I-639082669205139218.jpg?v=1790123049",
+      "rrp": 5495,
+      "bestPrice": 3591,
+      "bestRetailerId": "jbhifi",
+      "savingsDollars": 1904,
+      "savingsPercent": 35,
+      "trackedLow": 3591,
+      "trackedAvg": 3591,
+      "dropVsAvgPercent": 0,
+      "daysOnSale": 1,
+      "firstSeenOnSale": "2026-11-28",
+      "lastUpdated": "2026-11-27T22:03:21.520Z",
+      "offers": [
+        {
+          "retailerId": "jbhifi",
+          "retailerName": "JB Hi-Fi",
+          "price": 3591,
+          "wasPrice": 5495,
+          "url": "https://www.jbhifi.com.au/products/lg-77-oled-evo-ai-c6-4k-smart-tv-2026",
+          "isSearchFallback": false,
+          "inStock": true,
+          "lastChecked": "2026-11-27T22:03:21.520Z",
+          "matchConfidence": "spine"
+        },
+        {
+          "retailerId": "goodguys",
+          "retailerName": "The Good Guys",
+          "price": 3595,
+          "wasPrice": 5495,
+          "url": "https://www.thegoodguys.com.au/lg-77-inches-oled-evo-ai-c6-4k-smart-tv-2026-oled77c6psa",
+          "isSearchFallback": false,
+          "inStock": true,
+          "lastChecked": "2026-11-27T22:03:22.189Z",
+          "matchConfidence": "exact-model"
+        },
+        {
+          "retailerId": "amazon",
+          "retailerName": "Amazon AU",
+          "price": null,
+          "url": "https://www.amazon.com.au/s?k=OLED77C6PSA",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:23.980Z",
+          "matchConfidence": "fallback"
+        },
+        {
+          "retailerId": "harveynorman",
+          "retailerName": "Harvey Norman",
+          "price": null,
+          "url": "https://www.harveynorman.com.au/catalogsearch/result/?q=OLED77C6PSA",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:48.839Z",
+          "matchConfidence": "fallback"
+        },
+        {
+          "retailerId": "officeworks",
+          "retailerName": "Officeworks",
+          "price": null,
+          "url": "https://www.officeworks.com.au/shop/officeworks/search?q=LG%20OLED77C6PSA",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:23.219Z",
+          "matchConfidence": "fallback"
+        }
+      ]
+    },
+    {
+      "id": "samsung-sms741bzvaats11901376810",
+      "title": "Samsung Galaxy S26 FE 5G 128GB (Blueberry)",
+      "brand": "SAMSUNG",
+      "modelCode": "SM-S741BZVAATS_11901376810",
+      "category": "phones",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/910290-Product-0-I-639227976606641839.jpg?v=1787200926",
+      "rrp": 1149,
+      "bestPrice": 747,
+      "bestRetailerId": "officeworks",
+      "savingsDollars": 402,
+      "savingsPercent": 35,
+      "trackedLow": 747,
+      "trackedAvg": 747,
+      "dropVsAvgPercent": 0,
+      "daysOnSale": 1,
+      "firstSeenOnSale": "2026-11-28",
+      "lastUpdated": "2026-11-27T22:03:21.520Z",
+      "offers": [
+        {
+          "retailerId": "officeworks",
+          "retailerName": "Officeworks",
+          "price": 747,
+          "url": "https://www.officeworks.com.au/shop/officeworks/p/samsung-galaxy-s26-fe-128gb-blueberry-s26fe128bl",
+          "isSearchFallback": false,
+          "inStock": true,
+          "lastChecked": "2026-11-27T22:03:23.510Z",
+          "matchConfidence": "title-brand"
+        },
+        {
+          "retailerId": "jbhifi",
+          "retailerName": "JB Hi-Fi",
+          "price": 748,
+          "wasPrice": 1149,
+          "url": "https://www.jbhifi.com.au/products/samsung-galaxy-s26-fe-5g-128gb-blueberry",
+          "isSearchFallback": false,
+          "inStock": true,
+          "lastChecked": "2026-11-27T22:03:21.520Z",
+          "matchConfidence": "spine"
+        },
+        {
+          "retailerId": "goodguys",
+          "retailerName": "The Good Guys",
+          "price": 749,
+          "wasPrice": 1149,
+          "url": "https://www.thegoodguys.com.au/samsung-galaxy-s26-fe-128gb-blueberry-11901376810",
+          "isSearchFallback": false,
+          "inStock": true,
+          "lastChecked": "2026-11-27T22:03:22.498Z",
+          "matchConfidence": "title-brand"
+        },
+        {
+          "retailerId": "amazon",
+          "retailerName": "Amazon AU",
+          "price": null,
+          "url": "https://www.amazon.com.au/s?k=SM-S741BZVAATS_11901376810",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:32.054Z",
+          "matchConfidence": "fallback"
+        },
+        {
+          "retailerId": "harveynorman",
+          "retailerName": "Harvey Norman",
+          "price": null,
+          "url": "https://www.harveynorman.com.au/catalogsearch/result/?q=SM-S741BZVAATS_11901376810",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:48.839Z",
+          "matchConfidence": "fallback"
+        }
+      ]
+    },
+    {
+      "id": "samsung-sms741bzkaats11901376813",
+      "title": "Samsung Galaxy S26 FE 5G 128GB (Graphite)",
+      "brand": "SAMSUNG",
+      "modelCode": "SM-S741BZKAATS_11901376813",
+      "category": "phones",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/910291-Product-0-I-639227978423620818.jpg?v=1787201106",
+      "rrp": 1149,
+      "bestPrice": 747,
+      "bestRetailerId": "officeworks",
+      "savingsDollars": 402,
+      "savingsPercent": 35,
+      "trackedLow": 747,
+      "trackedAvg": 747,
+      "dropVsAvgPercent": 0,
+      "daysOnSale": 1,
+      "firstSeenOnSale": "2026-11-28",
+      "lastUpdated": "2026-11-27T22:03:21.520Z",
+      "offers": [
+        {
+          "retailerId": "officeworks",
+          "retailerName": "Officeworks",
+          "price": 747,
+          "url": "https://www.officeworks.com.au/shop/officeworks/p/samsung-galaxy-s26-fe-128gb-graphite-s26fe128gr",
+          "isSearchFallback": false,
+          "inStock": true,
+          "lastChecked": "2026-11-27T22:03:23.517Z",
+          "matchConfidence": "title-brand"
+        },
+        {
+          "retailerId": "jbhifi",
+          "retailerName": "JB Hi-Fi",
+          "price": 748,
+          "wasPrice": 1149,
+          "url": "https://www.jbhifi.com.au/products/samsung-galaxy-s26-fe-5g-128gb-graphite",
+          "isSearchFallback": false,
+          "inStock": true,
+          "lastChecked": "2026-11-27T22:03:21.520Z",
+          "matchConfidence": "spine"
+        },
+        {
+          "retailerId": "goodguys",
+          "retailerName": "The Good Guys",
+          "price": 749,
+          "wasPrice": 1149,
+          "url": "https://www.thegoodguys.com.au/samsung-galaxy-s26-fe-128gb-graphite-11901376813",
+          "isSearchFallback": false,
+          "inStock": true,
+          "lastChecked": "2026-11-27T22:03:22.540Z",
+          "matchConfidence": "title-brand"
+        },
+        {
+          "retailerId": "amazon",
+          "retailerName": "Amazon AU",
+          "price": null,
+          "url": "https://www.amazon.com.au/s?k=SM-S741BZKAATS_11901376813",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:32.563Z",
+          "matchConfidence": "fallback"
+        },
+        {
+          "retailerId": "harveynorman",
+          "retailerName": "Harvey Norman",
+          "price": null,
+          "url": "https://www.harveynorman.com.au/catalogsearch/result/?q=SM-S741BZKAATS_11901376813",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:48.839Z",
+          "matchConfidence": "fallback"
+        }
+      ]
+    },
+    {
+      "id": "dji-cpos0000034901",
+      "title": "DJI Osmo Action 5  Pro Standard Combo",
+      "brand": "DJI",
+      "modelCode": "CP.OS.00000349.01",
+      "category": "cameras",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/786704-Product-0-I-638621260807099027.jpg?v=1726529353",
+      "rrp": 709,
+      "bestPrice": 459,
+      "bestRetailerId": "jbhifi",
+      "savingsDollars": 250,
+      "savingsPercent": 35,
+      "trackedLow": 459,
+      "trackedAvg": 459,
+      "dropVsAvgPercent": 0,
+      "daysOnSale": 1,
+      "firstSeenOnSale": "2026-11-28",
+      "lastUpdated": "2026-11-27T22:03:21.520Z",
+      "offers": [
+        {
+          "retailerId": "jbhifi",
+          "retailerName": "JB Hi-Fi",
+          "price": 459,
+          "wasPrice": 539,
+          "url": "https://www.jbhifi.com.au/products/dji-osmo-action-5-pro-standard-combo",
+          "isSearchFallback": false,
+          "inStock": true,
+          "lastChecked": "2026-11-27T22:03:21.520Z",
+          "matchConfidence": "spine"
+        },
+        {
+          "retailerId": "officeworks",
+          "retailerName": "Officeworks",
+          "price": 459,
+          "url": "https://www.officeworks.com.au/shop/officeworks/p/dji-osmo-action-5-pro-standard-combo-dji6313350",
+          "isSearchFallback": false,
+          "inStock": true,
+          "lastChecked": "2026-11-27T22:03:23.727Z",
+          "matchConfidence": "exact-model"
+        },
+        {
+          "retailerId": "goodguys",
+          "retailerName": "The Good Guys",
+          "price": 609,
+          "wasPrice": 709,
+          "url": "https://www.thegoodguys.com.au/dji-osmo-action-5-pro-adventure-combo-6313348",
+          "isSearchFallback": false,
+          "inStock": true,
+          "lastChecked": "2026-11-27T22:03:23.057Z",
+          "matchConfidence": "title-brand"
+        },
+        {
+          "retailerId": "amazon",
+          "retailerName": "Amazon AU",
+          "price": null,
+          "url": "https://www.amazon.com.au/s?k=CP.OS.00000349.01",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:46.296Z",
+          "matchConfidence": "fallback"
+        },
+        {
+          "retailerId": "harveynorman",
+          "retailerName": "Harvey Norman",
+          "price": null,
+          "url": "https://www.harveynorman.com.au/catalogsearch/result/?q=CP.OS.00000349.01",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:48.839Z",
+          "matchConfidence": "fallback"
+        }
+      ]
+    },
+    {
+      "id": "lenovo-zaeh0206au",
+      "title": "Lenovo Tab TB311FU 10\" WUXGA 64GB Tablet",
+      "brand": "LENOVO",
+      "modelCode": "ZAEH0206AU",
+      "category": "tablets",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/894706-Product-0-I-639112075804919219.jpg?v=1775610845",
+      "rrp": 349,
+      "bestPrice": 227,
+      "bestRetailerId": "officeworks",
+      "savingsDollars": 122,
+      "savingsPercent": 35,
+      "trackedLow": 227,
+      "trackedAvg": 227,
+      "dropVsAvgPercent": 0,
+      "daysOnSale": 1,
+      "firstSeenOnSale": "2026-11-28",
+      "lastUpdated": "2026-11-27T22:03:21.520Z",
+      "offers": [
+        {
+          "retailerId": "officeworks",
+          "retailerName": "Officeworks",
+          "price": 227,
+          "url": "https://www.officeworks.com.au/shop/officeworks/p/lenovo-tab-10-1-wifi-tablet-4-64gb-luna-grey-lenh0011au",
+          "isSearchFallback": false,
+          "inStock": true,
+          "lastChecked": "2026-11-27T22:03:23.569Z",
+          "matchConfidence": "exact-model"
+        },
+        {
+          "retailerId": "jbhifi",
+          "retailerName": "JB Hi-Fi",
+          "price": 229,
+          "wasPrice": 349,
+          "url": "https://www.jbhifi.com.au/products/lenovo-tab-tb311fu-10-wuxga-64gb-tablet",
+          "isSearchFallback": false,
+          "inStock": true,
+          "lastChecked": "2026-11-27T22:03:21.520Z",
+          "matchConfidence": "spine"
+        },
+        {
+          "retailerId": "goodguys",
+          "retailerName": "The Good Guys",
+          "price": 229,
+          "wasPrice": 299,
+          "url": "https://www.thegoodguys.com.au/lenovo-tab-10-inches-4gb-64gb-tablet-zaeh0206au",
+          "isSearchFallback": false,
+          "inStock": false,
+          "lastChecked": "2026-11-27T22:03:22.638Z",
+          "matchConfidence": "exact-model"
+        },
+        {
+          "retailerId": "amazon",
+          "retailerName": "Amazon AU",
+          "price": null,
+          "url": "https://www.amazon.com.au/s?k=ZAEH0206AU",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:36.124Z",
+          "matchConfidence": "fallback"
+        },
+        {
+          "retailerId": "harveynorman",
+          "retailerName": "Harvey Norman",
+          "price": null,
+          "url": "https://www.harveynorman.com.au/catalogsearch/result/?q=ZAEH0206AU",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:48.839Z",
+          "matchConfidence": "fallback"
+        }
+      ]
+    },
+    {
+      "id": "sony-k65xr70m2",
+      "title": "Sony 65\" BRAVIA 7 II True RGB Mini-LED AI 4K Google TV [2026]",
+      "brand": "SONY",
+      "modelCode": "K65XR70M2",
+      "category": "tvs",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/897175-Product-0-I-639257304003464130.jpg?v=1790133728",
+      "rrp": 3995,
+      "bestPrice": 2634,
+      "bestRetailerId": "goodguys",
+      "savingsDollars": 1361,
+      "savingsPercent": 34,
+      "trackedLow": 2634,
+      "trackedAvg": 2634,
+      "dropVsAvgPercent": 0,
+      "daysOnSale": 1,
+      "firstSeenOnSale": "2026-11-28",
+      "lastUpdated": "2026-11-27T22:03:21.520Z",
+      "offers": [
+        {
+          "retailerId": "goodguys",
+          "retailerName": "The Good Guys",
+          "price": 2634,
+          "wasPrice": 3995,
+          "url": "https://www.thegoodguys.com.au/sony-65-inches-bravia-7-ii-true-rgb-4k-ai-google-tv-with-gemini-2026-k65xr70m2",
+          "isSearchFallback": false,
+          "inStock": true,
+          "lastChecked": "2026-11-27T22:03:22.190Z",
+          "matchConfidence": "exact-model"
+        },
+        {
+          "retailerId": "jbhifi",
+          "retailerName": "JB Hi-Fi",
+          "price": 2637,
+          "wasPrice": 3995,
+          "url": "https://www.jbhifi.com.au/products/sony-65-bravia-7-ii-true-rgb-mini-led-ai-4k-google-tv-2026",
+          "isSearchFallback": false,
+          "inStock": true,
+          "lastChecked": "2026-11-27T22:03:21.520Z",
+          "matchConfidence": "spine"
+        },
+        {
+          "retailerId": "amazon",
+          "retailerName": "Amazon AU",
+          "price": null,
+          "url": "https://www.amazon.com.au/s?k=K65XR70M2",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:25.931Z",
+          "matchConfidence": "fallback"
+        },
+        {
+          "retailerId": "harveynorman",
+          "retailerName": "Harvey Norman",
+          "price": null,
+          "url": "https://www.harveynorman.com.au/catalogsearch/result/?q=K65XR70M2",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:48.839Z",
+          "matchConfidence": "fallback"
+        },
+        {
+          "retailerId": "officeworks",
+          "retailerName": "Officeworks",
+          "price": null,
+          "url": "https://www.officeworks.com.au/shop/officeworks/search?q=SONY%20K65XR70M2",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:23.220Z",
+          "matchConfidence": "fallback"
+        }
+      ]
+    },
+    {
+      "id": "msi-345cqrf",
+      "title": "MSI MAG 345CQRF E20 34\" UWQHD 200Hz Curved Gaming Monitor",
+      "brand": "MSI",
+      "modelCode": "345CQRF",
+      "category": "monitors",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/896083-Product-0-I-639123330605889345.jpg?v=1776736325",
+      "rrp": 699,
+      "bestPrice": 469,
+      "bestRetailerId": "jbhifi",
+      "savingsDollars": 230,
+      "savingsPercent": 33,
+      "trackedLow": 469,
+      "trackedAvg": 469,
+      "dropVsAvgPercent": 0,
+      "daysOnSale": 1,
+      "firstSeenOnSale": "2026-11-28",
+      "lastUpdated": "2026-11-27T22:03:21.520Z",
+      "offers": [
+        {
+          "retailerId": "jbhifi",
+          "retailerName": "JB Hi-Fi",
+          "price": 469,
+          "wasPrice": 699,
+          "url": "https://www.jbhifi.com.au/products/msi-mag-345cqrf-e20-34-uwqhd-200hz-curved-gaming-monitor",
+          "isSearchFallback": false,
+          "inStock": true,
+          "lastChecked": "2026-11-27T22:03:21.520Z",
+          "matchConfidence": "spine"
+        },
+        {
+          "retailerId": "officeworks",
+          "retailerName": "Officeworks",
+          "price": 469,
+          "url": "https://www.officeworks.com.au/shop/officeworks/p/msi-34-uwqhd-200hz-monitor-345cqrf-msi345cqrf",
+          "isSearchFallback": false,
+          "inStock": true,
+          "lastChecked": "2026-11-27T22:03:23.418Z",
+          "matchConfidence": "exact-model"
+        },
+        {
+          "retailerId": "amazon",
+          "retailerName": "Amazon AU",
+          "price": null,
+          "url": "https://www.amazon.com.au/s?k=345CQRF",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:28.998Z",
+          "matchConfidence": "fallback"
+        },
+        {
+          "retailerId": "harveynorman",
+          "retailerName": "Harvey Norman",
+          "price": null,
+          "url": "https://www.harveynorman.com.au/catalogsearch/result/?q=345CQRF",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:48.839Z",
+          "matchConfidence": "fallback"
+        },
+        {
+          "retailerId": "goodguys",
+          "retailerName": "The Good Guys",
+          "price": null,
+          "url": "https://www.thegoodguys.com.au/search?q=345CQRF",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:22.375Z",
+          "matchConfidence": "fallback"
+        }
+      ]
+    },
+    {
+      "id": "samsung-sms741bzkeats11901377304",
+      "title": "Samsung Galaxy S26 FE 5G 256GB (Graphite)",
+      "brand": "SAMSUNG",
+      "modelCode": "SM-S741BZKEATS_11901377304",
+      "category": "phones",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/910294-Product-0-I-639227979004171806.jpg?v=1787201166",
+      "rrp": 1299,
+      "bestPrice": 897,
+      "bestRetailerId": "officeworks",
+      "savingsDollars": 402,
+      "savingsPercent": 31,
+      "trackedLow": 897,
+      "trackedAvg": 897,
+      "dropVsAvgPercent": 0,
+      "daysOnSale": 1,
+      "firstSeenOnSale": "2026-11-28",
+      "lastUpdated": "2026-11-27T22:03:21.520Z",
+      "offers": [
+        {
+          "retailerId": "officeworks",
+          "retailerName": "Officeworks",
+          "price": 897,
+          "url": "https://www.officeworks.com.au/shop/officeworks/p/samsung-galaxy-s26-fe-256gb-graphite-s26fe256gr",
+          "isSearchFallback": false,
+          "inStock": true,
+          "lastChecked": "2026-11-27T22:03:23.482Z",
+          "matchConfidence": "title-brand"
+        },
+        {
+          "retailerId": "jbhifi",
+          "retailerName": "JB Hi-Fi",
+          "price": 898,
+          "wasPrice": 1299,
+          "url": "https://www.jbhifi.com.au/products/samsung-galaxy-s26-fe-5g-256gb-graphite",
+          "isSearchFallback": false,
+          "inStock": true,
+          "lastChecked": "2026-11-27T22:03:21.520Z",
+          "matchConfidence": "spine"
+        },
+        {
+          "retailerId": "goodguys",
+          "retailerName": "The Good Guys",
+          "price": 899,
+          "wasPrice": 1299,
+          "url": "https://www.thegoodguys.com.au/samsung-galaxy-s26-fe-256gb-graphite-11901377304",
+          "isSearchFallback": false,
+          "inStock": true,
+          "lastChecked": "2026-11-27T22:03:22.493Z",
+          "matchConfidence": "title-brand"
+        },
+        {
+          "retailerId": "amazon",
+          "retailerName": "Amazon AU",
+          "price": null,
+          "url": "https://www.amazon.com.au/s?k=SM-S741BZKEATS_11901377304",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:31.547Z",
+          "matchConfidence": "fallback"
+        },
+        {
+          "retailerId": "harveynorman",
+          "retailerName": "Harvey Norman",
+          "price": null,
+          "url": "https://www.harveynorman.com.au/catalogsearch/result/?q=SM-S741BZKEATS_11901377304",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:48.839Z",
+          "matchConfidence": "fallback"
+        }
+      ]
+    },
+    {
+      "id": "bose-8383095110tvspeakerblk",
+      "title": "Bose TV Speaker",
+      "brand": "BOSE",
+      "modelCode": "838309-5110(TV-SPEAKER-BLK)",
+      "category": "audio",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/473142-Product-0-I-637279002069048018.jpg?v=1791255796",
+      "rrp": 419,
+      "bestPrice": 289,
+      "bestRetailerId": "jbhifi",
+      "savingsDollars": 130,
+      "savingsPercent": 31,
+      "trackedLow": 289,
+      "trackedAvg": 289,
+      "dropVsAvgPercent": 0,
+      "daysOnSale": 1,
+      "firstSeenOnSale": "2026-11-28",
+      "lastUpdated": "2026-11-27T22:03:21.520Z",
+      "offers": [
+        {
+          "retailerId": "jbhifi",
+          "retailerName": "JB Hi-Fi",
+          "price": 289,
+          "wasPrice": 419,
+          "url": "https://www.jbhifi.com.au/products/bose-tv-speaker",
+          "isSearchFallback": false,
+          "inStock": true,
+          "lastChecked": "2026-11-27T22:03:21.520Z",
+          "matchConfidence": "spine"
+        },
+        {
+          "retailerId": "goodguys",
+          "retailerName": "The Good Guys",
+          "price": 289,
+          "wasPrice": 419,
+          "url": "https://www.thegoodguys.com.au/bose-tv-speaker-soundbar-838309-5110",
+          "isSearchFallback": false,
+          "inStock": true,
+          "lastChecked": "2026-11-27T22:03:22.795Z",
+          "matchConfidence": "title-brand"
+        },
+        {
+          "retailerId": "amazon",
+          "retailerName": "Amazon AU",
+          "price": null,
+          "url": "https://www.amazon.com.au/s?k=838309-5110(TV-SPEAKER-BLK)",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:40.709Z",
+          "matchConfidence": "fallback"
+        },
+        {
+          "retailerId": "harveynorman",
+          "retailerName": "Harvey Norman",
+          "price": null,
+          "url": "https://www.harveynorman.com.au/catalogsearch/result/?q=838309-5110(TV-SPEAKER-BLK)",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:48.839Z",
+          "matchConfidence": "fallback"
+        },
+        {
+          "retailerId": "officeworks",
+          "retailerName": "Officeworks",
+          "price": null,
+          "url": "https://www.officeworks.com.au/shop/officeworks/search?q=BOSE%20838309-5110(TV-SPEAKER-BLK)",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:23.651Z",
+          "matchConfidence": "fallback"
+        }
+      ]
+    },
+    {
+      "id": "ffalcon-ff55u65a",
+      "title": "FFalcon 55\" U65A 4K LED Google TV [2026]",
+      "brand": "FFALCON",
+      "modelCode": "FF55U65A",
+      "category": "tvs",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/895868-Product-0-I-639125221203175619.jpg?v=1776925385",
+      "rrp": 599,
+      "bestPrice": 449,
+      "bestRetailerId": "jbhifi",
+      "savingsDollars": 150,
+      "savingsPercent": 25,
+      "trackedLow": 449,
+      "trackedAvg": 449,
+      "dropVsAvgPercent": 0,
+      "daysOnSale": 1,
+      "firstSeenOnSale": "2026-11-28",
+      "lastUpdated": "2026-11-27T22:03:21.520Z",
+      "offers": [
+        {
+          "retailerId": "jbhifi",
+          "retailerName": "JB Hi-Fi",
+          "price": 449,
+          "wasPrice": 499,
+          "url": "https://www.jbhifi.com.au/products/ffalcon-55-u65a-4k-led-google-tv-2026",
+          "isSearchFallback": false,
+          "inStock": true,
+          "lastChecked": "2026-11-27T22:03:21.520Z",
+          "matchConfidence": "spine"
+        },
+        {
+          "retailerId": "goodguys",
+          "retailerName": "The Good Guys",
+          "price": 449,
+          "wasPrice": 599,
+          "url": "https://www.thegoodguys.com.au/ffalcon-55-inches-u65a-4k-led-google-tv-2026-ff55u65a",
+          "isSearchFallback": false,
+          "inStock": true,
+          "lastChecked": "2026-11-27T22:03:22.190Z",
+          "matchConfidence": "exact-model"
+        },
+        {
+          "retailerId": "amazon",
+          "retailerName": "Amazon AU",
+          "price": null,
+          "url": "https://www.amazon.com.au/s?k=FF55U65A",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:24.913Z",
+          "matchConfidence": "fallback"
+        },
+        {
+          "retailerId": "harveynorman",
+          "retailerName": "Harvey Norman",
+          "price": null,
+          "url": "https://www.harveynorman.com.au/catalogsearch/result/?q=FF55U65A",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:48.839Z",
+          "matchConfidence": "fallback"
+        },
+        {
+          "retailerId": "officeworks",
+          "retailerName": "Officeworks",
+          "price": null,
+          "url": "https://www.officeworks.com.au/shop/officeworks/search?q=FFALCON%20FF55U65A",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:23.220Z",
+          "matchConfidence": "fallback"
+        }
+      ]
+    },
+    {
+      "id": "jbl-899246",
+      "title": "JBL PartyBox On The Go 2 Plus with EasySing AI Karaoke Mics (Black)",
+      "brand": "JBL",
+      "modelCode": null,
+      "category": "audio",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/899246-Product-0-I-639196848008927115.jpg?v=1784088065",
+      "rrp": 599,
+      "bestPrice": 449,
+      "bestRetailerId": "jbhifi",
+      "savingsDollars": 150,
+      "savingsPercent": 25,
+      "trackedLow": 449,
+      "trackedAvg": 449,
+      "dropVsAvgPercent": 0,
+      "daysOnSale": 1,
+      "firstSeenOnSale": "2026-11-28",
+      "lastUpdated": "2026-11-27T22:03:21.520Z",
+      "offers": [
+        {
+          "retailerId": "jbhifi",
+          "retailerName": "JB Hi-Fi",
+          "price": 449,
+          "wasPrice": 599,
+          "url": "https://www.jbhifi.com.au/products/jbl-partybox-on-the-go-2-plus-with-easysing-ai-karaoke-mics-black",
+          "isSearchFallback": false,
+          "inStock": true,
+          "lastChecked": "2026-11-27T22:03:21.520Z",
+          "matchConfidence": "spine"
+        },
+        {
+          "retailerId": "amazon",
+          "retailerName": "Amazon AU",
+          "price": null,
+          "url": "https://www.amazon.com.au/s?k=JBL%20JBL%20PartyBox%20On%20The%20Go%202",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:41.214Z",
+          "matchConfidence": "fallback"
+        },
+        {
+          "retailerId": "harveynorman",
+          "retailerName": "Harvey Norman",
+          "price": null,
+          "url": "https://www.harveynorman.com.au/catalogsearch/result/?q=JBL%20PartyBox%20On%20The%20Go%202%20Plus%20with%20EasySing%20AI%20Karaoke%20Mics%20(Black)",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:48.839Z",
+          "matchConfidence": "fallback"
+        },
+        {
+          "retailerId": "officeworks",
+          "retailerName": "Officeworks",
+          "price": null,
+          "url": "https://www.officeworks.com.au/shop/officeworks/search?q=JBL%20PartyBox%20On%20The%20Go%202",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:23.664Z",
+          "matchConfidence": "fallback"
+        },
+        {
+          "retailerId": "goodguys",
+          "retailerName": "The Good Guys",
+          "price": null,
+          "url": "https://www.thegoodguys.com.au/search?q=JBL%20JBL%20PartyBox%20On%20The%20Go%202%20Plus%20with%20EasySing%20AI%20Karaoke%20Mics%20(Black)",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:22.808Z",
+          "matchConfidence": "fallback"
+        }
+      ]
+    },
+    {
+      "id": "tcl-65p7ls",
+      "title": "TCL 65\" P7LS QLED 4K UHD Google TV with Gemini [2026]",
+      "brand": "TCL",
+      "modelCode": "65P7LS",
+      "category": "tvs",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/896047-Product-0-I-639131846402703186.jpg?v=1777588582",
+      "rrp": 1095,
+      "bestPrice": 844,
+      "bestRetailerId": "jbhifi",
+      "savingsDollars": 251,
+      "savingsPercent": 23,
+      "trackedLow": 844,
+      "trackedAvg": 844,
+      "dropVsAvgPercent": 0,
+      "daysOnSale": 1,
+      "firstSeenOnSale": "2026-11-28",
+      "lastUpdated": "2026-11-27T22:03:21.520Z",
+      "offers": [
+        {
+          "retailerId": "jbhifi",
+          "retailerName": "JB Hi-Fi",
+          "price": 844,
+          "wasPrice": 995,
+          "url": "https://www.jbhifi.com.au/products/tcl-65-p7ls-qled-4k-uhd-google-tv-with-gemini-2026",
+          "isSearchFallback": false,
+          "inStock": true,
+          "lastChecked": "2026-11-27T22:03:21.520Z",
+          "matchConfidence": "spine"
+        },
+        {
+          "retailerId": "goodguys",
+          "retailerName": "The Good Guys",
+          "price": 845,
+          "wasPrice": 1095,
+          "url": "https://www.thegoodguys.com.au/tcl-65-inches-p7ls-qled-google-tv-with-gemini-2026-65p7ls",
+          "isSearchFallback": false,
+          "inStock": true,
+          "lastChecked": "2026-11-27T22:03:22.190Z",
+          "matchConfidence": "exact-model"
+        },
+        {
+          "retailerId": "amazon",
+          "retailerName": "Amazon AU",
+          "price": null,
+          "url": "https://www.amazon.com.au/s?k=65P7LS",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:24.402Z",
+          "matchConfidence": "fallback"
+        },
+        {
+          "retailerId": "harveynorman",
+          "retailerName": "Harvey Norman",
+          "price": null,
+          "url": "https://www.harveynorman.com.au/catalogsearch/result/?q=65P7LS",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:48.839Z",
+          "matchConfidence": "fallback"
+        },
+        {
+          "retailerId": "officeworks",
+          "retailerName": "Officeworks",
+          "price": null,
+          "url": "https://www.officeworks.com.au/shop/officeworks/search?q=TCL%2065P7LS",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:23.220Z",
+          "matchConfidence": "fallback"
+        }
+      ]
+    },
+    {
+      "id": "apple-mh304xa",
+      "title": "Apple iPad Air 11-inch M4 128GB Wi-Fi (Space Grey)",
+      "brand": "APPLE",
+      "modelCode": "MH304X/A",
+      "category": "tablets",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/807677-Product-0-I-639080814003393094.jpg?v=1772484665",
+      "rrp": 1249,
+      "bestPrice": 988,
+      "bestRetailerId": "officeworks",
+      "savingsDollars": 261,
+      "savingsPercent": 21,
+      "trackedLow": 988,
+      "trackedAvg": 988,
+      "dropVsAvgPercent": 0,
+      "daysOnSale": 1,
+      "firstSeenOnSale": "2026-11-28",
+      "lastUpdated": "2026-11-27T22:03:21.520Z",
+      "offers": [
+        {
+          "retailerId": "officeworks",
+          "retailerName": "Officeworks",
+          "price": 988,
+          "url": "https://www.officeworks.com.au/shop/officeworks/p/ipad-air-m4-11-wifi-128gb-space-grey-ipam411wgy",
+          "isSearchFallback": false,
+          "inStock": true,
+          "lastChecked": "2026-11-27T22:03:23.548Z",
+          "matchConfidence": "exact-model"
+        },
+        {
+          "retailerId": "jbhifi",
+          "retailerName": "JB Hi-Fi",
+          "price": 999,
+          "wasPrice": 1249,
+          "url": "https://www.jbhifi.com.au/products/apple-ipad-air-11-inch-m4-128gb-wi-fi-space-grey",
+          "isSearchFallback": false,
+          "inStock": true,
+          "lastChecked": "2026-11-27T22:03:21.520Z",
+          "matchConfidence": "spine"
+        },
+        {
+          "retailerId": "goodguys",
+          "retailerName": "The Good Guys",
+          "price": 999,
+          "wasPrice": 1249,
+          "url": "https://www.thegoodguys.com.au/apple-ipad-air-11-inches-m4-wi-fi-128gb-space-grey-mh304xa",
+          "isSearchFallback": false,
+          "inStock": true,
+          "lastChecked": "2026-11-27T22:03:22.593Z",
+          "matchConfidence": "exact-model"
+        },
+        {
+          "retailerId": "amazon",
+          "retailerName": "Amazon AU",
+          "price": null,
+          "url": "https://www.amazon.com.au/s?k=MH304X%2FA",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:34.602Z",
+          "matchConfidence": "fallback"
+        },
+        {
+          "retailerId": "harveynorman",
+          "retailerName": "Harvey Norman",
+          "price": null,
+          "url": "https://www.harveynorman.com.au/catalogsearch/result/?q=MH304X%2FA",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:48.839Z",
+          "matchConfidence": "fallback"
+        }
+      ]
+    },
+    {
+      "id": "apple-mh334xa",
+      "title": "Apple iPad Air 11-inch M4 128GB Wi-Fi (Starlight)",
+      "brand": "APPLE",
+      "modelCode": "MH334X/A",
+      "category": "tablets",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/807679-Product-0-I-639080814603195641.jpg?v=1772484726",
+      "rrp": 1249,
+      "bestPrice": 988,
+      "bestRetailerId": "officeworks",
+      "savingsDollars": 261,
+      "savingsPercent": 21,
+      "trackedLow": 988,
+      "trackedAvg": 988,
+      "dropVsAvgPercent": 0,
+      "daysOnSale": 1,
+      "firstSeenOnSale": "2026-11-28",
+      "lastUpdated": "2026-11-27T22:03:21.520Z",
+      "offers": [
+        {
+          "retailerId": "officeworks",
+          "retailerName": "Officeworks",
+          "price": 988,
+          "url": "https://www.officeworks.com.au/shop/officeworks/p/ipad-air-m4-11-wifi-128gb-starlight-ipam411wsl",
+          "isSearchFallback": false,
+          "inStock": true,
+          "lastChecked": "2026-11-27T22:03:23.554Z",
+          "matchConfidence": "exact-model"
+        },
+        {
+          "retailerId": "jbhifi",
+          "retailerName": "JB Hi-Fi",
+          "price": 999,
+          "wasPrice": 1249,
+          "url": "https://www.jbhifi.com.au/products/apple-ipad-air-11-inch-m4-128gb-wi-fi-starlight",
+          "isSearchFallback": false,
+          "inStock": true,
+          "lastChecked": "2026-11-27T22:03:21.520Z",
+          "matchConfidence": "spine"
+        },
+        {
+          "retailerId": "goodguys",
+          "retailerName": "The Good Guys",
+          "price": 999,
+          "wasPrice": 1249,
+          "url": "https://www.thegoodguys.com.au/apple-ipad-air-11-inches-m4-wi-fi-128gb-starlight-mh334xa",
+          "isSearchFallback": false,
+          "inStock": true,
+          "lastChecked": "2026-11-27T22:03:22.631Z",
+          "matchConfidence": "exact-model"
+        },
+        {
+          "retailerId": "amazon",
+          "retailerName": "Amazon AU",
+          "price": null,
+          "url": "https://www.amazon.com.au/s?k=MH334X%2FA",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:35.614Z",
+          "matchConfidence": "fallback"
+        },
+        {
+          "retailerId": "harveynorman",
+          "retailerName": "Harvey Norman",
+          "price": null,
+          "url": "https://www.harveynorman.com.au/catalogsearch/result/?q=MH334X%2FA",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:48.839Z",
+          "matchConfidence": "fallback"
+        }
+      ]
+    },
+    {
+      "id": "steelseries-890843",
+      "title": "SteelSeries Arctis Nova Pro Omni Gaming Headset (Black)",
+      "brand": "STEELSERIES",
+      "modelCode": null,
+      "category": "headphones",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/890843-Product-0-I-639122610614152473.jpg?v=1776664324",
+      "rrp": 879,
+      "bestPrice": 697,
+      "bestRetailerId": "jbhifi",
+      "savingsDollars": 182,
+      "savingsPercent": 21,
+      "trackedLow": 697,
+      "trackedAvg": 697,
+      "dropVsAvgPercent": 0,
+      "daysOnSale": 1,
+      "firstSeenOnSale": "2026-11-28",
+      "lastUpdated": "2026-11-27T22:03:21.520Z",
+      "offers": [
+        {
+          "retailerId": "jbhifi",
+          "retailerName": "JB Hi-Fi",
+          "price": 697,
+          "wasPrice": 879,
+          "url": "https://www.jbhifi.com.au/products/steelseries-arctis-nova-pro-omni-gaming-headset-black",
+          "isSearchFallback": false,
+          "inStock": true,
+          "lastChecked": "2026-11-27T22:03:21.520Z",
+          "matchConfidence": "spine"
+        },
+        {
+          "retailerId": "amazon",
+          "retailerName": "Amazon AU",
+          "price": null,
+          "url": "https://www.amazon.com.au/s?k=STEELSERIES%20SteelSeries%20Arctis%20Nova%20Pro%20Omni%20Gaming",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:38.170Z",
+          "matchConfidence": "fallback"
+        },
+        {
+          "retailerId": "harveynorman",
+          "retailerName": "Harvey Norman",
+          "price": null,
+          "url": "https://www.harveynorman.com.au/catalogsearch/result/?q=SteelSeries%20Arctis%20Nova%20Pro%20Omni%20Gaming%20Headset%20(Black)",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:48.839Z",
+          "matchConfidence": "fallback"
+        },
+        {
+          "retailerId": "officeworks",
+          "retailerName": "Officeworks",
+          "price": null,
+          "url": "https://www.officeworks.com.au/shop/officeworks/search?q=SteelSeries%20Arctis%20Nova%20Pro%20Omni%20Gaming",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:23.584Z",
+          "matchConfidence": "fallback"
+        },
+        {
+          "retailerId": "goodguys",
+          "retailerName": "The Good Guys",
+          "price": null,
+          "url": "https://www.thegoodguys.com.au/search?q=STEELSERIES%20SteelSeries%20Arctis%20Nova%20Pro%20Omni%20Gaming%20Headset%20(Black)",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:22.704Z",
+          "matchConfidence": "fallback"
+        }
+      ]
+    },
+    {
+      "id": "apple-meh34xa",
+      "title": "Apple Watch SE 3 40mm Starlight Aluminium Case GPS Sport Band (S/M) [2025]",
+      "brand": "APPLE",
+      "modelCode": "MEH34X/A",
+      "category": "smartwatches",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/835909-Product-0-I-638930674804761951.jpg?v=1757470745",
+      "rrp": 399,
+      "bestPrice": 317,
+      "bestRetailerId": "officeworks",
+      "savingsDollars": 82,
+      "savingsPercent": 21,
+      "trackedLow": 317,
+      "trackedAvg": 317,
+      "dropVsAvgPercent": 0,
+      "daysOnSale": 1,
+      "firstSeenOnSale": "2026-11-28",
+      "lastUpdated": "2026-11-27T22:03:21.520Z",
+      "offers": [
+        {
+          "retailerId": "officeworks",
+          "retailerName": "Officeworks",
+          "price": 317,
+          "url": "https://www.officeworks.com.au/shop/officeworks/p/apple-watch-se3-gps-40mm-sports-band-s-starlight-wsega0lb2l",
+          "isSearchFallback": false,
+          "inStock": false,
+          "lastChecked": "2026-11-27T22:03:23.785Z",
+          "matchConfidence": "exact-model"
+        },
+        {
+          "retailerId": "jbhifi",
+          "retailerName": "JB Hi-Fi",
+          "price": 319,
+          "wasPrice": 399,
+          "url": "https://www.jbhifi.com.au/products/apple-watch-se-3-40mm-starlight-aluminium-case-gps-sport-band-s-m-2025",
+          "isSearchFallback": false,
+          "inStock": true,
+          "lastChecked": "2026-11-27T22:03:21.520Z",
+          "matchConfidence": "spine"
+        },
+        {
+          "retailerId": "goodguys",
+          "retailerName": "The Good Guys",
+          "price": 319,
+          "wasPrice": 399,
+          "url": "https://www.thegoodguys.com.au/apple-watch-se-3-gps-40mm-starlight-aluminium-case-with-starlight-sport-band-sm-meh34xa",
+          "isSearchFallback": false,
+          "inStock": true,
+          "lastChecked": "2026-11-27T22:03:23.077Z",
+          "matchConfidence": "exact-model"
+        },
+        {
+          "retailerId": "amazon",
+          "retailerName": "Amazon AU",
+          "price": null,
+          "url": "https://www.amazon.com.au/s?k=MEH34X%2FA",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:47.819Z",
+          "matchConfidence": "fallback"
+        },
+        {
+          "retailerId": "harveynorman",
+          "retailerName": "Harvey Norman",
+          "price": null,
+          "url": "https://www.harveynorman.com.au/catalogsearch/result/?q=MEH34X%2FA",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:48.839Z",
+          "matchConfidence": "fallback"
+        }
+      ]
+    },
+    {
+      "id": "jbl-812171",
+      "title": "JBL Charge 6 Portable Bluetooth Speaker (Black)",
+      "brand": "JBL",
+      "modelCode": null,
+      "category": "audio",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/812171-Product-0-I-638856269405081321_02d6b266-30e0-4289-b73d-5d802b09fe75.jpg?v=1750030754",
+      "rrp": 249,
+      "bestPrice": 199,
+      "bestRetailerId": "jbhifi",
+      "savingsDollars": 50,
+      "savingsPercent": 20,
+      "trackedLow": 199,
+      "trackedAvg": 199,
+      "dropVsAvgPercent": 0,
+      "daysOnSale": 1,
+      "firstSeenOnSale": "2026-11-28",
+      "lastUpdated": "2026-11-27T22:03:21.520Z",
+      "offers": [
+        {
+          "retailerId": "jbhifi",
+          "retailerName": "JB Hi-Fi",
+          "price": 199,
+          "wasPrice": 249,
+          "url": "https://www.jbhifi.com.au/products/jbl-charge-6-portable-bluetooth-speaker-black",
+          "isSearchFallback": false,
+          "inStock": true,
+          "lastChecked": "2026-11-27T22:03:21.520Z",
+          "matchConfidence": "spine"
+        },
+        {
+          "retailerId": "amazon",
+          "retailerName": "Amazon AU",
+          "price": null,
+          "url": "https://www.amazon.com.au/s?k=JBL%20JBL%20Charge%206%20Portable%20Bluetooth%20Speaker",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:40.195Z",
+          "matchConfidence": "fallback"
+        },
+        {
+          "retailerId": "harveynorman",
+          "retailerName": "Harvey Norman",
+          "price": null,
+          "url": "https://www.harveynorman.com.au/catalogsearch/result/?q=JBL%20Charge%206%20Portable%20Bluetooth%20Speaker%20(Black)",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:48.839Z",
+          "matchConfidence": "fallback"
+        },
+        {
+          "retailerId": "officeworks",
+          "retailerName": "Officeworks",
+          "price": null,
+          "url": "https://www.officeworks.com.au/shop/officeworks/search?q=JBL%20Charge%206%20Portable%20Bluetooth%20Speaker",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:23.644Z",
+          "matchConfidence": "fallback"
+        },
+        {
+          "retailerId": "goodguys",
+          "retailerName": "The Good Guys",
+          "price": null,
+          "url": "https://www.thegoodguys.com.au/search?q=JBL%20JBL%20Charge%206%20Portable%20Bluetooth%20Speaker%20(Black)",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:22.791Z",
+          "matchConfidence": "fallback"
+        }
+      ]
+    },
+    {
+      "id": "logitech-g-910007778prox2",
+      "title": "Logitech G PRO X2 SUPERSTRIKE LIGHTSPEED Gaming Mouse",
+      "brand": "LOGITECH-G",
+      "modelCode": "910-007778(PROX2)",
+      "category": "keyboards-mice",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/865014-Product-0-I-639046507202442351.jpg?v=1770073211",
+      "rrp": 249,
+      "bestPrice": 199,
+      "bestRetailerId": "jbhifi",
+      "savingsDollars": 50,
+      "savingsPercent": 20,
+      "trackedLow": 199,
+      "trackedAvg": 199,
+      "dropVsAvgPercent": 0,
+      "daysOnSale": 1,
+      "firstSeenOnSale": "2026-11-28",
+      "lastUpdated": "2026-11-27T22:03:21.520Z",
+      "offers": [
+        {
+          "retailerId": "jbhifi",
+          "retailerName": "JB Hi-Fi",
+          "price": 199,
+          "wasPrice": 249,
+          "url": "https://www.jbhifi.com.au/products/logitech-g-pro-x2-superstrike-lightspeed-gaming-mouse",
+          "isSearchFallback": false,
+          "inStock": true,
+          "lastChecked": "2026-11-27T22:03:21.520Z",
+          "matchConfidence": "spine"
+        },
+        {
+          "retailerId": "amazon",
+          "retailerName": "Amazon AU",
+          "price": null,
+          "url": "https://www.amazon.com.au/s?k=910-007778(PROX2)",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:41.725Z",
+          "matchConfidence": "fallback"
+        },
+        {
+          "retailerId": "harveynorman",
+          "retailerName": "Harvey Norman",
+          "price": null,
+          "url": "https://www.harveynorman.com.au/catalogsearch/result/?q=910-007778(PROX2)",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:48.839Z",
+          "matchConfidence": "fallback"
+        },
+        {
+          "retailerId": "officeworks",
+          "retailerName": "Officeworks",
+          "price": null,
+          "url": "https://www.officeworks.com.au/shop/officeworks/search?q=LOGITECH-G%20910-007778(PROX2)",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:23.670Z",
+          "matchConfidence": "fallback"
+        },
+        {
+          "retailerId": "goodguys",
+          "retailerName": "The Good Guys",
+          "price": null,
+          "url": "https://www.thegoodguys.com.au/search?q=910-007778(PROX2)",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:22.818Z",
+          "matchConfidence": "fallback"
+        }
+      ]
+    },
+    {
+      "id": "aoc-27g42e",
+      "title": "AOC 27G42E 27\" FHD 200Hz Gaming Monitor",
+      "brand": "AOC",
+      "modelCode": "27G42E",
+      "category": "monitors",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/781927-Product-0-I-639125139002312331.jpg?v=1776926828",
+      "rrp": 159,
+      "bestPrice": 127,
+      "bestRetailerId": "officeworks",
+      "savingsDollars": 32,
+      "savingsPercent": 20,
+      "trackedLow": 127,
+      "trackedAvg": 127,
+      "dropVsAvgPercent": 0,
+      "daysOnSale": 1,
+      "firstSeenOnSale": "2026-11-28",
+      "lastUpdated": "2026-11-27T22:03:21.520Z",
+      "offers": [
+        {
+          "retailerId": "officeworks",
+          "retailerName": "Officeworks",
+          "price": 127,
+          "url": "https://www.officeworks.com.au/shop/officeworks/p/aoc-27-fhd-200hz-0-3ms-gaming-monitor-27g42e-ao27g42e",
+          "isSearchFallback": false,
+          "inStock": true,
+          "lastChecked": "2026-11-27T22:03:23.446Z",
+          "matchConfidence": "exact-model"
+        },
+        {
+          "retailerId": "jbhifi",
+          "retailerName": "JB Hi-Fi",
+          "price": 129,
+          "wasPrice": 159,
+          "url": "https://www.jbhifi.com.au/products/aoc-27g42e-27-fhd-200hz-gaming-monitor",
+          "isSearchFallback": false,
+          "inStock": true,
+          "lastChecked": "2026-11-27T22:03:21.520Z",
+          "matchConfidence": "spine"
+        },
+        {
+          "retailerId": "amazon",
+          "retailerName": "Amazon AU",
+          "price": null,
+          "url": "https://www.amazon.com.au/s?k=27G42E",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:29.511Z",
+          "matchConfidence": "fallback"
+        },
+        {
+          "retailerId": "harveynorman",
+          "retailerName": "Harvey Norman",
+          "price": null,
+          "url": "https://www.harveynorman.com.au/catalogsearch/result/?q=27G42E",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:48.839Z",
+          "matchConfidence": "fallback"
+        },
+        {
+          "retailerId": "goodguys",
+          "retailerName": "The Good Guys",
+          "price": null,
+          "url": "https://www.thegoodguys.com.au/search?q=27G42E",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:22.419Z",
+          "matchConfidence": "fallback"
+        }
+      ]
+    },
+    {
+      "id": "apple-mh5n4xa",
+      "title": "Apple iPad Air 13-inch M4 128GB Wi-Fi (Space Grey)",
+      "brand": "APPLE",
+      "modelCode": "MH5N4X/A",
+      "category": "tablets",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/807693-Product-0-I-639080832003301755.jpg?v=1772486466",
+      "rrp": 1599,
+      "bestPrice": 1298,
+      "bestRetailerId": "officeworks",
+      "savingsDollars": 301,
+      "savingsPercent": 19,
+      "trackedLow": 1298,
+      "trackedAvg": 1298,
+      "dropVsAvgPercent": 0,
+      "daysOnSale": 1,
+      "firstSeenOnSale": "2026-11-28",
+      "lastUpdated": "2026-11-27T22:03:21.520Z",
+      "offers": [
+        {
+          "retailerId": "officeworks",
+          "retailerName": "Officeworks",
+          "price": 1298,
+          "url": "https://www.officeworks.com.au/shop/officeworks/p/ipad-air-m4-13-wifi-128gb-space-grey-ipam431wgy",
+          "isSearchFallback": false,
+          "inStock": true,
+          "lastChecked": "2026-11-27T22:03:23.549Z",
+          "matchConfidence": "exact-model"
+        },
+        {
+          "retailerId": "jbhifi",
+          "retailerName": "JB Hi-Fi",
+          "price": 1299,
+          "wasPrice": 1599,
+          "url": "https://www.jbhifi.com.au/products/apple-ipad-air-13-inch-m4-128gb-wi-fi-space-grey",
+          "isSearchFallback": false,
+          "inStock": true,
+          "lastChecked": "2026-11-27T22:03:21.520Z",
+          "matchConfidence": "spine"
+        },
+        {
+          "retailerId": "goodguys",
+          "retailerName": "The Good Guys",
+          "price": 1299,
+          "wasPrice": 1599,
+          "url": "https://www.thegoodguys.com.au/apple-ipad-air-13-inches-m4-wi-fi-128gb-space-grey-mh5n4xa",
+          "isSearchFallback": false,
+          "inStock": true,
+          "lastChecked": "2026-11-27T22:03:22.623Z",
+          "matchConfidence": "exact-model"
+        },
+        {
+          "retailerId": "amazon",
+          "retailerName": "Amazon AU",
+          "price": null,
+          "url": "https://www.amazon.com.au/s?k=MH5N4X%2FA",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:35.114Z",
+          "matchConfidence": "fallback"
+        },
+        {
+          "retailerId": "harveynorman",
+          "retailerName": "Harvey Norman",
+          "price": null,
+          "url": "https://www.harveynorman.com.au/catalogsearch/result/?q=MH5N4X%2FA",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:48.839Z",
+          "matchConfidence": "fallback"
+        }
+      ]
+    },
+    {
+      "id": "dji-cpos0000054404",
+      "title": "DJI Osmo Pocket 4 Creator Combo",
+      "brand": "DJI",
+      "modelCode": "CP.OS.00000544.04",
+      "category": "cameras",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/894747-Product-0-I-639119985604270931.jpg?v=1776401826",
+      "rrp": 959,
+      "bestPrice": 788,
+      "bestRetailerId": "officeworks",
+      "savingsDollars": 171,
+      "savingsPercent": 18,
+      "trackedLow": 788,
+      "trackedAvg": 788,
+      "dropVsAvgPercent": 0,
+      "daysOnSale": 1,
+      "firstSeenOnSale": "2026-11-28",
+      "lastUpdated": "2026-11-27T22:03:21.520Z",
+      "offers": [
+        {
+          "retailerId": "officeworks",
+          "retailerName": "Officeworks",
+          "price": 788,
+          "url": "https://www.officeworks.com.au/shop/officeworks/p/dji-osmo-pocket-3-creator-combo-djiospo3cc",
+          "isSearchFallback": false,
+          "inStock": true,
+          "lastChecked": "2026-11-27T22:03:23.719Z",
+          "matchConfidence": "title-brand"
+        },
+        {
+          "retailerId": "jbhifi",
+          "retailerName": "JB Hi-Fi",
+          "price": 888,
+          "wasPrice": 959,
+          "url": "https://www.jbhifi.com.au/products/dji-osmo-pocket-4-creator-combo",
+          "isSearchFallback": false,
+          "inStock": true,
+          "lastChecked": "2026-11-27T22:03:21.520Z",
+          "matchConfidence": "spine"
+        },
+        {
+          "retailerId": "goodguys",
+          "retailerName": "The Good Guys",
+          "price": 888,
+          "wasPrice": 959,
+          "url": "https://www.thegoodguys.com.au/dji-osmo-pocket-4-creator-combo-6802019",
+          "isSearchFallback": false,
+          "inStock": true,
+          "lastChecked": "2026-11-27T22:03:22.971Z",
+          "matchConfidence": "title-brand"
+        },
+        {
+          "retailerId": "amazon",
+          "retailerName": "Amazon AU",
+          "price": null,
+          "url": "https://www.amazon.com.au/s?k=CP.OS.00000544.04",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:44.771Z",
+          "matchConfidence": "fallback"
+        },
+        {
+          "retailerId": "harveynorman",
+          "retailerName": "Harvey Norman",
+          "price": null,
+          "url": "https://www.harveynorman.com.au/catalogsearch/result/?q=CP.OS.00000544.04",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:48.839Z",
+          "matchConfidence": "fallback"
+        }
+      ]
+    },
+    {
+      "id": "whoop-973004000",
+      "title": "WHOOP Peak",
+      "brand": "WHOOP",
+      "modelCode": "973-004-000",
+      "category": "smartwatches",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/814068-Product-0-I-638838298206230685.jpg?v=1748233094",
+      "rrp": 399,
+      "bestPrice": 329,
+      "bestRetailerId": "jbhifi",
+      "savingsDollars": 70,
+      "savingsPercent": 18,
+      "trackedLow": 329,
+      "trackedAvg": 329,
+      "dropVsAvgPercent": 0,
+      "daysOnSale": 1,
+      "firstSeenOnSale": "2026-11-28",
+      "lastUpdated": "2026-11-27T22:03:21.520Z",
+      "offers": [
+        {
+          "retailerId": "jbhifi",
+          "retailerName": "JB Hi-Fi",
+          "price": 329,
+          "wasPrice": 399,
+          "url": "https://www.jbhifi.com.au/products/whoop-peak",
+          "isSearchFallback": false,
+          "inStock": true,
+          "lastChecked": "2026-11-27T22:03:21.520Z",
+          "matchConfidence": "spine"
+        },
+        {
+          "retailerId": "amazon",
+          "retailerName": "Amazon AU",
+          "price": null,
+          "url": "https://www.amazon.com.au/s?k=973-004-000",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:46.803Z",
+          "matchConfidence": "fallback"
+        },
+        {
+          "retailerId": "harveynorman",
+          "retailerName": "Harvey Norman",
+          "price": null,
+          "url": "https://www.harveynorman.com.au/catalogsearch/result/?q=973-004-000",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:48.839Z",
+          "matchConfidence": "fallback"
+        },
+        {
+          "retailerId": "officeworks",
+          "retailerName": "Officeworks",
+          "price": null,
+          "url": "https://www.officeworks.com.au/shop/officeworks/search?q=WHOOP%20973-004-000",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:23.754Z",
+          "matchConfidence": "fallback"
+        },
+        {
+          "retailerId": "goodguys",
+          "retailerName": "The Good Guys",
+          "price": null,
+          "url": "https://www.thegoodguys.com.au/search?q=973-004-000",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:23.064Z",
+          "matchConfidence": "fallback"
+        }
+      ]
+    },
+    {
+      "id": "razer-rz0105630100",
+      "title": "Razer Viper V4 Pro - Wireless Esports Gaming Mouse (Black)",
+      "brand": "RAZER",
+      "modelCode": "RZ01-05630100",
+      "category": "keyboards-mice",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/866241-Product-0-I-639092082605472673.jpg?v=1773611528",
+      "rrp": 279,
+      "bestPrice": 229,
+      "bestRetailerId": "jbhifi",
+      "savingsDollars": 50,
+      "savingsPercent": 18,
+      "trackedLow": 229,
+      "trackedAvg": 229,
+      "dropVsAvgPercent": 0,
+      "daysOnSale": 1,
+      "firstSeenOnSale": "2026-11-28",
+      "lastUpdated": "2026-11-27T22:03:21.520Z",
+      "offers": [
+        {
+          "retailerId": "jbhifi",
+          "retailerName": "JB Hi-Fi",
+          "price": 229,
+          "wasPrice": 279,
+          "url": "https://www.jbhifi.com.au/products/razer-viper-v4-pro-wireless-esports-gaming-mouse-black",
+          "isSearchFallback": false,
+          "inStock": true,
+          "lastChecked": "2026-11-27T22:03:21.520Z",
+          "matchConfidence": "spine"
+        },
+        {
+          "retailerId": "officeworks",
+          "retailerName": "Officeworks",
+          "price": 229,
+          "url": "https://www.officeworks.com.au/shop/officeworks/p/razer-viper-pro-v4-wireless-mouse-black-rzvip4pbk",
+          "isSearchFallback": false,
+          "inStock": true,
+          "lastChecked": "2026-11-27T22:03:23.696Z",
+          "matchConfidence": "exact-model"
+        },
+        {
+          "retailerId": "amazon",
+          "retailerName": "Amazon AU",
+          "price": null,
+          "url": "https://www.amazon.com.au/s?k=RZ01-05630100",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:43.246Z",
+          "matchConfidence": "fallback"
+        },
+        {
+          "retailerId": "harveynorman",
+          "retailerName": "Harvey Norman",
+          "price": null,
+          "url": "https://www.harveynorman.com.au/catalogsearch/result/?q=RZ01-05630100",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:48.839Z",
+          "matchConfidence": "fallback"
+        },
+        {
+          "retailerId": "goodguys",
+          "retailerName": "The Good Guys",
+          "price": null,
+          "url": "https://www.thegoodguys.com.au/search?q=RZ01-05630100",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:22.912Z",
+          "matchConfidence": "fallback"
+        }
+      ]
+    },
+    {
+      "id": "hisense-55q6sau",
+      "title": "Hisense 55\" Q6SAU 4K Hi-QLED Smart TV [2026]",
+      "brand": "HISENSE",
+      "modelCode": "55Q6SAU",
+      "category": "tvs",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/894735-Product-0-I-639268378202454915.jpg?v=1791241087",
+      "rrp": 895,
+      "bestPrice": 745,
+      "bestRetailerId": "jbhifi",
+      "savingsDollars": 150,
+      "savingsPercent": 17,
+      "trackedLow": 745,
+      "trackedAvg": 745,
+      "dropVsAvgPercent": 0,
+      "daysOnSale": 1,
+      "firstSeenOnSale": "2026-11-28",
+      "lastUpdated": "2026-11-27T22:03:21.520Z",
+      "offers": [
+        {
+          "retailerId": "jbhifi",
+          "retailerName": "JB Hi-Fi",
+          "price": 745,
+          "wasPrice": 795,
+          "url": "https://www.jbhifi.com.au/products/hisense-55-q6sau-4k-hi-qled-smart-tv-2026",
+          "isSearchFallback": false,
+          "inStock": true,
+          "lastChecked": "2026-11-27T22:03:21.520Z",
+          "matchConfidence": "spine"
+        },
+        {
+          "retailerId": "goodguys",
+          "retailerName": "The Good Guys",
+          "price": 745,
+          "wasPrice": 895,
+          "url": "https://www.thegoodguys.com.au/hisense-55-inches-q6sau-4k-hi-qled-smart-tv-2026-55q6sau",
+          "isSearchFallback": false,
+          "inStock": true,
+          "lastChecked": "2026-11-27T22:03:22.190Z",
+          "matchConfidence": "exact-model"
+        },
+        {
+          "retailerId": "amazon",
+          "retailerName": "Amazon AU",
+          "price": null,
+          "url": "https://www.amazon.com.au/s?k=55Q6SAU",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:25.414Z",
+          "matchConfidence": "fallback"
+        },
+        {
+          "retailerId": "harveynorman",
+          "retailerName": "Harvey Norman",
+          "price": null,
+          "url": "https://www.harveynorman.com.au/catalogsearch/result/?q=55Q6SAU",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:48.839Z",
+          "matchConfidence": "fallback"
+        },
+        {
+          "retailerId": "officeworks",
+          "retailerName": "Officeworks",
+          "price": null,
+          "url": "https://www.officeworks.com.au/shop/officeworks/search?q=HISENSE%2055Q6SAU",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:23.220Z",
+          "matchConfidence": "fallback"
+        }
+      ]
+    },
+    {
+      "id": "jbl-787868",
+      "title": "JBL PartyBox Stage 320 Portable Party Speaker (Black)",
+      "brand": "JBL",
+      "modelCode": null,
+      "category": "audio",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/787868-Product-0-I-638654220602324772.jpg?v=1730432599",
+      "rrp": 599,
+      "bestPrice": 498,
+      "bestRetailerId": "jbhifi",
+      "savingsDollars": 101,
+      "savingsPercent": 17,
+      "trackedLow": 498,
+      "trackedAvg": 498,
+      "dropVsAvgPercent": 0,
+      "daysOnSale": 1,
+      "firstSeenOnSale": "2026-11-28",
+      "lastUpdated": "2026-11-27T22:03:21.520Z",
+      "offers": [
+        {
+          "retailerId": "jbhifi",
+          "retailerName": "JB Hi-Fi",
+          "price": 498,
+          "wasPrice": 599,
+          "url": "https://www.jbhifi.com.au/products/jbl-partybox-stage-320-portable-party-speaker-black",
+          "isSearchFallback": false,
+          "inStock": true,
+          "lastChecked": "2026-11-27T22:03:21.520Z",
+          "matchConfidence": "spine"
+        },
+        {
+          "retailerId": "amazon",
+          "retailerName": "Amazon AU",
+          "price": null,
+          "url": "https://www.amazon.com.au/s?k=JBL%20JBL%20PartyBox%20Stage%20320%20Portable%20Party",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:39.181Z",
+          "matchConfidence": "fallback"
+        },
+        {
+          "retailerId": "harveynorman",
+          "retailerName": "Harvey Norman",
+          "price": null,
+          "url": "https://www.harveynorman.com.au/catalogsearch/result/?q=JBL%20PartyBox%20Stage%20320%20Portable%20Party%20Speaker%20(Black)",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:48.839Z",
+          "matchConfidence": "fallback"
+        },
+        {
+          "retailerId": "officeworks",
+          "retailerName": "Officeworks",
+          "price": null,
+          "url": "https://www.officeworks.com.au/shop/officeworks/search?q=JBL%20PartyBox%20Stage%20320%20Portable%20Party",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:23.612Z",
+          "matchConfidence": "fallback"
+        },
+        {
+          "retailerId": "goodguys",
+          "retailerName": "The Good Guys",
+          "price": null,
+          "url": "https://www.thegoodguys.com.au/search?q=JBL%20JBL%20PartyBox%20Stage%20320%20Portable%20Party%20Speaker%20(Black)",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:22.735Z",
+          "matchConfidence": "fallback"
+        }
+      ]
+    },
+    {
+      "id": "apple-mhrv4xa",
+      "title": "Apple iPhone 17e 256GB (Black)",
+      "brand": "APPLE",
+      "modelCode": "MHRV4X/A",
+      "category": "phones",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/816161-Product-0-I-639080739605863017.jpg?v=1772477226",
+      "rrp": 1148,
+      "bestPrice": 999,
+      "bestRetailerId": "jbhifi",
+      "savingsDollars": 149,
+      "savingsPercent": 13,
+      "trackedLow": 999,
+      "trackedAvg": 999,
+      "dropVsAvgPercent": 0,
+      "daysOnSale": 1,
+      "firstSeenOnSale": "2026-11-28",
+      "lastUpdated": "2026-11-27T22:03:21.520Z",
+      "offers": [
+        {
+          "retailerId": "jbhifi",
+          "retailerName": "JB Hi-Fi",
+          "price": 999,
+          "wasPrice": 1099,
+          "url": "https://www.jbhifi.com.au/products/apple-iphone-17e-256gb-black",
+          "isSearchFallback": false,
+          "inStock": true,
+          "lastChecked": "2026-11-27T22:03:21.520Z",
+          "matchConfidence": "spine"
+        },
+        {
+          "retailerId": "officeworks",
+          "retailerName": "Officeworks",
+          "price": 999,
+          "url": "https://www.officeworks.com.au/shop/officeworks/p/iphone-17e-256gb-black-ip17ea192b",
+          "isSearchFallback": false,
+          "inStock": true,
+          "lastChecked": "2026-11-27T22:03:23.520Z",
+          "matchConfidence": "exact-model"
+        },
+        {
+          "retailerId": "goodguys",
+          "retailerName": "The Good Guys",
+          "price": 999,
+          "wasPrice": 1148,
+          "url": "https://www.thegoodguys.com.au/apple-iphone-17e-256gb-black-mhrv4xa",
+          "isSearchFallback": false,
+          "inStock": true,
+          "lastChecked": "2026-11-27T22:03:22.542Z",
+          "matchConfidence": "exact-model"
+        },
+        {
+          "retailerId": "amazon",
+          "retailerName": "Amazon AU",
+          "price": null,
+          "url": "https://www.amazon.com.au/s?k=MHRV4X%2FA",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:33.068Z",
+          "matchConfidence": "fallback"
+        },
+        {
+          "retailerId": "harveynorman",
+          "retailerName": "Harvey Norman",
+          "price": null,
+          "url": "https://www.harveynorman.com.au/catalogsearch/result/?q=MHRV4X%2FA",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:48.839Z",
+          "matchConfidence": "fallback"
+        }
+      ]
+    },
+    {
+      "id": "apple-mhrx4xa",
+      "title": "Apple iPhone 17e 256GB (Soft Pink)",
+      "brand": "APPLE",
+      "modelCode": "MHRX4X/A",
+      "category": "phones",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/816162-Product-0-I-639080741403277443.jpg?v=1772477416",
+      "rrp": 1148,
+      "bestPrice": 999,
+      "bestRetailerId": "jbhifi",
+      "savingsDollars": 149,
+      "savingsPercent": 13,
+      "trackedLow": 999,
+      "trackedAvg": 999,
+      "dropVsAvgPercent": 0,
+      "daysOnSale": 1,
+      "firstSeenOnSale": "2026-11-28",
+      "lastUpdated": "2026-11-27T22:03:21.520Z",
+      "offers": [
+        {
+          "retailerId": "jbhifi",
+          "retailerName": "JB Hi-Fi",
+          "price": 999,
+          "wasPrice": 1099,
+          "url": "https://www.jbhifi.com.au/products/apple-iphone-17e-256gb-soft-pink",
+          "isSearchFallback": false,
+          "inStock": true,
+          "lastChecked": "2026-11-27T22:03:21.520Z",
+          "matchConfidence": "spine"
+        },
+        {
+          "retailerId": "officeworks",
+          "retailerName": "Officeworks",
+          "price": 999,
+          "url": "https://www.officeworks.com.au/shop/officeworks/p/iphone-17e-256gb-soft-pink-ip17ea192p",
+          "isSearchFallback": false,
+          "inStock": true,
+          "lastChecked": "2026-11-27T22:03:23.541Z",
+          "matchConfidence": "exact-model"
+        },
+        {
+          "retailerId": "goodguys",
+          "retailerName": "The Good Guys",
+          "price": 999,
+          "wasPrice": 1148,
+          "url": "https://www.thegoodguys.com.au/apple-iphone-17e-256gb-soft-pink-mhrx4xa",
+          "isSearchFallback": false,
+          "inStock": false,
+          "lastChecked": "2026-11-27T22:03:22.564Z",
+          "matchConfidence": "exact-model"
+        },
+        {
+          "retailerId": "amazon",
+          "retailerName": "Amazon AU",
+          "price": null,
+          "url": "https://www.amazon.com.au/s?k=MHRX4X%2FA",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:33.587Z",
+          "matchConfidence": "fallback"
+        },
+        {
+          "retailerId": "harveynorman",
+          "retailerName": "Harvey Norman",
+          "price": null,
+          "url": "https://www.harveynorman.com.au/catalogsearch/result/?q=MHRX4X%2FA",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:48.839Z",
+          "matchConfidence": "fallback"
+        }
+      ]
+    },
+    {
+      "id": "logitech-910007565mxmaster4",
+      "title": "Logitech MX Master 4 Mouse (Graphite)",
+      "brand": "LOGITECH",
+      "modelCode": "910-007565(MXMASTER4)",
+      "category": "keyboards-mice",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/812444-Product-0-I-638941138205263282.jpg?v=1758517086",
+      "rrp": 199,
+      "bestPrice": 178,
+      "bestRetailerId": "officeworks",
+      "savingsDollars": 21,
+      "savingsPercent": 11,
+      "trackedLow": 178,
+      "trackedAvg": 178,
+      "dropVsAvgPercent": 0,
+      "daysOnSale": 1,
+      "firstSeenOnSale": "2026-11-28",
+      "lastUpdated": "2026-11-27T22:03:21.520Z",
+      "offers": [
+        {
+          "retailerId": "officeworks",
+          "retailerName": "Officeworks",
+          "price": 178,
+          "url": "https://www.officeworks.com.au/shop/officeworks/p/logitech-mx-master-4-wireless-mouse-graphite-logi007565",
+          "isSearchFallback": false,
+          "inStock": true,
+          "lastChecked": "2026-11-27T22:03:23.684Z",
+          "matchConfidence": "title-brand"
+        },
+        {
+          "retailerId": "jbhifi",
+          "retailerName": "JB Hi-Fi",
+          "price": 179,
+          "wasPrice": 199,
+          "url": "https://www.jbhifi.com.au/products/logitech-mx-master-4-mouse-graphite",
+          "isSearchFallback": false,
+          "inStock": true,
+          "lastChecked": "2026-11-27T22:03:21.520Z",
+          "matchConfidence": "spine"
+        },
+        {
+          "retailerId": "goodguys",
+          "retailerName": "The Good Guys",
+          "price": 179,
+          "wasPrice": 199,
+          "url": "https://www.thegoodguys.com.au/logitech-mx-master-4-wireless-mouse-graphite-910-007565",
+          "isSearchFallback": false,
+          "inStock": true,
+          "lastChecked": "2026-11-27T22:03:22.842Z",
+          "matchConfidence": "title-brand"
+        },
+        {
+          "retailerId": "amazon",
+          "retailerName": "Amazon AU",
+          "price": null,
+          "url": "https://www.amazon.com.au/s?k=910-007565(MXMASTER4)",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:42.235Z",
+          "matchConfidence": "fallback"
+        },
+        {
+          "retailerId": "harveynorman",
+          "retailerName": "Harvey Norman",
+          "price": null,
+          "url": "https://www.harveynorman.com.au/catalogsearch/result/?q=910-007565(MXMASTER4)",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:48.839Z",
+          "matchConfidence": "fallback"
+        }
+      ]
+    },
+    {
+      "id": "bose-8901010100qcuh2blk",
+      "title": "Bose QuietComfort Ultra Noise Cancelling Headphones Gen 2 (Black)",
+      "brand": "BOSE",
+      "modelCode": "890101-0100(QCUH2-BLK)",
+      "category": "headphones",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/833201-Product-0-I-638923857606696428.jpg?v=1756789026",
+      "rrp": 549,
+      "bestPrice": 499,
+      "bestRetailerId": "jbhifi",
+      "savingsDollars": 50,
+      "savingsPercent": 9,
+      "trackedLow": 499,
+      "trackedAvg": 499,
+      "dropVsAvgPercent": 0,
+      "daysOnSale": 1,
+      "firstSeenOnSale": "2026-11-28",
+      "lastUpdated": "2026-11-27T22:03:21.520Z",
+      "offers": [
+        {
+          "retailerId": "jbhifi",
+          "retailerName": "JB Hi-Fi",
+          "price": 499,
+          "wasPrice": 549,
+          "url": "https://www.jbhifi.com.au/products/bose-quietcomfort-ultra-noise-cancelling-headphones-gen-2-black",
+          "isSearchFallback": false,
+          "inStock": true,
+          "lastChecked": "2026-11-27T22:03:21.520Z",
+          "matchConfidence": "spine"
+        },
+        {
+          "retailerId": "amazon",
+          "retailerName": "Amazon AU",
+          "price": null,
+          "url": "https://www.amazon.com.au/s?k=890101-0100(QCUH2-BLK)",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:37.145Z",
+          "matchConfidence": "fallback"
+        },
+        {
+          "retailerId": "harveynorman",
+          "retailerName": "Harvey Norman",
+          "price": null,
+          "url": "https://www.harveynorman.com.au/catalogsearch/result/?q=890101-0100(QCUH2-BLK)",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:48.839Z",
+          "matchConfidence": "fallback"
+        },
+        {
+          "retailerId": "officeworks",
+          "retailerName": "Officeworks",
+          "price": null,
+          "url": "https://www.officeworks.com.au/shop/officeworks/search?q=BOSE%20890101-0100(QCUH2-BLK)",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:23.577Z",
+          "matchConfidence": "fallback"
+        },
+        {
+          "retailerId": "goodguys",
+          "retailerName": "The Good Guys",
+          "price": null,
+          "url": "https://www.thegoodguys.com.au/search?q=890101-0100(QCUH2-BLK)",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:22.680Z",
+          "matchConfidence": "fallback"
+        }
+      ]
+    },
+    {
+      "id": "bose-8843670100qcblk",
+      "title": "Bose QuietComfort Noise Cancelling Headphones (Black)",
+      "brand": "BOSE",
+      "modelCode": "884367-0100(QC-BLK)",
+      "category": "headphones",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/659957-Product-0-I-638303307604034509_60044264-39cc-45e9-952c-af61747eaa27.jpg?v=1728617014",
+      "rrp": 329,
+      "bestPrice": 299,
+      "bestRetailerId": "jbhifi",
+      "savingsDollars": 30,
+      "savingsPercent": 9,
+      "trackedLow": 299,
+      "trackedAvg": 299,
+      "dropVsAvgPercent": 0,
+      "daysOnSale": 1,
+      "firstSeenOnSale": "2026-11-28",
+      "lastUpdated": "2026-11-27T22:03:21.520Z",
+      "offers": [
+        {
+          "retailerId": "jbhifi",
+          "retailerName": "JB Hi-Fi",
+          "price": 299,
+          "wasPrice": 329,
+          "url": "https://www.jbhifi.com.au/products/bose-quietcomfort-noise-cancelling-headphones-black",
+          "isSearchFallback": false,
+          "inStock": true,
+          "lastChecked": "2026-11-27T22:03:21.520Z",
+          "matchConfidence": "spine"
+        },
+        {
+          "retailerId": "amazon",
+          "retailerName": "Amazon AU",
+          "price": null,
+          "url": "https://www.amazon.com.au/s?k=884367-0100(QC-BLK)",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:37.654Z",
+          "matchConfidence": "fallback"
+        },
+        {
+          "retailerId": "harveynorman",
+          "retailerName": "Harvey Norman",
+          "price": null,
+          "url": "https://www.harveynorman.com.au/catalogsearch/result/?q=884367-0100(QC-BLK)",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:48.839Z",
+          "matchConfidence": "fallback"
+        },
+        {
+          "retailerId": "officeworks",
+          "retailerName": "Officeworks",
+          "price": null,
+          "url": "https://www.officeworks.com.au/shop/officeworks/search?q=BOSE%20884367-0100(QC-BLK)",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:23.579Z",
+          "matchConfidence": "fallback"
+        },
+        {
+          "retailerId": "goodguys",
+          "retailerName": "The Good Guys",
+          "price": null,
+          "url": "https://www.thegoodguys.com.au/search?q=884367-0100(QC-BLK)",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:22.703Z",
+          "matchConfidence": "fallback"
+        }
+      ]
+    },
+    {
+      "id": "jbl-842133",
+      "title": "JBL PartyBox Encore Essential 2 Portable Party Speaker",
+      "brand": "JBL",
+      "modelCode": null,
+      "category": "audio",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/842133-Product-0-I-638958979223728453.jpg?v=1760302987",
+      "rrp": 329,
+      "bestPrice": 299,
+      "bestRetailerId": "jbhifi",
+      "savingsDollars": 30,
+      "savingsPercent": 9,
+      "trackedLow": 299,
+      "trackedAvg": 299,
+      "dropVsAvgPercent": 0,
+      "daysOnSale": 1,
+      "firstSeenOnSale": "2026-11-28",
+      "lastUpdated": "2026-11-27T22:03:21.520Z",
+      "offers": [
+        {
+          "retailerId": "jbhifi",
+          "retailerName": "JB Hi-Fi",
+          "price": 299,
+          "wasPrice": 329,
+          "url": "https://www.jbhifi.com.au/products/jbl-partybox-encore-essential-2-portable-party-speaker",
+          "isSearchFallback": false,
+          "inStock": true,
+          "lastChecked": "2026-11-27T22:03:21.520Z",
+          "matchConfidence": "spine"
+        },
+        {
+          "retailerId": "officeworks",
+          "retailerName": "Officeworks",
+          "price": 299,
+          "url": "https://www.officeworks.com.au/shop/officeworks/p/jbl-partybox-encore-essential-2-portable-speaker-jbleness2",
+          "isSearchFallback": false,
+          "inStock": true,
+          "lastChecked": "2026-11-27T22:03:23.617Z",
+          "matchConfidence": "title-brand"
+        },
+        {
+          "retailerId": "amazon",
+          "retailerName": "Amazon AU",
+          "price": null,
+          "url": "https://www.amazon.com.au/s?k=JBL%20JBL%20PartyBox%20Encore%20Essential%202%20Portable",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:39.688Z",
+          "matchConfidence": "fallback"
+        },
+        {
+          "retailerId": "harveynorman",
+          "retailerName": "Harvey Norman",
+          "price": null,
+          "url": "https://www.harveynorman.com.au/catalogsearch/result/?q=JBL%20PartyBox%20Encore%20Essential%202%20Portable%20Party%20Speaker",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:48.839Z",
+          "matchConfidence": "fallback"
+        },
+        {
+          "retailerId": "goodguys",
+          "retailerName": "The Good Guys",
+          "price": null,
+          "url": "https://www.thegoodguys.com.au/search?q=JBL%20JBL%20PartyBox%20Encore%20Essential%202%20Portable%20Party%20Speaker",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:22.760Z",
+          "matchConfidence": "fallback"
+        }
+      ]
+    },
+    {
+      "id": "dji-cpma0000089503",
+      "title": "DJI Mini 5 Pro Drone Fly More Combo Plus (DJI RC2)",
+      "brand": "DJI",
+      "modelCode": "CP.MA.00000895.03",
+      "category": "cameras",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/833173-Product-0-I-638935777806427365.jpg?v=1758080046",
+      "rrp": 1799,
+      "bestPrice": 1698,
+      "bestRetailerId": "jbhifi",
+      "savingsDollars": 101,
+      "savingsPercent": 6,
+      "trackedLow": 1698,
+      "trackedAvg": 1698,
+      "dropVsAvgPercent": 0,
+      "daysOnSale": 1,
+      "firstSeenOnSale": "2026-11-28",
+      "lastUpdated": "2026-11-27T22:03:21.520Z",
+      "offers": [
+        {
+          "retailerId": "jbhifi",
+          "retailerName": "JB Hi-Fi",
+          "price": 1698,
+          "wasPrice": 1799,
+          "url": "https://www.jbhifi.com.au/products/dji-mini-5-pro-drone-fly-more-combo-plus-dji-rc2",
+          "isSearchFallback": false,
+          "inStock": true,
+          "lastChecked": "2026-11-27T22:03:21.520Z",
+          "matchConfidence": "spine"
+        },
+        {
+          "retailerId": "officeworks",
+          "retailerName": "Officeworks",
+          "price": 1799,
+          "url": "https://www.officeworks.com.au/shop/officeworks/p/dji-mini-5-pro-fly-more-combo-plus-dji6650695",
+          "isSearchFallback": false,
+          "inStock": true,
+          "lastChecked": "2026-11-27T22:03:23.723Z",
+          "matchConfidence": "exact-model"
+        },
+        {
+          "retailerId": "amazon",
+          "retailerName": "Amazon AU",
+          "price": null,
+          "url": "https://www.amazon.com.au/s?k=CP.MA.00000895.03",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:45.785Z",
+          "matchConfidence": "fallback"
+        },
+        {
+          "retailerId": "harveynorman",
+          "retailerName": "Harvey Norman",
+          "price": null,
+          "url": "https://www.harveynorman.com.au/catalogsearch/result/?q=CP.MA.00000895.03",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:48.839Z",
+          "matchConfidence": "fallback"
+        },
+        {
+          "retailerId": "goodguys",
+          "retailerName": "The Good Guys",
+          "price": null,
+          "url": "https://www.thegoodguys.com.au/search?q=CP.MA.00000895.03",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:23.033Z",
+          "matchConfidence": "fallback"
+        }
+      ]
+    },
+    {
+      "id": "dji-cpos0000066201",
+      "title": "DJI Osmo Pocket 4P Vlog Combo",
+      "brand": "DJI",
+      "modelCode": "CP.OS.00000662.01",
+      "category": "cameras",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/906438-Product-0-I-639209607604237076.jpg?v=1785364025",
+      "rrp": 1099,
+      "bestPrice": 1038,
+      "bestRetailerId": "jbhifi",
+      "savingsDollars": 61,
+      "savingsPercent": 6,
+      "trackedLow": 1038,
+      "trackedAvg": 1038,
+      "dropVsAvgPercent": 0,
+      "daysOnSale": 1,
+      "firstSeenOnSale": "2026-11-28",
+      "lastUpdated": "2026-11-27T22:03:21.520Z",
+      "offers": [
+        {
+          "retailerId": "jbhifi",
+          "retailerName": "JB Hi-Fi",
+          "price": 1038,
+          "wasPrice": 1099,
+          "url": "https://www.jbhifi.com.au/products/dji-osmo-pocket-4p-vlog-combo",
+          "isSearchFallback": false,
+          "inStock": true,
+          "lastChecked": "2026-11-27T22:03:21.520Z",
+          "matchConfidence": "spine"
+        },
+        {
+          "retailerId": "goodguys",
+          "retailerName": "The Good Guys",
+          "price": 1038,
+          "wasPrice": 1099,
+          "url": "https://www.thegoodguys.com.au/dji-osmo-pocket-4p-vlog-combo-6833407",
+          "isSearchFallback": false,
+          "inStock": true,
+          "lastChecked": "2026-11-27T22:03:22.940Z",
+          "matchConfidence": "title-brand"
+        },
+        {
+          "retailerId": "amazon",
+          "retailerName": "Amazon AU",
+          "price": null,
+          "url": "https://www.amazon.com.au/s?k=CP.OS.00000662.01",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:44.268Z",
+          "matchConfidence": "fallback"
+        },
+        {
+          "retailerId": "harveynorman",
+          "retailerName": "Harvey Norman",
+          "price": null,
+          "url": "https://www.harveynorman.com.au/catalogsearch/result/?q=CP.OS.00000662.01",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:48.839Z",
+          "matchConfidence": "fallback"
+        },
+        {
+          "retailerId": "officeworks",
+          "retailerName": "Officeworks",
+          "price": null,
+          "url": "https://www.officeworks.com.au/shop/officeworks/search?q=DJI%20CP.OS.00000662.01",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:23.717Z",
+          "matchConfidence": "fallback"
+        }
+      ]
+    },
+    {
+      "id": "dji-cpos0000054505",
+      "title": "DJI Osmo Pocket 4 Standard Combo",
+      "brand": "DJI",
+      "modelCode": "CP.OS.00000545.05",
+      "category": "cameras",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/894746-Product-0-I-639119984407842851.jpg?v=1776404586",
+      "rrp": 769,
+      "bestPrice": 727,
+      "bestRetailerId": "jbhifi",
+      "savingsDollars": 42,
+      "savingsPercent": 5,
+      "trackedLow": 727,
+      "trackedAvg": 727,
+      "dropVsAvgPercent": 0,
+      "daysOnSale": 1,
+      "firstSeenOnSale": "2026-11-28",
+      "lastUpdated": "2026-11-27T22:03:21.520Z",
+      "offers": [
+        {
+          "retailerId": "jbhifi",
+          "retailerName": "JB Hi-Fi",
+          "price": 727,
+          "wasPrice": 769,
+          "url": "https://www.jbhifi.com.au/products/dji-osmo-pocket-4-standard-combo",
+          "isSearchFallback": false,
+          "inStock": true,
+          "lastChecked": "2026-11-27T22:03:21.520Z",
+          "matchConfidence": "spine"
+        },
+        {
+          "retailerId": "goodguys",
+          "retailerName": "The Good Guys",
+          "price": 727,
+          "wasPrice": 769,
+          "url": "https://www.thegoodguys.com.au/dji-osmo-pocket-4-standard-combo-6802018",
+          "isSearchFallback": false,
+          "inStock": true,
+          "lastChecked": "2026-11-27T22:03:23.006Z",
+          "matchConfidence": "title-brand"
+        },
+        {
+          "retailerId": "amazon",
+          "retailerName": "Amazon AU",
+          "price": null,
+          "url": "https://www.amazon.com.au/s?k=CP.OS.00000545.05",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:45.281Z",
+          "matchConfidence": "fallback"
+        },
+        {
+          "retailerId": "harveynorman",
+          "retailerName": "Harvey Norman",
+          "price": null,
+          "url": "https://www.harveynorman.com.au/catalogsearch/result/?q=CP.OS.00000545.05",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:48.839Z",
+          "matchConfidence": "fallback"
+        },
+        {
+          "retailerId": "officeworks",
+          "retailerName": "Officeworks",
+          "price": null,
+          "url": "https://www.officeworks.com.au/shop/officeworks/search?q=DJI%20CP.OS.00000545.05",
+          "isSearchFallback": true,
+          "lastChecked": "2026-11-27T22:03:23.723Z",
+          "matchConfidence": "fallback"
+        }
+      ]
+    }
+  ]
+}

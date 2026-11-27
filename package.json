@@ -1,0 +1,19 @@
+{
+  "name": "pricepulse-au",
+  "private": true,
+  "workspaces": [
+    "collector",
+    "web"
+  ],
+  "scripts": {
+    "collect": "npm --workspace=collector run collect",
+    "test:collector": "npm --workspace=collector run test",
+    "dev": "npm --workspace=web run dev",
+    "build": "npm --workspace=web run build",
+    "preview": "npm --workspace=web run preview",
+    "typecheck": "npm --workspace=collector run typecheck && npm --workspace=web run typecheck"
+  },
+  "devDependencies": {
+    "typescript": "^7.0.2"
+  }
+}
