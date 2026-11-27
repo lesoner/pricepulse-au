@@ -1,15 +1,16 @@
 {
   "id": "steelseries-890849",
   "title": "SteelSeries Arctis Nova 7 Gen 2 Wireless Gaming Headset (Black)",
-  "rrp": 326,
+  "rrp": 429,
   "points": [
     {
       "date": "2026-11-28",
       "prices": {
+        "centrecom": 299,
         "jbhifi": 299
       },
       "bestPrice": 299,
-      "rrp": 326
+      "rrp": 429
     }
   ]
 }
