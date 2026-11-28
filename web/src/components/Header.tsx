@@ -1,5 +1,8 @@
+import type { DealsFeed } from '../../../shared/types';
 import type { Theme } from '../hooks/useDeals';
+import type { DealSyncState } from '../hooks/useDealSync';
 import { formatRelativeTime } from '../utils/format';
+import { RefreshMenu } from './RefreshMenu';
 
 export interface HeaderProps {
   dealCount: number;
@@ -9,6 +12,10 @@ export interface HeaderProps {
   onQueryChange: (value: string) => void;
   theme: Theme;
   onToggleTheme: () => void;
+  refreshing: boolean;
+  refreshError: string | null;
+  onReloadFeed: () => Promise<DealsFeed | null>;
+  sync: DealSyncState;
 }
 
 /** Sticky top bar with brand identity, integrated desktop search, live feed status, and theme toggle. */
@@ -20,6 +27,10 @@ export function Header({
   onQueryChange,
   theme,
   onToggleTheme,
+  refreshing,
+  refreshError,
+  onReloadFeed,
+  sync,
 }: HeaderProps) {
   const isDark = theme === 'dark';
   const countLabel =
@@ -102,6 +113,14 @@ export function Header({
               </>
             ) : null}
           </div>
+
+          <RefreshMenu
+            lastUpdated={lastUpdated}
+            refreshing={refreshing}
+            refreshError={refreshError}
+            onReloadFeed={onReloadFeed}
+            sync={sync}
+          />
 
           <button
             type="button"

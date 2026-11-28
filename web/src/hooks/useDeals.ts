@@ -1,10 +1,11 @@
 /// <reference types="vite/client" />
-import { useCallback, useEffect, useState } from 'react';
+import { useCallback, useEffect, useRef, useState } from 'react';
 import type { DealsFeed, ProductHistory } from '../../../shared/types';
 
 export type Theme = 'dark' | 'light';
 
 const THEME_STORAGE_KEY = 'pricepulse-theme';
+const FOCUS_REFRESH_INTERVAL_MS = 10 * 60_000;
 
 function readStoredTheme(): Theme {
   try {
@@ -18,56 +19,125 @@ function readStoredTheme(): Theme {
   return 'dark';
 }
 
-/** Fetches the daily deals feed from public/data/deals.json. */
+/** Fetches the deals feed JSON, optionally bypassing browser and CDN caches. */
+export async function fetchDealsFeed(
+  bustCache: boolean,
+  signal?: AbortSignal
+): Promise<DealsFeed> {
+  const suffix = bustCache ? `?t=${Date.now()}` : '';
+  const url = `${import.meta.env.BASE_URL}data/deals.json${suffix}`;
+  const res = await fetch(url, {
+    cache: bustCache ? 'no-store' : 'no-cache',
+    signal,
+  });
+  if (!res.ok) {
+    throw new Error(`Failed to load deals (${res.status})`);
+  }
+  return (await res.json()) as DealsFeed;
+}
+
+export interface ReloadOptions {
+  bustCache?: boolean;
+  silent?: boolean;
+}
+
+/** Fetches the deals feed with non-blocking manual refresh and focus auto-check. */
 export function useDeals(): {
   feed: DealsFeed | null;
   loading: boolean;
+  refreshing: boolean;
   error: string | null;
-  reload: () => void;
+  refreshError: string | null;
+  reload: (options?: ReloadOptions) => Promise<DealsFeed | null>;
 } {
   const [feed, setFeed] = useState<DealsFeed | null>(null);
   const [loading, setLoading] = useState<boolean>(true);
+  const [refreshing, setRefreshing] = useState<boolean>(false);
   const [error, setError] = useState<string | null>(null);
-  const [reloadTick, setReloadTick] = useState<number>(0);
+  const [refreshError, setRefreshError] = useState<string | null>(null);
 
-  const reload = useCallback(() => {
-    setReloadTick((n) => n + 1);
-  }, []);
+  const feedRef = useRef<DealsFeed | null>(null);
+  const lastCheckedRef = useRef<number>(0);
+  const activeControllerRef = useRef<AbortController | null>(null);
 
-  useEffect(() => {
-    const controller = new AbortController();
-    const url = `${import.meta.env.BASE_URL}data/deals.json`;
+  const loadFeed = useCallback(
+    async (options: ReloadOptions = {}): Promise<DealsFeed | null> => {
+      const { bustCache = true, silent = false } = options;
 
-    setLoading(true);
-    setError(null);
+      activeControllerRef.current?.abort();
+      const controller = new AbortController();
+      activeControllerRef.current = controller;
 
-    fetch(url, { cache: 'no-cache', signal: controller.signal })
-      .then(async (res) => {
-        if (!res.ok) {
-          throw new Error(`Failed to load deals (${res.status})`);
+      const hasExistingFeed = feedRef.current !== null;
+      if (hasExistingFeed) {
+        if (!silent) {
+          setRefreshing(true);
+          setRefreshError(null);
         }
-        return (await res.json()) as DealsFeed;
-      })
-      .then((data) => {
-        setFeed(data);
+      } else {
+        setLoading(true);
+        setError(null);
+      }
+
+      try {
+        const data = await fetchDealsFeed(bustCache, controller.signal);
+        lastCheckedRef.current = Date.now();
+
+        // Avoid redundant re-renders on silent focus checks when data hasn't changed.
+        if (!silent || feedRef.current?.generatedAt !== data.generatedAt) {
+          feedRef.current = data;
+          setFeed(data);
+        }
+
         setLoading(false);
-      })
-      .catch((err: unknown) => {
+        setRefreshing(false);
+        setError(null);
+        setRefreshError(null);
+        return data;
+      } catch (err: unknown) {
         if (err instanceof DOMException && err.name === 'AbortError') {
-          return;
+          return null;
         }
         const message =
           err instanceof Error ? err.message : 'Unable to load deals feed.';
-        setError(message);
-        setLoading(false);
-      });
 
+        if (hasExistingFeed) {
+          if (!silent) {
+            setRefreshError(message);
+          }
+          setRefreshing(false);
+        } else {
+          setError(message);
+          setLoading(false);
+        }
+        return null;
+      }
+    },
+    []
+  );
+
+  useEffect(() => {
+    void loadFeed({ bustCache: false, silent: false });
     return () => {
-      controller.abort();
+      activeControllerRef.current?.abort();
     };
-  }, [reloadTick]);
+  }, [loadFeed]);
 
-  return { feed, loading, error, reload };
+  // Silently check for newly published deals when returning to an open PWA tab.
+  useEffect(() => {
+    const handleVisibilityChange = () => {
+      if (document.visibilityState !== 'visible') return;
+      if (Date.now() - lastCheckedRef.current < FOCUS_REFRESH_INTERVAL_MS) return;
+      void loadFeed({ bustCache: true, silent: true });
+    };
+
+    document.addEventListener('visibilitychange', handleVisibilityChange);
+    return () => {
+      document.removeEventListener('visibilitychange', handleVisibilityChange);
+    };
+  }, [loadFeed]);
+
+  return { feed, loading, refreshing, error, refreshError, reload: loadFeed };
 }
 
 /** Fetches 365-day price history for a selected product. */

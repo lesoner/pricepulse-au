@@ -11,7 +11,7 @@ export default defineConfig({
       workbox: {
         runtimeCaching: [
           {
-            urlPattern: /\/data\/.*\.json$/i,
+            urlPattern: /\/data\/[^?]+\.json$/i,
             handler: 'NetworkFirst',
             options: {
               cacheName: 'pricepulse-deals-data',

@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useCallback, useEffect, useMemo, useState } from 'react';
 import type { DealItem } from '../../shared/types';
 import { DealCard } from './components/DealCard';
 import { DetailDrawer } from './components/DetailDrawer';
@@ -13,6 +13,7 @@ import {
 } from './components/FilterBar';
 import { Header } from './components/Header';
 import { useDeals, useProductHistory, useTheme } from './hooks/useDeals';
+import { useDealSync } from './hooks/useDealSync';
 import './styles/app.css';
 
 const PAGE_SIZE = 48;
@@ -31,8 +32,16 @@ function readStoredViewMode(): ViewMode {
 }
 
 export default function App() {
-  const { feed, loading, error, reload } = useDeals();
+  const { feed, loading, refreshing, error, refreshError, reload } = useDeals();
   const { theme, toggleTheme } = useTheme();
+  const handleManualReload = useCallback(
+    () => reload({ bustCache: true, silent: false }),
+    [reload]
+  );
+  const sync = useDealSync({
+    currentGeneratedAt: feed?.generatedAt ?? null,
+    onReloadFeed: handleManualReload,
+  });
   const [filters, setFilters] = useState<FilterState>(DEFAULT_FILTER_STATE);
   const [viewMode, setViewMode] = useState<ViewMode>(() => readStoredViewMode());
   const [filterDrawerOpen, setFilterDrawerOpen] = useState(false);
@@ -76,6 +85,10 @@ export default function App() {
         onQueryChange={(query) => handleFiltersChange({ ...filters, query })}
         theme={theme}
         onToggleTheme={toggleTheme}
+        refreshing={refreshing}
+        refreshError={refreshError}
+        onReloadFeed={handleManualReload}
+        sync={sync}
       />
 
       <div className="app-layout">
@@ -105,7 +118,11 @@ export default function App() {
           {!loading && error && (
             <div className="feed-state" role="alert">
               <p>Could not load deals feed ({error}).</p>
-              <button type="button" className="reset-btn" onClick={reload}>
+              <button
+                type="button"
+                className="reset-btn"
+                onClick={() => void handleManualReload()}
+              >
                 Retry
               </button>
             </div>

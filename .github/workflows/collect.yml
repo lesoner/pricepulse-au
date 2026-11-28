@@ -2,7 +2,10 @@ name: Collect Daily Deals
 
 on:
   schedule:
+    # 6:00 AM, 12:00 PM, and 6:00 PM AEST (UTC+10)
     - cron: '0 20 * * *'
+    - cron: '0 2 * * *'
+    - cron: '0 8 * * *'
   workflow_dispatch: {}
 
 permissions:
