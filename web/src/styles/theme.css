@@ -1,26 +1,97 @@
+/* Precision Price Terminal — Dark-first & Light-tuned design tokens */
 :root {
-  --bg-color: #0F172A;
-  --surface-color: #1E293B;
-  --border-color: #334155;
-  --text-color: #F8FAFC;
-  --muted-color: #94A3B8;
-  --accent-color: #10B981;
-  --highlight-color: #F59E0B;
+  --bg-color: #090b10;
+  --surface-color: #11151e;
+  --surface-elevated: #181e2a;
+  --surface-hover: #1b2230;
+  --border-color: rgba(255, 255, 255, 0.08);
+  --border-strong: rgba(255, 255, 255, 0.15);
+  --text-color: #f3f4f6;
+  --muted-color: #8b95a7;
+
+  --accent-color: #22c55e;
+  --accent-cta-bg: #16a34a;
+  --accent-soft: rgba(34, 197, 94, 0.14);
+  --accent-border: rgba(34, 197, 94, 0.32);
+
+  --primary-color: #6366f1;
+  --primary-soft: rgba(99, 102, 241, 0.16);
+  --primary-border: rgba(99, 102, 241, 0.42);
+
+  --highlight-color: #f59e0b;
+  --highlight-soft: rgba(245, 158, 11, 0.15);
+  --highlight-border: rgba(245, 158, 11, 0.36);
+
+  --media-stage-bg: #f3f5f8;
+  --media-stage-border: rgba(255, 255, 255, 0.12);
+
+  --shadow-card: none;
+  --shadow-card-hover: 0 12px 28px -12px rgba(0, 0, 0, 0.72),
+    0 0 0 1px rgba(99, 102, 241, 0.28);
+  --shadow-panel: -16px 0 40px rgba(0, 0, 0, 0.55);
+
+  --font-sans: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI',
+    sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco,
+    Consolas, monospace;
 }
 
-[data-theme="light"] {
-  --bg-color: #F8FAFC;
-  --surface-color: #FFFFFF;
-  --border-color: #E2E8F0;
-  --text-color: #0F172A;
+/* Light theme — high-contrast crisp terminal on cool alabaster */
+[data-theme='light'] {
+  --bg-color: #f4f5f7;
+  --surface-color: #ffffff;
+  --surface-elevated: #f1f5f9;
+  --surface-hover: #fafbfd;
+  --border-color: #e2e8f0;
+  --border-strong: #cbd5e1;
+  --text-color: #0f172a;
   --muted-color: #475569;
-  --accent-color: #059669;
-  --highlight-color: #D97706;
+
+  --accent-color: #15803d;
+  --accent-cta-bg: #15803d;
+  --accent-soft: rgba(21, 128, 61, 0.09);
+  --accent-border: rgba(21, 128, 61, 0.26);
+
+  --primary-color: #4f46e5;
+  --primary-soft: rgba(79, 70, 229, 0.09);
+  --primary-border: rgba(79, 70, 229, 0.3);
+
+  --highlight-color: #b45309;
+  --highlight-soft: rgba(217, 119, 6, 0.11);
+  --highlight-border: rgba(217, 119, 6, 0.34);
+
+  --media-stage-bg: #f8fafc;
+  --media-stage-border: #e8edf3;
+
+  --shadow-card: 0 1px 2px rgba(15, 23, 42, 0.04);
+  --shadow-card-hover: 0 10px 24px -10px rgba(15, 23, 42, 0.15),
+    0 0 0 1px rgba(79, 70, 229, 0.24);
+  --shadow-panel: -12px 0 32px rgba(15, 23, 42, 0.16);
+}
+
+html {
+  color-scheme: dark;
+}
+
+html[data-theme='light'] {
+  color-scheme: light;
 }
 
 body {
   background-color: var(--bg-color);
+  background-image: radial-gradient(
+    ellipse 80% 45% at 50% -10%,
+    rgba(99, 102, 241, 0.11),
+    transparent 65%
+  );
+  background-attachment: fixed;
   color: var(--text-color);
   margin: 0;
-  font-family: system-ui, -apple-system, sans-serif;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+[data-theme='light'] body {
+  background-image: none;
 }

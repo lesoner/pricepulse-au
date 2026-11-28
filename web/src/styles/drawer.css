@@ -45,8 +45,9 @@
 }
 
 .drawer-brand-pill,
-.drawer-category-pill {
-  font-size: 0.75rem;
+.drawer-category-pill,
+.drawer-outlet-pill {
+  font-size: 0.73rem;
   font-weight: 600;
   padding: 0.2rem 0.55rem;
   border-radius: 9999px;
@@ -58,6 +59,15 @@
 
 .drawer-brand-pill {
   color: var(--text-color);
+}
+
+.drawer-outlet-pill {
+  background-color: var(--highlight-soft);
+  border-color: var(--highlight-border);
+  color: var(--highlight-color);
+  font-family: var(--font-mono);
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
 }
 
 .drawer-close-btn {
@@ -107,14 +117,14 @@
 .drawer-image-box {
   width: 96px;
   height: 96px;
-  border-radius: 0.625rem;
-  border: 1px solid var(--border-color);
-  background-color: var(--surface-color);
+  border-radius: 0.55rem;
+  border: 1px solid var(--media-stage-border);
+  background-color: var(--media-stage-bg);
   display: flex;
   align-items: center;
   justify-content: center;
   overflow: hidden;
-  padding: 0.375rem;
+  padding: 0.45rem;
   box-sizing: border-box;
 }
 
@@ -182,7 +192,7 @@
   margin-top: 0.25rem;
   padding: 0.6rem 0.95rem;
   border-radius: 0.5rem;
-  background-color: var(--accent-color);
+  background-color: var(--accent-cta-bg);
   color: #ffffff;
   font-size: 0.875rem;
   font-weight: 600;
@@ -227,7 +237,8 @@
 }
 
 .drawer-stat-value {
-  font-size: 0.9375rem;
+  font-family: var(--font-mono);
+  font-size: 0.9rem;
   font-weight: 700;
   color: var(--text-color);
   font-variant-numeric: tabular-nums;
@@ -267,10 +278,10 @@
 
 .comparison-row {
   display: grid;
-  grid-template-columns: minmax(120px, 1.35fr) auto auto auto auto;
+  grid-template-columns: minmax(0, 1fr) auto auto auto auto;
   align-items: center;
-  gap: 0.65rem;
-  padding: 0.75rem 0.9rem;
+  gap: 0.45rem;
+  padding: 0.7rem 0.75rem;
   border-bottom: 1px solid var(--border-color);
 }
 
@@ -306,7 +317,8 @@
 }
 
 .comparison-price {
-  font-size: 0.9375rem;
+  font-family: var(--font-mono);
+  font-size: 0.9rem;
   font-weight: 700;
   font-variant-numeric: tabular-nums;
   color: var(--text-color);
@@ -315,13 +327,15 @@
 }
 
 .comparison-price--muted {
+  font-family: var(--font-sans);
   font-size: 0.8125rem;
   font-weight: 500;
   color: var(--muted-color);
 }
 
 .comparison-diff-pill {
-  font-size: 0.75rem;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
   font-weight: 600;
   padding: 0.18rem 0.5rem;
   border-radius: 9999px;
@@ -349,7 +363,7 @@
 }
 
 .comparison-checked {
-  font-size: 0.75rem;
+  font-size: 0.7rem;
   color: var(--muted-color);
   white-space: nowrap;
   text-align: right;

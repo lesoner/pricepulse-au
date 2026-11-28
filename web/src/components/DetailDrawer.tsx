@@ -8,6 +8,7 @@ import {
   type StoreOffer,
 } from '../../../shared/types';
 import { ComparisonTable } from './ComparisonTable';
+import { isOutletDeal } from './FilterBar';
 import { PriceChart } from './PriceChart';
 import '../styles/drawer.css';
 
@@ -151,6 +152,9 @@ export function DetailDrawer({
           <div className="drawer-topbar-meta">
             {deal.brand && <span className="drawer-brand-pill">{deal.brand}</span>}
             <span className="drawer-category-pill">{categoryLabel}</span>
+            {isOutletDeal(deal) && (
+              <span className="drawer-outlet-pill">Outlet</span>
+            )}
           </div>
 
           <button
