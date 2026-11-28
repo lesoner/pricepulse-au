@@ -1,0 +1,17 @@
+{
+  "id": "opel-50082261",
+  "title": "Opel Mobile Flip Phone 6",
+  "rrp": 119,
+  "points": [
+    {
+      "date": "2026-11-28",
+      "prices": {
+        "mobileciti": 87,
+        "officeworks": 87,
+        "goodguys": 89
+      },
+      "bestPrice": 87,
+      "rrp": 119
+    }
+  ]
+}

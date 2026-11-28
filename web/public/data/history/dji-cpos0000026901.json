@@ -1,18 +1,20 @@
 {
   "id": "dji-cpos0000026901",
   "title": "DJI Osmo Action 4 Standard Combo",
-  "rrp": 669,
+  "rrp": 469,
   "points": [
     {
       "date": "2026-11-28",
       "prices": {
         "goodguys": 298,
         "jbhifi": 299,
+        "mobileciti": 327,
         "officeworks": 329,
-        "centrecom": 579
+        "teds": 329,
+        "camerahouse": 669
       },
       "bestPrice": 298,
-      "rrp": 669
+      "rrp": 469
     }
   ]
 }

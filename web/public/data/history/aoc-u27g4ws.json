@@ -6,7 +6,8 @@
     {
       "date": "2026-11-28",
       "prices": {
-        "jbhifi": 399
+        "jbhifi": 399,
+        "ple": 399
       },
       "bestPrice": 399,
       "rrp": 489

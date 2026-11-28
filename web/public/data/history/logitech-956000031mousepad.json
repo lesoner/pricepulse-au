@@ -6,11 +6,12 @@
     {
       "date": "2026-11-28",
       "prices": {
+        "mwave": 8.1,
         "jbhifi": 9.95,
         "goodguys": 10,
         "centrecom": 19
       },
-      "bestPrice": 9.95,
+      "bestPrice": 8.1,
       "rrp": 19
     }
   ]

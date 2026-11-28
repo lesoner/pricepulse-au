@@ -1,15 +1,16 @@
 {
   "id": "canon-r50vkis",
   "title": "Canon EOS R50 V Mirrorless Vlog Camera with RF-S 14-30mm f/4-6.3 IS STM PZ Lens",
-  "rrp": 1194,
+  "rrp": 1249,
   "points": [
     {
       "date": "2026-11-28",
       "prices": {
-        "jbhifi": 1087
+        "jbhifi": 1087,
+        "camerahouse": 1129
       },
       "bestPrice": 1087,
-      "rrp": 1194
+      "rrp": 1249
     }
   ]
 }

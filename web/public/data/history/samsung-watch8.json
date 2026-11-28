@@ -1,17 +1,18 @@
 {
   "id": "samsung-watch8",
   "title": "Samsung Galaxy Watch8 40mm (Graphite)",
-  "rrp": 649,
+  "rrp": 999,
   "points": [
     {
       "date": "2026-11-28",
       "prices": {
         "jbhifi": 299,
         "officeworks": 299,
-        "goodguys": 299
+        "goodguys": 299,
+        "mobileciti": 324
       },
       "bestPrice": 299,
-      "rrp": 649
+      "rrp": 999
     }
   ]
 }

@@ -1,17 +1,19 @@
 {
   "id": "hyperx-473430",
   "title": "HyperX Cloud Alpha Gaming Headset",
-  "rrp": 159,
+  "rrp": 299,
   "points": [
     {
       "date": "2026-11-28",
       "prices": {
         "centrecom": 48,
+        "mwave": 81,
         "jbhifi": 109,
-        "officeworks": 110
+        "officeworks": 110,
+        "ple": 163.37
       },
       "bestPrice": 48,
-      "rrp": 159
+      "rrp": 299
     }
   ]
 }

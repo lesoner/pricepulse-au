@@ -1,17 +1,19 @@
 {
   "id": "hyperx-796944",
   "title": "HyperX Cloud Jet Wireless Gaming Headset (Black)",
-  "rrp": 119,
+  "rrp": 124,
   "points": [
     {
       "date": "2026-11-28",
       "prices": {
+        "mwave": 81,
         "centrecom": 89,
         "jbhifi": 89,
-        "officeworks": 89
+        "officeworks": 89,
+        "ple": 99
       },
-      "bestPrice": 89,
-      "rrp": 119
+      "bestPrice": 81,
+      "rrp": 124
     }
   ]
 }

@@ -1,15 +1,16 @@
 {
   "id": "panasonic-dcs9gnk",
   "title": "Panasonic LUMIX S9  6K Video Compact Full Frame Mirrorless Camera (Jet Black) [Body Only]",
-  "rrp": 2099,
+  "rrp": 2199,
   "points": [
     {
       "date": "2026-11-28",
       "prices": {
-        "jbhifi": 1424
+        "jbhifi": 1424,
+        "camerahouse": 1999
       },
       "bestPrice": 1424,
-      "rrp": 2099
+      "rrp": 2199
     }
   ]
 }

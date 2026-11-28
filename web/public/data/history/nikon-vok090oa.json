@@ -1,15 +1,16 @@
 {
   "id": "nikon-vok090oa",
   "title": "Nikon Z fc Mirrorless Camera with 16-50mm VR SL Lens (Black)",
-  "rrp": 1499,
+  "rrp": 1639,
   "points": [
     {
       "date": "2026-11-28",
       "prices": {
-        "jbhifi": 1296
+        "jbhifi": 1296,
+        "camerahouse": 1359
       },
       "bestPrice": 1296,
-      "rrp": 1499
+      "rrp": 1639
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "id": "logitech-920009814mk295",
   "title": "Logitech MK295 Silent Wireless Keyboard & Mouse Combo",
-  "rrp": 79,
+  "rrp": 79.95,
   "points": [
     {
       "date": "2026-11-28",
@@ -9,10 +9,12 @@
         "officeworks": 33,
         "jbhifi": 39,
         "goodguys": 39,
-        "centrecom": 54
+        "mwave": 49,
+        "centrecom": 54,
+        "ple": 54
       },
       "bestPrice": 33,
-      "rrp": 79
+      "rrp": 79.95
     }
   ]
 }

@@ -1,15 +1,17 @@
 {
   "id": "fujifilm-xc1545mm",
   "title": "Fujifilm X-S20 Mirrorless Camera with XC15-45mm Lens",
-  "rrp": 1922,
+  "rrp": 2599,
   "points": [
     {
       "date": "2026-11-28",
       "prices": {
-        "jbhifi": 1873
+        "jbhifi": 1873,
+        "teds": 1954.96,
+        "camerahouse": 2059
       },
       "bestPrice": 1873,
-      "rrp": 1922
+      "rrp": 2599
     }
   ]
 }

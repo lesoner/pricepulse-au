@@ -1,16 +1,18 @@
 {
   "id": "insta360-instalunausb",
   "title": "Insta360 Luna Ultra 8K Gimbal Camera Standard Bundle (Cosmic Black)",
-  "rrp": 1229,
+  "rrp": 1229.99,
   "points": [
     {
       "date": "2026-11-28",
       "prices": {
+        "mobileciti": 1097.99,
+        "camerahouse": 1099,
         "jbhifi": 1099,
         "goodguys": 1099
       },
-      "bestPrice": 1099,
-      "rrp": 1229
+      "bestPrice": 1097.99,
+      "rrp": 1229.99
     }
   ]
 }

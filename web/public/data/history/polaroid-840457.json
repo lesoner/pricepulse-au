@@ -6,7 +6,8 @@
     {
       "date": "2026-11-28",
       "prices": {
-        "jbhifi": 178
+        "jbhifi": 178,
+        "teds": 239.95
       },
       "bestPrice": 178,
       "rrp": 269

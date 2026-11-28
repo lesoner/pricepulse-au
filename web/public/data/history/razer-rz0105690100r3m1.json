@@ -6,9 +6,10 @@
     {
       "date": "2026-11-28",
       "prices": {
+        "mwave": 48,
         "jbhifi": 49
       },
-      "bestPrice": 49,
+      "bestPrice": 48,
       "rrp": 69
     }
   ]

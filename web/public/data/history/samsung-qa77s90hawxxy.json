@@ -1,16 +1,17 @@
 {
   "id": "samsung-qa77s90hawxxy",
   "title": "Samsung 77\" S90H OLED 4K Smart AI TV [2026]",
-  "rrp": 5495,
+  "rrp": 5499,
   "points": [
     {
       "date": "2026-11-28",
       "prices": {
         "jbhifi": 3592,
+        "samsung": 3592,
         "goodguys": 3595
       },
       "bestPrice": 3592,
-      "rrp": 5495
+      "rrp": 5499
     }
   ]
 }

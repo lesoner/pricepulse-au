@@ -1,16 +1,17 @@
 {
   "id": "samsung-mra55r85hawxxy",
   "title": "Samsung 55\" R85H Micro RGB 4K Smart AI TV [2026]",
-  "rrp": 2195,
+  "rrp": 2199,
   "points": [
     {
       "date": "2026-11-28",
       "prices": {
         "jbhifi": 1391,
-        "goodguys": 1391
+        "goodguys": 1391,
+        "samsung": 1799
       },
       "bestPrice": 1391,
-      "rrp": 2195
+      "rrp": 2199
     }
   ]
 }

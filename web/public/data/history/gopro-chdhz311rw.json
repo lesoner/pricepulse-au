@@ -1,17 +1,19 @@
 {
   "id": "gopro-chdhz311rw",
   "title": "GoPro MAX 2 8K 360 Action Cam",
-  "rrp": 849,
+  "rrp": 849.95,
   "points": [
     {
       "date": "2026-11-28",
       "prices": {
         "officeworks": 498,
         "jbhifi": 507,
-        "goodguys": 509
+        "goodguys": 509,
+        "camerahouse": 549,
+        "teds": 599.95
       },
       "bestPrice": 498,
-      "rrp": 849
+      "rrp": 849.95
     }
   ]
 }

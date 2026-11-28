@@ -1,15 +1,16 @@
 {
   "id": "nikon-voa1208a",
   "title": "Nikon Z f Full Frame Mirrorless Camera (Black)[Body Only]",
-  "rrp": 2899,
+  "rrp": 3019,
   "points": [
     {
       "date": "2026-11-28",
       "prices": {
+        "camerahouse": 2649,
         "jbhifi": 2747
       },
-      "bestPrice": 2747,
-      "rrp": 2899
+      "bestPrice": 2649,
+      "rrp": 3019
     }
   ]
 }

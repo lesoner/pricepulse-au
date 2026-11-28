@@ -1,17 +1,19 @@
 {
   "id": "shokz-openear",
-  "title": "Shokz OpenRun Wireless Open-Ear Headphones",
-  "rrp": 149,
+  "title": "Shokz Openrun Pro 2 Mini Wireless Open-Ear Headphones (Black)",
+  "rrp": 379,
   "points": [
     {
       "date": "2026-11-28",
       "prices": {
         "centrecom": 59,
+        "mwave": 59,
+        "mobileciti": 109,
         "jbhifi": 129,
         "officeworks": 199
       },
       "bestPrice": 59,
-      "rrp": 149
+      "rrp": 379
     }
   ]
 }

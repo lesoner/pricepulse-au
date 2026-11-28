@@ -1,17 +1,18 @@
 {
   "id": "logitech-g-920009354",
   "title": "Logitech G512 CARBON LIGHTSYNC RGB Mechanical Gaming Keyboard (GX Brown Switch)",
-  "rrp": 199,
+  "rrp": 219.95,
   "points": [
     {
       "date": "2026-11-28",
       "prices": {
         "jbhifi": 99,
         "officeworks": 99,
-        "goodguys": 99
+        "goodguys": 99,
+        "ple": 131
       },
       "bestPrice": 99,
-      "rrp": 199
+      "rrp": 219.95
     }
   ]
 }

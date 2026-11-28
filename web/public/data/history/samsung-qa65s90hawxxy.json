@@ -1,16 +1,17 @@
 {
   "id": "samsung-qa65s90hawxxy",
   "title": "Samsung 65\" S90H OLED 4K Smart AI TV [2026]",
-  "rrp": 3995,
+  "rrp": 3999,
   "points": [
     {
       "date": "2026-11-28",
       "prices": {
         "goodguys": 2674,
-        "jbhifi": 2677
+        "jbhifi": 2677,
+        "samsung": 2899
       },
       "bestPrice": 2674,
-      "rrp": 3995
+      "rrp": 3999
     }
   ]
 }

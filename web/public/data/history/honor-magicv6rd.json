@@ -6,9 +6,10 @@
     {
       "date": "2026-11-28",
       "prices": {
+        "mobileciti": 2697,
         "jbhifi": 2699
       },
-      "bestPrice": 2699,
+      "bestPrice": 2697,
       "rrp": 2999
     }
   ]

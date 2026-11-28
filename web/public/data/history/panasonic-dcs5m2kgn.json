@@ -1,15 +1,16 @@
 {
   "id": "panasonic-dcs5m2kgn",
   "title": "Panasonic LUMIX S5II Full-Frame Mirrorless Camera with 20-60mm Lens [6K Video]",
-  "rrp": 3099,
+  "rrp": 3299,
   "points": [
     {
       "date": "2026-11-28",
       "prices": {
+        "camerahouse": 2449,
         "jbhifi": 2499
       },
-      "bestPrice": 2499,
-      "rrp": 3099
+      "bestPrice": 2449,
+      "rrp": 3299
     }
   ]
 }

@@ -1,15 +1,17 @@
 {
   "id": "panasonic-dcl10gnk",
   "title": "Panasonic LUMIX L10 Premium Compact Camera (Black)",
-  "rrp": 2499,
+  "rrp": 2599.95,
   "points": [
     {
       "date": "2026-11-28",
       "prices": {
-        "jbhifi": 2299
+        "camerahouse": 2299,
+        "jbhifi": 2299,
+        "teds": 2299.95
       },
       "bestPrice": 2299,
-      "rrp": 2499
+      "rrp": 2599.95
     }
   ]
 }

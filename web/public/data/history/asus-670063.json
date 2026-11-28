@@ -1,17 +1,19 @@
 {
   "id": "asus-670063",
   "title": "ASUS ROG Azoth Wireless Gaming Keyboard Black (NX Snow Switch)",
-  "rrp": 349,
+  "rrp": 399,
   "points": [
     {
       "date": "2026-11-28",
       "prices": {
+        "mwave": 264.1,
         "centrecom": 278,
         "officeworks": 278,
+        "ple": 278,
         "jbhifi": 279
       },
-      "bestPrice": 278,
-      "rrp": 349
+      "bestPrice": 264.1,
+      "rrp": 399
     }
   ]
 }

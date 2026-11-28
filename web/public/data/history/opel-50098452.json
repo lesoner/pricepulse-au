@@ -1,0 +1,17 @@
+{
+  "id": "opel-50098452",
+  "title": "Opel Lite Candy Electric Fuchsia",
+  "rrp": 59,
+  "points": [
+    {
+      "date": "2026-11-28",
+      "prices": {
+        "officeworks": 47,
+        "goodguys": 49,
+        "mobileciti": 57
+      },
+      "bestPrice": 47,
+      "rrp": 59
+    }
+  ]
+}

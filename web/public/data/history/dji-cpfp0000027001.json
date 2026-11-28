@@ -7,6 +7,9 @@
       "date": "2026-11-28",
       "prices": {
         "jbhifi": 368,
+        "camerahouse": 409,
+        "mobileciti": 409,
+        "teds": 409,
         "officeworks": 589
       },
       "bestPrice": 368,

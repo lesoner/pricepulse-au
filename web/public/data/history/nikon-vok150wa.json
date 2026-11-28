@@ -1,15 +1,16 @@
 {
   "id": "nikon-vok150wa",
   "title": "Nikon Z50II with NIKKOR Z DX 18-140mm f/3.5-6.3 VR Kit",
-  "rrp": 1598,
+  "rrp": 1999,
   "points": [
     {
       "date": "2026-11-28",
       "prices": {
-        "jbhifi": 1494
+        "jbhifi": 1494,
+        "camerahouse": 1679
       },
       "bestPrice": 1494,
-      "rrp": 1598
+      "rrp": 1999
     }
   ]
 }

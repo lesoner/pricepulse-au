@@ -1,17 +1,19 @@
 {
   "id": "gopro-chdhf131as",
   "title": "GoPro Hero 4K Action Cam",
-  "rrp": 349,
+  "rrp": 649.95,
   "points": [
     {
       "date": "2026-11-28",
       "prices": {
         "officeworks": 268,
         "jbhifi": 274,
-        "goodguys": 279
+        "goodguys": 279,
+        "camerahouse": 289,
+        "teds": 549.95
       },
       "bestPrice": 268,
-      "rrp": 349
+      "rrp": 649.95
     }
   ]
 }

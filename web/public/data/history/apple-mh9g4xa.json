@@ -6,10 +6,11 @@
     {
       "date": "2026-11-28",
       "prices": {
+        "mobileciti": 999,
         "jbhifi": 1549,
         "goodguys": 1549
       },
-      "bestPrice": 1549,
+      "bestPrice": 999,
       "rrp": 1849
     }
   ]

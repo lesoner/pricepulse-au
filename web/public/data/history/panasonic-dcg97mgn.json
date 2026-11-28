@@ -1,15 +1,16 @@
 {
   "id": "panasonic-dcg97mgn",
   "title": "Panasonic LUMIX G97 Mirrorless Camera with 12-60mm Lens",
-  "rrp": 899,
+  "rrp": 1499,
   "points": [
     {
       "date": "2026-11-28",
       "prices": {
-        "jbhifi": 849
+        "jbhifi": 849,
+        "camerahouse": 859
       },
       "bestPrice": 849,
-      "rrp": 899
+      "rrp": 1499
     }
   ]
 }

@@ -1,16 +1,17 @@
 {
   "id": "insta360-instaonex5es",
   "title": "Insta360 X5 8K 360 Action Camera Essentials Bundle",
-  "rrp": 1109,
+  "rrp": 1109.99,
   "points": [
     {
       "date": "2026-11-28",
       "prices": {
         "jbhifi": 877,
+        "mobileciti": 877,
         "goodguys": 879
       },
       "bestPrice": 877,
-      "rrp": 1109
+      "rrp": 1109.99
     }
   ]
 }

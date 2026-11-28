@@ -1,16 +1,18 @@
 {
   "id": "dji-cpfp0000018001",
   "title": "DJI Flip Drone (DJI RC 2)",
-  "rrp": 759,
+  "rrp": 1159,
   "points": [
     {
       "date": "2026-11-28",
       "prices": {
+        "mobileciti": 499,
         "jbhifi": 649,
-        "goodguys": 744
+        "goodguys": 744,
+        "camerahouse": 779
       },
-      "bestPrice": 649,
-      "rrp": 759
+      "bestPrice": 499,
+      "rrp": 1159
     }
   ]
 }

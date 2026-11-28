@@ -1,15 +1,17 @@
 {
   "id": "insta360-instago3sw128gb",
   "title": "Insta360 GO3S with 128GB Memory (White)",
-  "rrp": 615,
+  "rrp": 769,
   "points": [
     {
       "date": "2026-11-28",
       "prices": {
-        "jbhifi": 459
+        "mobileciti": 449,
+        "jbhifi": 459,
+        "camerahouse": 499
       },
-      "bestPrice": 459,
-      "rrp": 615
+      "bestPrice": 449,
+      "rrp": 769
     }
   ]
 }

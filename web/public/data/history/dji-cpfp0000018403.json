@@ -1,15 +1,18 @@
 {
   "id": "dji-cpfp0000018403",
   "title": "DJI Neo Drone",
-  "rrp": 249,
+  "rrp": 459.95,
   "points": [
     {
       "date": "2026-11-28",
       "prices": {
-        "jbhifi": 199
+        "jbhifi": 199,
+        "mobileciti": 207,
+        "camerahouse": 209,
+        "teds": 379
       },
       "bestPrice": 199,
-      "rrp": 249
+      "rrp": 459.95
     }
   ]
 }

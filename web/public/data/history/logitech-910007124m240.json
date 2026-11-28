@@ -1,18 +1,20 @@
 {
   "id": "logitech-910007124m240",
   "title": "Logitech M240 Silent Bluetooth Mouse (Rose)",
-  "rrp": 29,
+  "rrp": 29.95,
   "points": [
     {
       "date": "2026-11-28",
       "prices": {
         "officeworks": 15,
+        "mwave": 17.09,
         "centrecom": 19,
         "jbhifi": 19,
-        "goodguys": 19
+        "goodguys": 19,
+        "ple": 25
       },
       "bestPrice": 15,
-      "rrp": 29
+      "rrp": 29.95
     }
   ]
 }

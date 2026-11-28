@@ -1,16 +1,18 @@
 {
   "id": "aoc-cq32g4e",
   "title": "AOC CQ32G4E 31.5\" QHD Fast VA 180Hz Curved Gaming Monitor",
-  "rrp": 359,
+  "rrp": 429,
   "points": [
     {
       "date": "2026-11-28",
       "prices": {
         "centrecom": 289,
-        "jbhifi": 299
+        "mwave": 289.47,
+        "jbhifi": 299,
+        "ple": 299
       },
       "bestPrice": 289,
-      "rrp": 359
+      "rrp": 429
     }
   ]
 }

@@ -1,15 +1,16 @@
 {
   "id": "jbl-751943",
   "title": "JBL Xtreme 4 Portable Bluetooth Speaker (Blue)",
-  "rrp": 299,
+  "rrp": 429,
   "points": [
     {
       "date": "2026-11-28",
       "prices": {
-        "jbhifi": 249
+        "jbhifi": 249,
+        "mobileciti": 378
       },
       "bestPrice": 249,
-      "rrp": 299
+      "rrp": 429
     }
   ]
 }

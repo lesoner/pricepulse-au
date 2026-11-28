@@ -1,15 +1,16 @@
 {
   "id": "panasonic-dctz300gns",
   "title": "Panasonic LUMIX TZ300 Premium Compact Camera (Dark Silver)",
-  "rrp": 1099,
+  "rrp": 1599,
   "points": [
     {
       "date": "2026-11-28",
       "prices": {
-        "jbhifi": 997
+        "jbhifi": 997,
+        "camerahouse": 999
       },
       "bestPrice": 997,
-      "rrp": 1099
+      "rrp": 1599
     }
   ]
 }

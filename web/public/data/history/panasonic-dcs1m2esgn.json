@@ -1,15 +1,16 @@
 {
   "id": "panasonic-dcs1m2esgn",
   "title": "Panasonic LUMIX S1IIE Hybrid Mirrorless Camera [Body Only]",
-  "rrp": 3499,
+  "rrp": 3699,
   "points": [
     {
       "date": "2026-11-28",
       "prices": {
+        "camerahouse": 2949,
         "jbhifi": 2999
       },
-      "bestPrice": 2999,
-      "rrp": 3499
+      "bestPrice": 2949,
+      "rrp": 3699
     }
   ]
 }

@@ -1,17 +1,19 @@
 {
   "id": "msi-qdoled",
   "title": "MSI MAG 271QP X28 26.5\" QHD 280Hz QD-OLED Gaming Monitor",
-  "rrp": 999,
+  "rrp": 2299,
   "points": [
     {
       "date": "2026-11-28",
       "prices": {
         "centrecom": 549,
+        "mwave": 549,
         "officeworks": 647,
-        "jbhifi": 649
+        "jbhifi": 649,
+        "ple": 649
       },
       "bestPrice": 549,
-      "rrp": 999
+      "rrp": 2299
     }
   ]
 }

@@ -1,18 +1,20 @@
 {
   "id": "logitech-920011563mxkeyss",
   "title": "Logitech MX Keys S Advanced Wireless Illuminated Keyboard (Graphite)",
-  "rrp": 229,
+  "rrp": 229.95,
   "points": [
     {
       "date": "2026-11-28",
       "prices": {
         "officeworks": 135,
         "centrecom": 149,
+        "mwave": 149,
+        "ple": 153,
         "goodguys": 169,
         "jbhifi": 179
       },
       "bestPrice": 135,
-      "rrp": 229
+      "rrp": 229.95
     }
   ]
 }

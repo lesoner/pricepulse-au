@@ -1,16 +1,18 @@
 {
   "id": "astro-939002248a20x",
   "title": "Logitech G Astro A20X PLAYSYNC Wireless Headset (Black)",
-  "rrp": 349,
+  "rrp": 349.95,
   "points": [
     {
       "date": "2026-11-28",
       "prices": {
         "jbhifi": 249,
+        "mwave": 249,
+        "ple": 249,
         "goodguys": 249
       },
       "bestPrice": 249,
-      "rrp": 349
+      "rrp": 349.95
     }
   ]
 }

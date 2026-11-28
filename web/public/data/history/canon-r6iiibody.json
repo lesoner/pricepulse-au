@@ -1,15 +1,16 @@
 {
   "id": "canon-r6iiibody",
   "title": "Canon EOS R6 Mark III Mirrorless Camera [Body Only]",
-  "rrp": 3879,
+  "rrp": 4199,
   "points": [
     {
       "date": "2026-11-28",
       "prices": {
+        "camerahouse": 3489,
         "jbhifi": 3654
       },
-      "bestPrice": 3654,
-      "rrp": 3879
+      "bestPrice": 3489,
+      "rrp": 4199
     }
   ]
 }

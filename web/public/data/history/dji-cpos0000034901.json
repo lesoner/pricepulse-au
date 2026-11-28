@@ -6,12 +6,14 @@
     {
       "date": "2026-11-28",
       "prices": {
+        "mobileciti": 457,
+        "camerahouse": 459,
         "jbhifi": 459,
         "officeworks": 459,
-        "centrecom": 479,
+        "teds": 459,
         "goodguys": 609
       },
-      "bestPrice": 459,
+      "bestPrice": 457,
       "rrp": 709
     }
   ]

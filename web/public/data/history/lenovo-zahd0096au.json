@@ -6,10 +6,11 @@
     {
       "date": "2026-11-28",
       "prices": {
+        "mobileciti": 697,
         "jbhifi": 699,
         "officeworks": 998
       },
-      "bestPrice": 699,
+      "bestPrice": 697,
       "rrp": 999
     }
   ]

@@ -1,15 +1,17 @@
 {
   "id": "canon-psv10b",
   "title": "Canon PowerShot V10 vlogging camera",
-  "rrp": 579,
+  "rrp": 699.95,
   "points": [
     {
       "date": "2026-11-28",
       "prices": {
-        "jbhifi": 492
+        "jbhifi": 492,
+        "camerahouse": 529,
+        "teds": 594.96
       },
       "bestPrice": 492,
-      "rrp": 579
+      "rrp": 699.95
     }
   ]
 }

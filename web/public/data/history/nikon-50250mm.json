@@ -6,7 +6,9 @@
     {
       "date": "2026-11-28",
       "prices": {
-        "jbhifi": 1549
+        "jbhifi": 1549,
+        "teds": 1574.96,
+        "camerahouse": 1799
       },
       "bestPrice": 1549,
       "rrp": 2199

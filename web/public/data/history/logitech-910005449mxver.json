@@ -1,16 +1,18 @@
 {
   "id": "logitech-910005449mxver",
   "title": "Logitech MX Vertical Advanced Ergonomic Mouse",
-  "rrp": 169,
+  "rrp": 169.95,
   "points": [
     {
       "date": "2026-11-28",
       "prices": {
+        "mwave": 119,
         "centrecom": 126,
+        "ple": 127,
         "jbhifi": 134
       },
-      "bestPrice": 126,
-      "rrp": 169
+      "bestPrice": 119,
+      "rrp": 169.95
     }
   ]
 }

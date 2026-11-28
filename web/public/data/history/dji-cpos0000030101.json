@@ -1,17 +1,18 @@
 {
   "id": "dji-cpos0000030101",
   "title": "DJI Osmo Pocket 3 4K 3 Axis Gimbal Camera",
-  "rrp": 769,
+  "rrp": 849,
   "points": [
     {
       "date": "2026-11-28",
       "prices": {
         "jbhifi": 548,
+        "mobileciti": 548,
         "officeworks": 598,
-        "centrecom": 689
+        "camerahouse": 599
       },
       "bestPrice": 548,
-      "rrp": 769
+      "rrp": 849
     }
   ]
 }

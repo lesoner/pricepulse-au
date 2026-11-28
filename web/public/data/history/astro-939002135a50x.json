@@ -6,10 +6,12 @@
     {
       "date": "2026-11-28",
       "prices": {
+        "mwave": 473.1,
         "jbhifi": 498,
+        "mobileciti": 499,
         "centrecom": 539
       },
-      "bestPrice": 498,
+      "bestPrice": 473.1,
       "rrp": 749
     }
   ]

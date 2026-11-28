@@ -1,15 +1,16 @@
 {
   "id": "panasonic-dcs5m2gn",
   "title": "Panasonic LUMIX S5II Full-Frame Mirrorless Camera (Body Only) [6K Video]",
-  "rrp": 2299,
+  "rrp": 2899,
   "points": [
     {
       "date": "2026-11-28",
       "prices": {
-        "jbhifi": 2124
+        "jbhifi": 2124,
+        "camerahouse": 2249
       },
       "bestPrice": 2124,
-      "rrp": 2299
+      "rrp": 2899
     }
   ]
 }

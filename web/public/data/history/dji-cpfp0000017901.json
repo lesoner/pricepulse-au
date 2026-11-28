@@ -1,15 +1,17 @@
 {
   "id": "dji-cpfp0000017901",
   "title": "DJI Flip Drone (DJI RC-N3)",
-  "rrp": 559,
+  "rrp": 699,
   "points": [
     {
       "date": "2026-11-28",
       "prices": {
-        "jbhifi": 479
+        "camerahouse": 479,
+        "jbhifi": 479,
+        "mobileciti": 499
       },
       "bestPrice": 479,
-      "rrp": 559
+      "rrp": 699
     }
   ]
 }

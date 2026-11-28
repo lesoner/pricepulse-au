@@ -1,0 +1,17 @@
+{
+  "id": "philips-tar1509",
+  "title": "Philips AM/FM Pocket Radio",
+  "rrp": 32.95,
+  "points": [
+    {
+      "date": "2026-11-28",
+      "prices": {
+        "officeworks": 25,
+        "goodguys": 25,
+        "jbhifi": 26.36
+      },
+      "bestPrice": 25,
+      "rrp": 32.95
+    }
+  ]
+}

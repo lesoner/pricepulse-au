@@ -1,15 +1,16 @@
 {
   "id": "bose-8901010200qcuh2wht",
   "title": "Bose QuietComfort Ultra Noise Cancelling Headphones Gen 2 (White Smoke)",
-  "rrp": 549,
+  "rrp": 649,
   "points": [
     {
       "date": "2026-11-28",
       "prices": {
-        "jbhifi": 499
+        "jbhifi": 499,
+        "mobileciti": 499
       },
       "bestPrice": 499,
-      "rrp": 549
+      "rrp": 649
     }
   ]
 }

@@ -6,10 +6,13 @@
     {
       "date": "2026-11-28",
       "prices": {
+        "teds": 841,
+        "camerahouse": 899,
+        "mobileciti": 899,
         "jbhifi": 998,
         "goodguys": 1079
       },
-      "bestPrice": 998,
+      "bestPrice": 841,
       "rrp": 1079
     }
   ]

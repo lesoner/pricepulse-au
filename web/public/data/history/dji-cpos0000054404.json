@@ -1,18 +1,20 @@
 {
   "id": "dji-cpos0000054404",
   "title": "DJI Osmo Pocket 4 Creator Combo",
-  "rrp": 959,
+  "rrp": 1129,
   "points": [
     {
       "date": "2026-11-28",
       "prices": {
+        "mobileciti": 699,
         "officeworks": 788,
         "jbhifi": 888,
         "goodguys": 888,
-        "centrecom": 899
+        "camerahouse": 959,
+        "teds": 959
       },
-      "bestPrice": 788,
-      "rrp": 959
+      "bestPrice": 699,
+      "rrp": 1129
     }
   ]
 }

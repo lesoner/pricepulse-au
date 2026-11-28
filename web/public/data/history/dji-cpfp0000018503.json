@@ -1,18 +1,20 @@
 {
   "id": "dji-cpfp0000018503",
   "title": "DJI Neo Fly More Combo",
-  "rrp": 899,
+  "rrp": 539,
   "points": [
     {
       "date": "2026-11-28",
       "prices": {
         "jbhifi": 348,
+        "mobileciti": 377,
+        "camerahouse": 379,
+        "teds": 379,
         "officeworks": 589,
-        "goodguys": 709,
-        "centrecom": 839
+        "goodguys": 709
       },
       "bestPrice": 348,
-      "rrp": 899
+      "rrp": 539
     }
   ]
 }

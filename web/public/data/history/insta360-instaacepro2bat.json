@@ -1,17 +1,20 @@
 {
   "id": "insta360-instaacepro2bat",
   "title": "Insta360 Ace Pro 2 Dual Battery Bundle",
-  "rrp": 719,
+  "rrp": 719.99,
   "points": [
     {
       "date": "2026-11-28",
       "prices": {
         "jbhifi": 498,
         "officeworks": 499,
-        "goodguys": 499
+        "goodguys": 499,
+        "camerahouse": 529,
+        "mobileciti": 717.99,
+        "teds": 829.95
       },
       "bestPrice": 498,
-      "rrp": 719
+      "rrp": 719.99
     }
   ]
 }

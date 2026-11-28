@@ -1,15 +1,16 @@
 {
   "id": "panasonic-dcg100dkgnk",
   "title": "Panasonic LUMIX G100D Compact Mirrorless Camera with 12-32mm F3.5-5.6 Lens",
-  "rrp": 999,
+  "rrp": 1299,
   "points": [
     {
       "date": "2026-11-28",
       "prices": {
+        "camerahouse": 789,
         "jbhifi": 799
       },
-      "bestPrice": 799,
-      "rrp": 999
+      "bestPrice": 789,
+      "rrp": 1299
     }
   ]
 }

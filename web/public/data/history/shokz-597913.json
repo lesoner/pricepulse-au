@@ -1,15 +1,17 @@
 {
   "id": "shokz-597913",
   "title": "Shokz OpenRun Mini (Black)",
-  "rrp": 149,
+  "rrp": 219,
   "points": [
     {
       "date": "2026-11-28",
       "prices": {
-        "jbhifi": 129
+        "jbhifi": 129,
+        "mwave": 138.11,
+        "mobileciti": 147
       },
       "bestPrice": 129,
-      "rrp": 149
+      "rrp": 219
     }
   ]
 }

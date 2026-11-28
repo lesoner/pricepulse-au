@@ -1,17 +1,19 @@
 {
   "id": "aoc-27g42e",
   "title": "AOC 27G42E 27\" FHD 200Hz Gaming Monitor",
-  "rrp": 219,
+  "rrp": 249,
   "points": [
     {
       "date": "2026-11-28",
       "prices": {
         "officeworks": 127,
         "centrecom": 129,
-        "jbhifi": 129
+        "jbhifi": 129,
+        "ple": 129,
+        "mwave": 210.04
       },
       "bestPrice": 127,
-      "rrp": 219
+      "rrp": 249
     }
   ]
 }

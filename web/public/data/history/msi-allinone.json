@@ -1,17 +1,19 @@
 {
   "id": "msi-allinone",
-  "title": "MSI Modern AM272P 27\" Full HD All-in-One PC (Intel Core 5)[1TB/16GB]",
-  "rrp": 2399,
+  "title": "MSI Modern AM272P 27\" Full HD All-in-One PC (Intel Core 7)[1TB/16GB]",
+  "rrp": 2699,
   "points": [
     {
       "date": "2026-11-28",
       "prices": {
+        "mwave": 690,
         "centrecom": 849,
         "officeworks": 997,
+        "ple": 999,
         "jbhifi": 1599
       },
-      "bestPrice": 849,
-      "rrp": 2399
+      "bestPrice": 690,
+      "rrp": 2699
     }
   ]
 }
