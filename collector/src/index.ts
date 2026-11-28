@@ -320,7 +320,6 @@ export async function runCollector(opts: CliOptions): Promise<DealsFeed> {
     { adapter: centreComAdapter, concurrency: 10, timeoutMs: 4000, budgetMs: 90_000, categories: PC_TECH_CATEGORIES },
     { adapter: pleAdapter, concurrency: 8, timeoutMs: 5000, budgetMs: 90_000, categories: PC_TECH_CATEGORIES },
     { adapter: mwaveAdapter, concurrency: 8, timeoutMs: 5000, budgetMs: 90_000, categories: PC_TECH_CATEGORIES },
-    { adapter: pcCaseGearAdapter, concurrency: 12, timeoutMs: 4000, budgetMs: 90_000, categories: PC_TECH_CATEGORIES },
     { adapter: cameraHouseAdapter, concurrency: 10, timeoutMs: 5000, budgetMs: 60_000, categories: CAMERA_CATEGORIES },
     { adapter: tedsAdapter, concurrency: 8, timeoutMs: 5000, budgetMs: 60_000, categories: CAMERA_CATEGORIES },
     { adapter: mobilecitiAdapter, concurrency: 10, timeoutMs: 5000, budgetMs: 90_000, categories: MOBILE_TECH_CATEGORIES },
@@ -376,6 +375,30 @@ export async function runCollector(opts: CliOptions): Promise<DealsFeed> {
       };
     })
   );
+
+  // Bulk-preload PCCaseGear Algolia (~8 requests total to stay below per-IP 429 rate limits)
+  const pccgStart = Date.now();
+  const pccgIndexed = await pcCaseGearAdapter.preloadCatalog({ timeoutMs: 20_000 });
+  let pccgMatched = 0;
+  for (const product of products) {
+    if (!PC_TECH_CATEGORIES.has(product.category)) continue;
+    const offers = offersByProductId.get(product.id)!;
+    if (hasOfferFrom(offers, pcCaseGearAdapter.id)) continue;
+    const offer = await pcCaseGearAdapter.findMatch(product);
+    if (!offer.isSearchFallback && offer.price !== null) {
+      pccgMatched++;
+    }
+    offers.push(offer);
+  }
+  const pccgSec = ((Date.now() - pccgStart) / 1000).toFixed(1);
+  console.log(
+    `[PricePulse] pccasegear: ${pccgMatched} matched from ${pccgIndexed} preloaded models in ${pccgSec}s`
+  );
+  retailerStatus.pccasegear = {
+    ok: true,
+    mode: pccgMatched > 0 ? 'live' : 'fallback',
+    itemCount: pccgMatched,
+  };
 
   // Zero-HTTP direct manufacturer in-memory modelCode comparison (Samsung AU, Lenovo AU, Lenovo Outlet AU)
   const manufacturerCompare: Array<{ adapter: RetailerAdapter; brands: Set<string> }> = [

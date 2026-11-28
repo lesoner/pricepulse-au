@@ -1,5 +1,6 @@
 import type { StoreOffer } from '../../../shared/types.js';
 import { isPriceSane, scoreTitleMatch } from '../core/matcher.js';
+import { normalizeModelKey } from '../core/modelCode.js';
 import type { AdapterOptions, NormalizedProduct, RetailerAdapter } from './types.js';
 
 const PCCG_BASE_URL = 'https://www.pccasegear.com';
@@ -9,6 +10,17 @@ const ALGOLIA_APP_ID = 'HPD3DBJ2IO';
 const ALGOLIA_API_KEY = '9559cf1a6c7521a30ba0832ec6c38499';
 
 const MAX_COMPARISON_HITS = 8;
+const PRELOAD_HITS_PER_PAGE = 100;
+const PRELOAD_FACETS: readonly string[] = [
+  'categories.lvl0:On Sale!',
+  'categories.lvl0:Monitors',
+  'categories.lvl0:Keyboards',
+  'categories.lvl0:Mice',
+  'categories.lvl0:Headsets',
+  'categories.lvl0:Audio',
+  'categories.lvl0:Laptops',
+  'categories.lvl0:Systems',
+];
 const DEFAULT_TIMEOUT_MS = 10_000;
 const CIRCUIT_BREAKER_THRESHOLD = 5;
 
@@ -144,9 +156,56 @@ export class PcCaseGearAdapter implements RetailerAdapter {
   readonly supportsComparison = true;
 
   private consecutiveFailures = 0;
+  private readonly catalogByModelKey = new Map<string, StoreOffer>();
+  private catalogPreloaded = false;
 
   buildSearchUrl(query: string): string {
     return `${PCCG_BASE_URL}/search?query=${encodeURIComponent(query)}`;
+  }
+
+  /**
+   * Bulk-loads PCCaseGear's consumer tech categories into memory in ~10 requests
+   * to stay well below Algolia's per-IP rate limit (429) during comparison.
+   */
+  async preloadCatalog(options?: AdapterOptions): Promise<number> {
+    if (options?.signal?.aborted) {
+      return 0;
+    }
+
+    const { signal, cleanup } = createRequestSignal({
+      ...options,
+      timeoutMs: options?.timeoutMs ?? 20_000,
+    });
+    const checkedAt = new Date().toISOString();
+
+    try {
+      for (const facetFilter of PRELOAD_FACETS) {
+        if (signal.aborted || this.consecutiveFailures >= CIRCUIT_BREAKER_THRESHOLD) {
+          break;
+        }
+        try {
+          const response = await this.queryAlgolia(
+            {
+              query: '',
+              hitsPerPage: PRELOAD_HITS_PER_PAGE,
+              facetFilters: [facetFilter],
+            },
+            signal,
+            options?.signal,
+          );
+          const hits = Array.isArray(response.hits) ? response.hits : [];
+          for (const hit of hits) {
+            this.indexHit(hit, checkedAt);
+          }
+        } catch {
+          // Continue through remaining facets unless circuit breaker trips.
+        }
+      }
+      this.catalogPreloaded = true;
+      return this.catalogByModelKey.size;
+    } finally {
+      cleanup();
+    }
   }
 
   async findMatch(
@@ -163,6 +222,16 @@ export class PcCaseGearAdapter implements RetailerAdapter {
       lastChecked: checkedAt,
       matchConfidence: 'fallback',
     };
+
+    if (this.catalogPreloaded) {
+      const modelKey = product.modelCode ? normalizeModelKey(product.modelCode) : '';
+      if (!modelKey) return fallbackOffer;
+      const cached = this.catalogByModelKey.get(modelKey);
+      if (cached && cached.price !== null && isPriceSane(cached.price, product.spinePrice)) {
+        return cached;
+      }
+      return fallbackOffer;
+    }
 
     if (
       options?.signal?.aborted ||
@@ -275,8 +344,37 @@ export class PcCaseGearAdapter implements RetailerAdapter {
     return candidates[0].offer;
   }
 
+  private indexHit(hit: PcCaseGearAlgoliaHit, checkedAt: string): void {
+    const model = nonEmptyString(hit.products_model);
+    const rawUrl = nonEmptyString(hit.Product_URL);
+    const price = parsePrice(hit.products_price);
+    if (!model || !rawUrl || price === null) return;
+
+    const modelKey = normalizeModelKey(model);
+    if (modelKey.length < 4) return;
+
+    const inStock = String(hit.indicator?.filter ?? hit.indicator?.label ?? '')
+      .toLowerCase()
+      .includes('in stock');
+    const offer: StoreOffer = {
+      retailerId: this.id,
+      retailerName: this.name,
+      price,
+      url: buildProductUrl(rawUrl),
+      isSearchFallback: false,
+      inStock,
+      lastChecked: checkedAt,
+      matchConfidence: 'exact-model',
+    };
+
+    const existing = this.catalogByModelKey.get(modelKey);
+    if (!existing || (existing.price !== null && price < existing.price)) {
+      this.catalogByModelKey.set(modelKey, offer);
+    }
+  }
+
   private async queryAlgolia(
-    payload: { query: string; hitsPerPage: number },
+    payload: { query: string; hitsPerPage: number; facetFilters?: string[] },
     signal: AbortSignal,
     externalSignal?: AbortSignal,
   ): Promise<PcCaseGearAlgoliaResponse> {

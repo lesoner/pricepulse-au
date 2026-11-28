@@ -547,4 +547,37 @@ describe('PcCaseGearAdapter', () => {
       matchConfidence: 'fallback',
     });
   });
+
+  it('preloadCatalog indexes models in bulk and serves zero-HTTP findMatch lookups', async () => {
+    const fetchMock = vi.fn().mockResolvedValue(
+      jsonResponse({
+        hits: [
+          {
+            products_name: 'LG UltraGear 27in OLED 240Hz Gaming Monitor',
+            products_price: 1179,
+            products_model: '27GS95QE-B',
+            Product_URL: '/products/61234/lg-ultragear-27in-oled',
+            indicator: { filter: 'In stock', label: 'In stock' },
+          },
+        ],
+      }),
+    );
+    vi.stubGlobal('fetch', fetchMock);
+
+    const adapter = new PcCaseGearAdapter();
+    const indexed = await adapter.preloadCatalog();
+    expect(indexed).toBe(1);
+
+    const callsAfterPreload = fetchMock.mock.calls.length;
+    const offer = await adapter.findMatch(makeProduct());
+    expect(fetchMock).toHaveBeenCalledTimes(callsAfterPreload);
+    expect(offer).toMatchObject({
+      retailerId: 'pccasegear',
+      price: 1179,
+      url: 'https://www.pccasegear.com/products/61234/lg-ultragear-27in-oled',
+      isSearchFallback: false,
+      inStock: true,
+      matchConfidence: 'exact-model',
+    });
+  });
 });
