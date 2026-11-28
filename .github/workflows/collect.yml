@@ -30,6 +30,12 @@ jobs:
         run: npm ci
 
       - name: Run collection
+        env:
+          AMAZON_PAAPI_ACCESS_KEY: ${{ secrets.AMAZON_PAAPI_ACCESS_KEY }}
+          AMAZON_PAAPI_SECRET_KEY: ${{ secrets.AMAZON_PAAPI_SECRET_KEY }}
+          AMAZON_PAAPI_PARTNER_TAG: ${{ secrets.AMAZON_PAAPI_PARTNER_TAG }}
+          COMMISSION_FACTORY_API_KEY: ${{ secrets.COMMISSION_FACTORY_API_KEY }}
+          COMMISSION_FACTORY_FEED_URLS: ${{ secrets.COMMISSION_FACTORY_FEED_URLS }}
         run: npm run collect
 
       - name: Commit and push updated deals

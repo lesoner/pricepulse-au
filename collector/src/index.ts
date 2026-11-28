@@ -15,18 +15,23 @@ import { AmazonAuAdapter } from './adapters/amazon.js';
 import { BigWAdapter } from './adapters/bigw.js';
 import { CameraHouseAdapter } from './adapters/camerahouse.js';
 import { CentreComAdapter } from './adapters/centrecom.js';
+import { CommissionFactoryFeedStore } from './adapters/commissionFactory.js';
 import { GoodGuysAdapter } from './adapters/goodguys.js';
 import { HarveyNormanAdapter } from './adapters/harveynorman.js';
 import { JbHiFiAdapter } from './adapters/jbhifi.js';
 import { LenovoAuAdapter } from './adapters/lenovo.js';
 import { LenovoOutletAuAdapter } from './adapters/lenovoOutlet.js';
-import { MobilecitiAdapter } from './adapters/mobileciti.js';
 import { MwaveAdapter } from './adapters/mwave.js';
 import { OfficeworksAdapter } from './adapters/officeworks.js';
 import { PcCaseGearAdapter } from './adapters/pccasegear.js';
 import { PleAdapter } from './adapters/ple.js';
 import { SamsungAuAdapter } from './adapters/samsung.js';
-import { DellAuAdapter, HpAuAdapter, UmartAdapter } from './adapters/searchFallbacks.js';
+import {
+  BingLeeAdapter,
+  DellAuAdapter,
+  HpAuAdapter,
+  UmartAdapter,
+} from './adapters/searchFallbacks.js';
 import { TedsAdapter } from './adapters/teds.js';
 import type { NormalizedProduct, RawProduct, RetailerAdapter } from './adapters/types.js';
 import { computeHistoryStats, getSydneyDateString, mergeHistory } from './core/history.js';
@@ -54,14 +59,6 @@ const UMART_CATEGORIES = new Set<CategoryId>([
   'phones',
 ]);
 const CAMERA_CATEGORIES = new Set<CategoryId>(['cameras']);
-const MOBILE_TECH_CATEGORIES = new Set<CategoryId>([
-  'phones',
-  'tablets',
-  'smartwatches',
-  'headphones',
-  'audio',
-  'cameras',
-]);
 
 interface CliOptions {
   categories: CategoryId[];
@@ -192,15 +189,16 @@ export async function runCollector(opts: CliOptions): Promise<DealsFeed> {
   const pcCaseGearAdapter = new PcCaseGearAdapter();
   const cameraHouseAdapter = new CameraHouseAdapter();
   const tedsAdapter = new TedsAdapter();
-  const mobilecitiAdapter = new MobilecitiAdapter();
   const samsungAdapter = new SamsungAuAdapter();
   const lenovoAdapter = new LenovoAuAdapter();
   const lenovoOutletAdapter = new LenovoOutletAuAdapter();
   const amazonAdapter = new AmazonAuAdapter();
   const harveyNormanAdapter = new HarveyNormanAdapter();
+  const bingLeeAdapter = new BingLeeAdapter();
   const umartAdapter = new UmartAdapter();
   const hpAdapter = new HpAuAdapter();
   const dellAdapter = new DellAuAdapter();
+  const cfFeedStore = new CommissionFactoryFeedStore();
 
   const retailerStatus: Record<RetailerId, RetailerRunStatus> = {
     jbhifi: { ok: false, mode: 'error', itemCount: 0 },
@@ -213,7 +211,6 @@ export async function runCollector(opts: CliOptions): Promise<DealsFeed> {
     pccasegear: { ok: false, mode: 'error', itemCount: 0 },
     camerahouse: { ok: false, mode: 'error', itemCount: 0 },
     teds: { ok: false, mode: 'error', itemCount: 0 },
-    mobileciti: { ok: false, mode: 'error', itemCount: 0 },
     samsung: { ok: false, mode: 'error', itemCount: 0 },
     lenovo: { ok: false, mode: 'error', itemCount: 0 },
     'lenovo-outlet': { ok: false, mode: 'error', itemCount: 0 },
@@ -223,6 +220,12 @@ export async function runCollector(opts: CliOptions): Promise<DealsFeed> {
       mode: 'fallback',
       itemCount: 0,
       message: 'Pre-filled search link fallback (Imperva challenge)',
+    },
+    binglee: {
+      ok: true,
+      mode: 'fallback',
+      itemCount: 0,
+      message: 'Pre-filled search link fallback (awaiting Commission Factory feed)',
     },
     umart: {
       ok: true,
@@ -252,7 +255,6 @@ export async function runCollector(opts: CliOptions): Promise<DealsFeed> {
     { adapter: mwaveAdapter, maxPerCategory: opts.maxSecondaryPerCategory },
     { adapter: cameraHouseAdapter, maxPerCategory: opts.maxSecondaryPerCategory },
     { adapter: tedsAdapter, maxPerCategory: opts.maxSecondaryPerCategory },
-    { adapter: mobilecitiAdapter, maxPerCategory: opts.maxSecondaryPerCategory },
     { adapter: samsungAdapter, maxPerCategory: opts.maxSecondaryPerCategory },
     { adapter: lenovoAdapter, maxPerCategory: opts.maxSecondaryPerCategory },
     { adapter: lenovoOutletAdapter, maxPerCategory: opts.maxSecondaryPerCategory },
@@ -322,7 +324,6 @@ export async function runCollector(opts: CliOptions): Promise<DealsFeed> {
     { adapter: mwaveAdapter, concurrency: 8, timeoutMs: 5000, budgetMs: 90_000, categories: PC_TECH_CATEGORIES },
     { adapter: cameraHouseAdapter, concurrency: 10, timeoutMs: 5000, budgetMs: 60_000, categories: CAMERA_CATEGORIES },
     { adapter: tedsAdapter, concurrency: 8, timeoutMs: 5000, budgetMs: 60_000, categories: CAMERA_CATEGORIES },
-    { adapter: mobilecitiAdapter, concurrency: 10, timeoutMs: 5000, budgetMs: 90_000, categories: MOBILE_TECH_CATEGORIES },
   ];
 
   console.log(
@@ -432,7 +433,10 @@ export async function runCollector(opts: CliOptions): Promise<DealsFeed> {
     }
   }
 
-  // Run Amazon AU sequentially (polite pacing + built-in CAPTCHA circuit breaker + per-run cap)
+  // Run Amazon AU sequentially (PA-API 5.0 when configured, else polite HTML + CAPTCHA circuit breaker)
+  if (amazonAdapter.isPaApiEnabled) {
+    console.log('[PricePulse] Amazon AU: PA-API 5.0 credentials detected');
+  }
   let amazonMatched = 0;
   let amazonAttempted = 0;
   for (const product of products) {
@@ -455,15 +459,47 @@ export async function runCollector(opts: CliOptions): Promise<DealsFeed> {
     ok: true,
     mode: amazonMatched > 0 ? 'live' : 'fallback',
     itemCount: amazonMatched,
+    ...(amazonAdapter.isPaApiEnabled ? { message: 'Amazon PA-API 5.0' } : {}),
   };
 
-  // Add zero-HTTP pre-filled search-link fallbacks (Harvey Norman all; Umart PC/mobile; HP & Dell brand-scoped)
+  // Preload Commission Factory affiliate feeds once per run when secrets are configured
+  if (cfFeedStore.isConfigured()) {
+    const cfCounts = await cfFeedStore.preload({ timeoutMs: 25_000 });
+    const summary = Object.entries(cfCounts)
+      .map(([id, n]) => `${id}=${n}`)
+      .join(', ');
+    console.log(
+      `[PricePulse] Commission Factory feeds preloaded: ${summary || 'none matched'}`,
+    );
+  }
+
+  // Affiliate-feed comparison with zero-HTTP search-link fallbacks (Harvey Norman & Bing Lee all; Umart PC/mobile; HP & Dell brand-scoped)
+  let hnMatched = 0;
+  let bingLeeMatched = 0;
   let umartCount = 0;
+  let hpMatched = 0;
   let hpCount = 0;
+  let dellMatched = 0;
   let dellCount = 0;
+
   for (const product of products) {
     const offers = offersByProductId.get(product.id)!;
-    offers.push(await harveyNormanAdapter.findMatch(product));
+
+    const hnFeedOffer = cfFeedStore.findMatch('harveynorman', harveyNormanAdapter.name, product);
+    if (hnFeedOffer) {
+      offers.push(hnFeedOffer);
+      hnMatched++;
+    } else {
+      offers.push(await harveyNormanAdapter.findMatch(product));
+    }
+
+    const bingLeeFeedOffer = cfFeedStore.findMatch('binglee', bingLeeAdapter.name, product);
+    if (bingLeeFeedOffer) {
+      offers.push(bingLeeFeedOffer);
+      bingLeeMatched++;
+    } else {
+      offers.push(await bingLeeAdapter.findMatch(product));
+    }
 
     if (UMART_CATEGORIES.has(product.category)) {
       offers.push(await umartAdapter.findMatch(product));
@@ -472,17 +508,71 @@ export async function runCollector(opts: CliOptions): Promise<DealsFeed> {
 
     const brandLower = product.brand.toLowerCase();
     if (brandLower === 'hp') {
-      offers.push(await hpAdapter.findMatch(product));
+      const hpFeedOffer = cfFeedStore.findMatch('hp', hpAdapter.name, product);
+      if (hpFeedOffer) {
+        offers.push(hpFeedOffer);
+        hpMatched++;
+      } else {
+        offers.push(await hpAdapter.findMatch(product));
+      }
       hpCount++;
     } else if (brandLower === 'dell' || brandLower === 'alienware') {
-      offers.push(await dellAdapter.findMatch(product));
+      const dellFeedOffer = cfFeedStore.findMatch('dell', dellAdapter.name, product);
+      if (dellFeedOffer) {
+        offers.push(dellFeedOffer);
+        dellMatched++;
+      } else {
+        offers.push(await dellAdapter.findMatch(product));
+      }
       dellCount++;
     }
   }
-  retailerStatus.harveynorman.itemCount = products.length;
+
+  if (hnMatched > 0) {
+    retailerStatus.harveynorman = {
+      ok: true,
+      mode: 'live',
+      itemCount: hnMatched,
+      message: 'Commission Factory affiliate feed',
+    };
+  } else {
+    retailerStatus.harveynorman.itemCount = products.length;
+  }
+
+  if (bingLeeMatched > 0) {
+    retailerStatus.binglee = {
+      ok: true,
+      mode: 'live',
+      itemCount: bingLeeMatched,
+      message: 'Commission Factory affiliate feed',
+    };
+  } else {
+    retailerStatus.binglee.itemCount = products.length;
+  }
+
   retailerStatus.umart.itemCount = umartCount;
-  retailerStatus.hp.itemCount = hpCount;
-  retailerStatus.dell.itemCount = dellCount;
+
+  if (hpMatched > 0) {
+    retailerStatus.hp = {
+      ok: true,
+      mode: 'live',
+      itemCount: hpMatched,
+      message: 'Commission Factory affiliate feed',
+    };
+  } else {
+    retailerStatus.hp.itemCount = hpCount;
+  }
+
+  if (dellMatched > 0) {
+    retailerStatus.dell = {
+      ok: true,
+      mode: 'live',
+      itemCount: dellMatched,
+      message: 'Commission Factory affiliate feed',
+    };
+  } else {
+    retailerStatus.dell.itemCount = dellCount;
+  }
 
   // Step 4: Merge 365-day rolling history and build DealItem[]
   const historyDir = path.join(opts.outDir, 'history');

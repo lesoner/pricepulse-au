@@ -16,7 +16,7 @@ const LENOVO_OUTLET_DLP_ENDPOINT =
   'https://openapi.lenovo.com/au/outlet/en/ofp/search/dlp/product/query/get/_tsc';
 
 export const LENOVO_OUTLET_CATEGORY_FILTERS: Partial<
-  Record<CategoryId, { filterIds: readonly string[]; maxPages: number }>
+  Record<CategoryId, { filterIds: readonly string[]; maxPages: number; discoveryUrls?: readonly string[] }>
 > = {
   computers: {
     filterIds: [
@@ -25,6 +25,11 @@ export const LENOVO_OUTLET_CATEGORY_FILTERS: Partial<
       'd775f866-6791-44a9-8365-00181cb10b74', // Workstations
     ],
     maxPages: 2,
+    discoveryUrls: [
+      'https://www.lenovo.com/au/outlet/en/laptops/',
+      'https://www.lenovo.com/au/outlet/en/desktops/',
+      'https://www.lenovo.com/au/outlet/en/workstations/',
+    ],
   },
 };
 

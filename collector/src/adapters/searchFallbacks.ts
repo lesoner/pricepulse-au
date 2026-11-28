@@ -77,3 +77,23 @@ export class DellAuAdapter implements RetailerAdapter {
     return buildFallbackOffer(this, product);
   }
 }
+
+/**
+ * Bing Lee comparison adapter.
+ *
+ * Returns a clean search-link fallback when no affiliate feed match is available.
+ */
+export class BingLeeAdapter implements RetailerAdapter {
+  readonly id = 'binglee' as const;
+  readonly name = 'Bing Lee';
+  readonly supportsCatalogue = false;
+  readonly supportsComparison = true;
+
+  buildSearchUrl(query: string): string {
+    return `https://www.binglee.com.au/search?q=${encodeURIComponent(query)}`;
+  }
+
+  async findMatch(product: NormalizedProduct, _options?: AdapterOptions): Promise<StoreOffer> {
+    return buildFallbackOffer(this, product);
+  }
+}

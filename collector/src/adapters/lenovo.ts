@@ -17,18 +17,108 @@ const CHROME_USER_AGENT =
 
 const DEFAULT_MAX_PER_CATEGORY = 150;
 const DEFAULT_TIMEOUT_MS = 10_000;
+const DISCOVERY_TIMEOUT_MS = 4_000;
 const PAGE_SIZE = 20;
 
-export const LENOVO_CATEGORY_FILTERS: Partial<
-  Record<CategoryId, { filterIds: readonly string[]; maxPages: number }>
-> = {
+const PAGE_FILTER_ID_PATTERNS: readonly RegExp[] = [
+  /["']?pageFilterId["']?\s*[:=]\s*["']?([0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12})["']?/gi,
+  /data-page-filter-id\s*=\s*["']([0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12})["']/gi,
+  /pageFilterId(?:%22|%27)?(?:%3A|%3D)(?:%22|%27)?([0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12})/gi,
+];
+
+/**
+ * Extracts unique lowercase Lenovo `pageFilterId` UUIDs from a deals/outlet HTML page.
+ */
+export function extractPageFilterIdsFromHtml(html: string): string[] {
+  const found: string[] = [];
+  const seen = new Set<string>();
+
+  for (const pattern of PAGE_FILTER_ID_PATTERNS) {
+    pattern.lastIndex = 0;
+    let match = pattern.exec(html);
+    while (match !== null) {
+      const uuid = match[1]?.toLowerCase();
+      if (uuid && !seen.has(uuid)) {
+        seen.add(uuid);
+        found.push(uuid);
+      }
+      match = pattern.exec(html);
+    }
+  }
+
+  return found;
+}
+
+/**
+ * Best-effort discovery of current Lenovo `pageFilterId` UUIDs from landing page HTML.
+ * Silently ignores Akamai 403s, timeouts, or network errors so DLP fallback still runs.
+ */
+export async function discoverLenovoFilterIds(
+  urls: readonly string[],
+  referer: string,
+  outerSignal: AbortSignal,
+): Promise<string[]> {
+  const discovered: string[] = [];
+  const seen = new Set<string>();
+
+  for (const url of urls) {
+    if (outerSignal.aborted) break;
+
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), DISCOVERY_TIMEOUT_MS);
+    const onOuterAbort = () => controller.abort();
+    outerSignal.addEventListener('abort', onOuterAbort, { once: true });
+
+    try {
+      const response = await fetch(url, {
+        method: 'GET',
+        headers: {
+          Referer: referer,
+          'User-Agent': CHROME_USER_AGENT,
+          Accept: 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8',
+          'Accept-Language': 'en-AU,en;q=0.9',
+        },
+        signal: controller.signal,
+      });
+
+      if (!response.ok) continue;
+      const html = await response.text();
+      for (const uuid of extractPageFilterIdsFromHtml(html)) {
+        if (!seen.has(uuid)) {
+          seen.add(uuid);
+          discovered.push(uuid);
+        }
+      }
+    } catch {
+      // Ignore HTML fetch failures; caller retains hardcoded fallback IDs.
+    } finally {
+      clearTimeout(timer);
+      outerSignal.removeEventListener('abort', onOuterAbort);
+    }
+  }
+
+  return discovered;
+}
+
+export interface LenovoCategoryFilter {
+  filterIds: readonly string[];
+  maxPages: number;
+  discoveryUrls?: readonly string[];
+}
+
+export const LENOVO_CATEGORY_FILTERS: Partial<Record<CategoryId, LenovoCategoryFilter>> = {
   computers: {
     filterIds: ['69b88492-a33d-4b25-a3b5-76b80c82c3dd'],
     maxPages: 3,
+    discoveryUrls: [
+      'https://www.lenovo.com/au/en/d/deals/laptops/',
+      'https://www.lenovo.com/au/en/d/deals/',
+    ],
   },
   monitors: {
     filterIds: ['392ff79f-3370-467f-b5ad-9e21a3abed32'],
     maxPages: 2,
+    discoveryUrls: ['https://www.lenovo.com/au/en/d/deals/monitors/'],
   },
 };
 
@@ -68,9 +158,7 @@ export interface LenovoDlpCatalogConfig {
   apiEndpoint: string;
   referer: string;
   relativeUrlBase: string;
-  categoryFilters: Partial<
-    Record<CategoryId, { filterIds: readonly string[]; maxPages: number }>
-  >;
+  categoryFilters: Partial<Record<CategoryId, LenovoCategoryFilter>>;
   catalogByModelKey: Map<string, StoreOffer>;
   buildSearchUrl: (query: string) => string;
   formatTitle?: (rawTitle: string) => string;
@@ -284,88 +372,112 @@ export async function fetchLenovoDlpDeals(
       if (!mapping || mapping.filterIds.length === 0) continue;
 
       const categoryItems: RawProduct[] = [];
+      let rawProductsSeen = 0;
 
-      for (const filterId of mapping.filterIds) {
-        if (signal.aborted || blocked || categoryItems.length >= maxPerCategory) break;
-
-        for (let page = 1; page <= mapping.maxPages; page += 1) {
+      const queryFilterIds = async (filterIds: readonly string[]) => {
+        for (const filterId of filterIds) {
           if (signal.aborted || blocked || categoryItems.length >= maxPerCategory) break;
 
-          let pageResult = await requestLenovoPage(config, filterId, page, true, signal);
-          if (!pageResult.ok && pageResult.status === 400) {
-            pageResult = await requestLenovoPage(config, filterId, page, false, signal);
-          }
+          for (let page = 1; page <= mapping.maxPages; page += 1) {
+            if (signal.aborted || blocked || categoryItems.length >= maxPerCategory) break;
 
-          if (!pageResult.ok || !pageResult.data) {
-            // Stop cleanly on Akamai 403/HTML blocks or network failures.
-            blocked = true;
-            break;
-          }
-
-          const products = extractLenovoProducts(pageResult.data);
-          if (products.length === 0) break;
-
-          const checkedAt = new Date().toISOString();
-
-          for (const item of products) {
-            const productCode = nonEmptyString(item.productCode);
-            const rawTitle = nonEmptyString(item.productName);
-            if (!productCode || !rawTitle) continue;
-
-            const webPrice = parsePrice(item.webPrice);
-            const finalPrice = parsePrice(item.finalPrice);
-            const currentPrice = finalPrice ?? webPrice;
-            if (currentPrice === null) continue;
-
-            const title = config.formatTitle ? config.formatTitle(rawTitle) : rawTitle;
-            const url = resolveLenovoUrl(
-              nonEmptyString(item.url),
-              config.relativeUrlBase,
-              config.buildSearchUrl(productCode),
-            );
-            const imageUrl = resolveLenovoImageUrl(
-              nonEmptyString(item.media?.thumbnail?.imageAddress),
-            );
-            const inStock =
-              item.inStock !== false &&
-              String(item.salesStatus ?? '').toUpperCase() !== 'OUT_OF_STOCK';
-            const isDiscounted =
-              webPrice !== null && finalPrice !== null && webPrice > finalPrice;
-
-            const modelKey = normalizeModelKey(productCode);
-            if (modelKey) {
-              cacheLenovoOffer(config.catalogByModelKey, modelKey, {
-                retailerId: config.retailerId,
-                retailerName: config.retailerName,
-                price: currentPrice,
-                ...(isDiscounted ? { wasPrice: webPrice } : {}),
-                url,
-                isSearchFallback: false,
-                inStock,
-                lastChecked: checkedAt,
-                matchConfidence: 'exact-model',
-              });
+            let pageResult = await requestLenovoPage(config, filterId, page, true, signal);
+            if (!pageResult.ok && pageResult.status === 400) {
+              pageResult = await requestLenovoPage(config, filterId, page, false, signal);
             }
 
-            if (finalPrice === null || webPrice === null || webPrice <= finalPrice) continue;
-            if (categoryItems.length >= maxPerCategory) continue;
-            if (seenSkus.has(productCode)) continue;
+            if (!pageResult.ok || !pageResult.data) {
+              // Stop cleanly on Akamai 403/HTML blocks or network failures.
+              blocked = true;
+              break;
+            }
 
-            seenSkus.add(productCode);
-            categoryItems.push({
-              retailerId: config.retailerId,
-              retailerSku: productCode,
-              title,
-              brand: 'Lenovo',
-              modelCode: productCode,
-              category,
-              price: finalPrice,
-              wasPrice: webPrice,
-              url,
-              imageUrl,
-              inStock,
-            });
+            const products = extractLenovoProducts(pageResult.data);
+            if (products.length === 0) break;
+            rawProductsSeen += products.length;
+
+            const checkedAt = new Date().toISOString();
+
+            for (const item of products) {
+              const productCode = nonEmptyString(item.productCode);
+              const rawTitle = nonEmptyString(item.productName);
+              if (!productCode || !rawTitle) continue;
+
+              const webPrice = parsePrice(item.webPrice);
+              const finalPrice = parsePrice(item.finalPrice);
+              const currentPrice = finalPrice ?? webPrice;
+              if (currentPrice === null) continue;
+
+              const title = config.formatTitle ? config.formatTitle(rawTitle) : rawTitle;
+              const url = resolveLenovoUrl(
+                nonEmptyString(item.url),
+                config.relativeUrlBase,
+                config.buildSearchUrl(productCode),
+              );
+              const imageUrl = resolveLenovoImageUrl(
+                nonEmptyString(item.media?.thumbnail?.imageAddress),
+              );
+              const inStock =
+                item.inStock !== false &&
+                String(item.salesStatus ?? '').toUpperCase() !== 'OUT_OF_STOCK';
+              const isDiscounted =
+                webPrice !== null && finalPrice !== null && webPrice > finalPrice;
+
+              const modelKey = normalizeModelKey(productCode);
+              if (modelKey) {
+                cacheLenovoOffer(config.catalogByModelKey, modelKey, {
+                  retailerId: config.retailerId,
+                  retailerName: config.retailerName,
+                  price: currentPrice,
+                  ...(isDiscounted ? { wasPrice: webPrice } : {}),
+                  url,
+                  isSearchFallback: false,
+                  inStock,
+                  lastChecked: checkedAt,
+                  matchConfidence: 'exact-model',
+                });
+              }
+
+              if (finalPrice === null || webPrice === null || webPrice <= finalPrice) continue;
+              if (categoryItems.length >= maxPerCategory) continue;
+              if (seenSkus.has(productCode)) continue;
+
+              seenSkus.add(productCode);
+              categoryItems.push({
+                retailerId: config.retailerId,
+                retailerSku: productCode,
+                title,
+                brand: 'Lenovo',
+                modelCode: productCode,
+                category,
+                price: finalPrice,
+                wasPrice: webPrice,
+                url,
+                imageUrl,
+                inStock,
+              });
+            }
           }
+        }
+      };
+
+      await queryFilterIds(mapping.filterIds);
+
+      // If known campaign UUIDs returned 0 products (campaign rotated), discover fresh IDs from HTML.
+      if (
+        !blocked &&
+        !signal.aborted &&
+        rawProductsSeen === 0 &&
+        mapping.discoveryUrls &&
+        mapping.discoveryUrls.length > 0
+      ) {
+        const triedIds = new Set(mapping.filterIds.map((id) => id.toLowerCase()));
+        const discoveredIds = (
+          await discoverLenovoFilterIds(mapping.discoveryUrls, config.referer, signal)
+        ).filter((id) => !triedIds.has(id));
+
+        if (discoveredIds.length > 0) {
+          await queryFilterIds(discoveredIds);
         }
       }
 

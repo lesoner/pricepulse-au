@@ -1,5 +1,9 @@
 import { afterEach, describe, expect, it, vi } from 'vitest';
-import { LenovoAuAdapter, encodeLenovoDlpParams } from '../src/adapters/lenovo.js';
+import {
+  LenovoAuAdapter,
+  encodeLenovoDlpParams,
+  extractPageFilterIdsFromHtml,
+} from '../src/adapters/lenovo.js';
 import { LenovoOutletAuAdapter } from '../src/adapters/lenovoOutlet.js';
 import { SamsungAuAdapter } from '../src/adapters/samsung.js';
 import type { NormalizedProduct } from '../src/adapters/types.js';
@@ -330,6 +334,69 @@ describe('LenovoAuAdapter', () => {
     const blockedResult = await adapter.fetchDeals(['monitors']);
     expect(blockedResult).toEqual([]);
     expect(fetch403Mock).toHaveBeenCalledTimes(1);
+  });
+
+  it('extracts pageFilterId UUIDs from HTML and dynamically recovers when a hardcoded campaign UUID returns 0 items', async () => {
+    const sampleHtml = `
+      <script>window.__DATA__ = {"pageFilterId":"AAAAAAAA-1111-2222-3333-444444444444"};</script>
+      <div data-page-filter-id="bbbbbbbb-1111-2222-3333-444444444444"></div>
+      <a href="/api?pageFilterId=aaaaaaaa-1111-2222-3333-444444444444">dup</a>
+    `;
+    expect(extractPageFilterIdsFromHtml(sampleHtml)).toEqual([
+      'aaaaaaaa-1111-2222-3333-444444444444',
+      'bbbbbbbb-1111-2222-3333-444444444444',
+    ]);
+
+    const rotatedPayload = {
+      data: [
+        {
+          products: [
+            {
+              productCode: '21NEW001AU',
+              productName: 'ThinkPad T14 Gen 5',
+              webPrice: 2799,
+              finalPrice: 1999,
+              url: '/p/laptops/thinkpad/t14-gen-5/21new001au',
+            },
+          ],
+        },
+      ],
+    };
+
+    const fetchMock = vi.fn().mockImplementation(async (url: string) => {
+      if (url.includes('pageFilterId=69b88492-a33d-4b25-a3b5-76b80c82c3dd')) {
+        // Hardcoded campaign ID expired -> returns empty list
+        return new Response(JSON.stringify({ data: [] }), { status: 200 });
+      }
+      if (url === 'https://www.lenovo.com/au/en/d/deals/laptops/') {
+        return new Response(
+          '<script>{"pageFilterId":"11111111-2222-3333-4444-555555555555"}</script>',
+          { status: 200 },
+        );
+      }
+      if (url === 'https://www.lenovo.com/au/en/d/deals/') {
+        return new Response('Forbidden', { status: 403 });
+      }
+      if (
+        url.includes('pageFilterId=11111111-2222-3333-4444-555555555555') &&
+        url.includes(encodeLenovoDlpParams('11111111-2222-3333-4444-555555555555', 1, true))
+      ) {
+        return new Response(JSON.stringify(rotatedPayload), { status: 200 });
+      }
+      return new Response(JSON.stringify({ data: [] }), { status: 200 });
+    });
+    vi.stubGlobal('fetch', fetchMock);
+
+    const adapter = new LenovoAuAdapter();
+    const deals = await adapter.fetchDeals(['computers']);
+
+    expect(deals).toHaveLength(1);
+    expect(deals[0]).toMatchObject({
+      retailerId: 'lenovo',
+      modelCode: '21NEW001AU',
+      price: 1999,
+      wasPrice: 2799,
+    });
   });
 });
 
