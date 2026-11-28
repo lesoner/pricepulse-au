@@ -6,6 +6,7 @@ const BIGW_BASE_URL = 'https://www.bigw.com.au';
 const BIGW_SEARCH_ENDPOINT = 'https://api.bigw.com.au/search/v1/search';
 const MAX_HITS = 8;
 const DEFAULT_TIMEOUT_MS = 10_000;
+const FAILURE_TRIP_THRESHOLD = 5;
 
 interface BigWPriceBlock {
   price?: { cents?: unknown };
@@ -150,6 +151,13 @@ export class BigWAdapter implements RetailerAdapter {
   readonly supportsCatalogue = false;
   readonly supportsComparison = true;
 
+  private consecutiveFailures = 0;
+  private circuitOpen = false;
+
+  get isCircuitOpen(): boolean {
+    return this.circuitOpen;
+  }
+
   buildSearchUrl(query: string): string {
     return `${BIGW_BASE_URL}/search?text=${encodeURIComponent(query)}`;
   }
@@ -169,7 +177,7 @@ export class BigWAdapter implements RetailerAdapter {
       matchConfidence: 'fallback',
     };
 
-    if (options?.signal?.aborted) {
+    if (this.circuitOpen || options?.signal?.aborted) {
       return fallbackOffer;
     }
 
@@ -183,6 +191,7 @@ export class BigWAdapter implements RetailerAdapter {
     try {
       for (const query of queries) {
         const items = await this.querySearch(query, signal);
+        this.consecutiveFailures = 0;
         const best = this.pickBestOffer(product, items.slice(0, MAX_HITS), checkedAt);
         if (best) {
           return best;
@@ -191,6 +200,10 @@ export class BigWAdapter implements RetailerAdapter {
 
       return fallbackOffer;
     } catch {
+      this.consecutiveFailures += 1;
+      if (this.consecutiveFailures >= FAILURE_TRIP_THRESHOLD) {
+        this.circuitOpen = true;
+      }
       return fallbackOffer;
     } finally {
       cleanup();

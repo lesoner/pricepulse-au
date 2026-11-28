@@ -32,7 +32,19 @@ export type RetailerId =
   | 'bigw'
   | 'centrecom'
   | 'amazon'
-  | 'harveynorman';
+  | 'harveynorman'
+  | 'ple'
+  | 'mwave'
+  | 'pccasegear'
+  | 'camerahouse'
+  | 'teds'
+  | 'mobileciti'
+  | 'umart'
+  | 'samsung'
+  | 'lenovo'
+  | 'lenovo-outlet'
+  | 'hp'
+  | 'dell';
 
 export const RETAILERS: ReadonlyArray<{ id: RetailerId; label: string; color: string }> = [
   { id: 'jbhifi', label: 'JB Hi-Fi', color: '#FACC15' },
@@ -40,8 +52,20 @@ export const RETAILERS: ReadonlyArray<{ id: RetailerId; label: string; color: st
   { id: 'officeworks', label: 'Officeworks', color: '#60A5FA' },
   { id: 'bigw', label: 'Big W', color: '#22D3EE' },
   { id: 'centrecom', label: 'Centre Com', color: '#F472B6' },
+  { id: 'ple', label: 'PLE Computers', color: '#34D399' },
+  { id: 'mwave', label: 'Mwave', color: '#F87171' },
+  { id: 'pccasegear', label: 'PCCaseGear', color: '#FB7185' },
+  { id: 'camerahouse', label: 'Camera House', color: '#C084FC' },
+  { id: 'teds', label: "Ted's Cameras", color: '#E879F9' },
+  { id: 'mobileciti', label: 'Mobileciti', color: '#2DD4BF' },
+  { id: 'samsung', label: 'Samsung AU', color: '#818CF8' },
+  { id: 'lenovo', label: 'Lenovo AU', color: '#EF4444' },
+  { id: 'lenovo-outlet', label: 'Lenovo Outlet AU', color: '#F97316' },
   { id: 'amazon', label: 'Amazon AU', color: '#FB923C' },
   { id: 'harveynorman', label: 'Harvey Norman', color: '#A78BFA' },
+  { id: 'umart', label: 'Umart', color: '#FBBF24' },
+  { id: 'hp', label: 'HP AU', color: '#0EA5E9' },
+  { id: 'dell', label: 'Dell AU', color: '#06B6D4' },
 ] as const;
 
 export type MatchConfidence = 'spine' | 'exact-model' | 'title-brand' | 'fallback';
@@ -89,6 +113,7 @@ export interface RetailerRunStatus {
 export interface DealsFeed {
   generatedAt: string;
   spineRetailer: RetailerId;
+  spineRetailers?: RetailerId[];
   retailerStatus: Record<RetailerId, RetailerRunStatus>;
   deals: DealItem[];
 }
