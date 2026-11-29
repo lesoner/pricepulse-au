@@ -11,6 +11,15 @@
       },
       "bestPrice": 1477,
       "rrp": 1999
+    },
+    {
+      "date": "2026-11-29",
+      "prices": {
+        "jbhifi": 1477,
+        "samsung": 1477
+      },
+      "bestPrice": 1477,
+      "rrp": 1999
     }
   ]
 }

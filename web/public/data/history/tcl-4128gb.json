@@ -1,7 +1,7 @@
 {
   "id": "tcl-4128gb",
   "title": "TCL K70 5G 4/128GB Midnight Black",
-  "rrp": 369,
+  "rrp": 329,
   "points": [
     {
       "date": "2026-11-28",
@@ -11,6 +11,14 @@
       },
       "bestPrice": 229,
       "rrp": 369
+    },
+    {
+      "date": "2026-11-29",
+      "prices": {
+        "goodguys": 229
+      },
+      "bestPrice": 229,
+      "rrp": 329
     }
   ]
 }

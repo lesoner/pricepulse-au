@@ -13,6 +13,18 @@
       },
       "bestPrice": 26,
       "rrp": 39
+    },
+    {
+      "date": "2026-11-29",
+      "prices": {
+        "mwave": 26,
+        "centrecom": 27,
+        "goodguys": 29,
+        "pccasegear": 35,
+        "jbhifi": 39
+      },
+      "bestPrice": 26,
+      "rrp": 39
     }
   ]
 }

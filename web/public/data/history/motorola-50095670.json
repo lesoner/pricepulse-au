@@ -1,7 +1,7 @@
 {
   "id": "motorola-50095670",
   "title": "Motorola g56 256GB Black Oyster",
-  "rrp": 499,
+  "rrp": 497,
   "points": [
     {
       "date": "2026-11-28",
@@ -12,6 +12,15 @@
       },
       "bestPrice": 319,
       "rrp": 499
+    },
+    {
+      "date": "2026-11-29",
+      "prices": {
+        "officeworks": 396,
+        "goodguys": 397
+      },
+      "bestPrice": 396,
+      "rrp": 497
     }
   ]
 }

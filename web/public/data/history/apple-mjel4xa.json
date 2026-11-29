@@ -1,7 +1,7 @@
 {
   "id": "apple-mjel4xa",
   "title": "Apple Watch Series 12 GPS 46mm Black Aluminium Case Black Sport Band M/L",
-  "rrp": 859,
+  "rrp": 739,
   "points": [
     {
       "date": "2026-11-28",
@@ -13,6 +13,16 @@
       },
       "bestPrice": 459,
       "rrp": 859
+    },
+    {
+      "date": "2026-11-29",
+      "prices": {
+        "officeworks": 607,
+        "jbhifi": 609,
+        "goodguys": 609
+      },
+      "bestPrice": 607,
+      "rrp": 739
     }
   ]
 }

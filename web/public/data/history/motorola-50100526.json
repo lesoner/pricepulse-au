@@ -1,7 +1,7 @@
 {
   "id": "motorola-50100526",
   "title": "Motorola g37 5G 128GB Nautical Blue",
-  "rrp": 399,
+  "rrp": 397,
   "points": [
     {
       "date": "2026-11-28",
@@ -12,6 +12,15 @@
       },
       "bestPrice": 197,
       "rrp": 399
+    },
+    {
+      "date": "2026-11-29",
+      "prices": {
+        "officeworks": 197,
+        "goodguys": 197
+      },
+      "bestPrice": 197,
+      "rrp": 397
     }
   ]
 }

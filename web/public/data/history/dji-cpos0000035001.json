@@ -1,7 +1,7 @@
 {
   "id": "dji-cpos0000035001",
   "title": "DJI Osmo Action 5 Pro Adventure Combo",
-  "rrp": 829,
+  "rrp": 709,
   "points": [
     {
       "date": "2026-11-28",
@@ -15,6 +15,18 @@
       },
       "bestPrice": 459,
       "rrp": 829
+    },
+    {
+      "date": "2026-11-29",
+      "prices": {
+        "camerahouse": 459,
+        "jbhifi": 599,
+        "officeworks": 609,
+        "teds": 609,
+        "goodguys": 609
+      },
+      "bestPrice": 459,
+      "rrp": 709
     }
   ]
 }

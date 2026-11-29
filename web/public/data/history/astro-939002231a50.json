@@ -1,7 +1,7 @@
 {
   "id": "astro-939002231a50",
   "title": "Logitech G Astro A50 LIGHTSPEED Wireless Gaming Headset + Base Station (White)",
-  "rrp": 749,
+  "rrp": 599.95,
   "points": [
     {
       "date": "2026-11-28",
@@ -14,6 +14,17 @@
       },
       "bestPrice": 399,
       "rrp": 749
+    },
+    {
+      "date": "2026-11-29",
+      "prices": {
+        "jbhifi": 399,
+        "mwave": 459,
+        "ple": 469,
+        "centrecom": 539
+      },
+      "bestPrice": 399,
+      "rrp": 599.95
     }
   ]
 }

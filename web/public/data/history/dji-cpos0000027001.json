@@ -1,7 +1,7 @@
 {
   "id": "dji-cpos0000027001",
   "title": "DJI Osmo Action 4 Adventure Combo",
-  "rrp": 659,
+  "rrp": 549,
   "points": [
     {
       "date": "2026-11-28",
@@ -15,6 +15,18 @@
       },
       "bestPrice": 329,
       "rrp": 659
+    },
+    {
+      "date": "2026-11-29",
+      "prices": {
+        "teds": 329,
+        "officeworks": 448,
+        "goodguys": 448,
+        "camerahouse": 489,
+        "jbhifi": 499
+      },
+      "bestPrice": 329,
+      "rrp": 549
     }
   ]
 }

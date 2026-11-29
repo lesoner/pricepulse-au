@@ -1,7 +1,7 @@
 {
   "id": "insta360-instaonex4",
   "title": "Insta360 X4 8K 360 Action Camera",
-  "rrp": 879,
+  "rrp": 745,
   "points": [
     {
       "date": "2026-11-28",
@@ -12,6 +12,15 @@
       },
       "bestPrice": 449,
       "rrp": 879
+    },
+    {
+      "date": "2026-11-29",
+      "prices": {
+        "jbhifi": 449,
+        "camerahouse": 549
+      },
+      "bestPrice": 449,
+      "rrp": 745
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "id": "jbl-50093796",
   "title": "JBL Tune Beam 2 Noise Cancelling Earbuds",
-  "rrp": 169.95,
+  "rrp": 169,
   "points": [
     {
       "date": "2026-11-28",
@@ -12,6 +12,15 @@
       },
       "bestPrice": 97,
       "rrp": 169.95
+    },
+    {
+      "date": "2026-11-29",
+      "prices": {
+        "jbhifi": 97,
+        "goodguys": 99
+      },
+      "bestPrice": 97,
+      "rrp": 169
     }
   ]
 }

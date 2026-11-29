@@ -1,7 +1,7 @@
 {
   "id": "fitbit-charge6gldga05184ap",
   "title": "Fitbit Charge 6 Fitness Tracker (Coral/Champagne Gold Aluminium)",
-  "rrp": 259,
+  "rrp": 129,
   "points": [
     {
       "date": "2026-11-28",
@@ -12,6 +12,15 @@
       },
       "bestPrice": 119,
       "rrp": 259
+    },
+    {
+      "date": "2026-11-29",
+      "prices": {
+        "jbhifi": 119,
+        "officeworks": 119
+      },
+      "bestPrice": 119,
+      "rrp": 129
     }
   ]
 }

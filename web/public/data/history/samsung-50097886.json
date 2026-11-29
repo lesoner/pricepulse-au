@@ -1,7 +1,7 @@
 {
   "id": "samsung-50097886",
   "title": "Samsung Galaxy S26 Ultra 256GB Sky Blue",
-  "rrp": 2499,
+  "rrp": 2197,
   "points": [
     {
       "date": "2026-11-28",
@@ -13,6 +13,16 @@
       },
       "bestPrice": 1689,
       "rrp": 2499
+    },
+    {
+      "date": "2026-11-29",
+      "prices": {
+        "officeworks": 1689,
+        "goodguys": 1698,
+        "jbhifi": 1699
+      },
+      "bestPrice": 1689,
+      "rrp": 2197
     }
   ]
 }

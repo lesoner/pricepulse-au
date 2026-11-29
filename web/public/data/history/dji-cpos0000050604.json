@@ -1,7 +1,7 @@
 {
   "id": "dji-cpos0000050604",
   "title": "DJI Osmo Action 6 Adventure Combo",
-  "rrp": 879,
+  "rrp": 839,
   "points": [
     {
       "date": "2026-11-28",
@@ -15,6 +15,18 @@
       },
       "bestPrice": 489,
       "rrp": 879
+    },
+    {
+      "date": "2026-11-29",
+      "prices": {
+        "teds": 489,
+        "camerahouse": 669,
+        "jbhifi": 758,
+        "officeworks": 839,
+        "goodguys": 839
+      },
+      "bestPrice": 489,
+      "rrp": 839
     }
   ]
 }

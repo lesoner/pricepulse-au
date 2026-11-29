@@ -12,6 +12,16 @@
       },
       "bestPrice": 279,
       "rrp": 649
+    },
+    {
+      "date": "2026-11-29",
+      "prices": {
+        "centrecom": 279,
+        "jbhifi": 454,
+        "goodguys": 454
+      },
+      "bestPrice": 279,
+      "rrp": 649
     }
   ]
 }

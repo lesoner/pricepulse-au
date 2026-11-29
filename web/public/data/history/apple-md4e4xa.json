@@ -1,7 +1,7 @@
 {
   "id": "apple-md4e4xa",
   "title": "Apple iPad 11\" (A16) Wi-Fi 128GB - Pink",
-  "rrp": 749,
+  "rrp": 747,
   "points": [
     {
       "date": "2026-11-28",
@@ -13,6 +13,16 @@
       },
       "bestPrice": 675,
       "rrp": 749
+    },
+    {
+      "date": "2026-11-29",
+      "prices": {
+        "jbhifi": 675,
+        "officeworks": 675,
+        "goodguys": 675
+      },
+      "bestPrice": 675,
+      "rrp": 747
     }
   ]
 }

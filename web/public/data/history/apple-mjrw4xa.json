@@ -1,7 +1,7 @@
 {
   "id": "apple-mjrw4xa",
   "title": "Apple iPhone 18 Pro 512GB Burgundy",
-  "rrp": 2499,
+  "rrp": 2497,
   "points": [
     {
       "date": "2026-11-28",
@@ -13,6 +13,16 @@
       },
       "bestPrice": 2394,
       "rrp": 2499
+    },
+    {
+      "date": "2026-11-29",
+      "prices": {
+        "officeworks": 2394,
+        "goodguys": 2397,
+        "jbhifi": 2399
+      },
+      "bestPrice": 2394,
+      "rrp": 2497
     }
   ]
 }

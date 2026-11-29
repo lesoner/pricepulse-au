@@ -1,7 +1,7 @@
 {
   "id": "motorola-816389",
   "title": "moto g56 5G 256GB (Grey Mist)",
-  "rrp": 497,
+  "rrp": 434,
   "points": [
     {
       "date": "2026-11-28",
@@ -11,6 +11,14 @@
       },
       "bestPrice": 396,
       "rrp": 497
+    },
+    {
+      "date": "2026-11-29",
+      "prices": {
+        "jbhifi": 396
+      },
+      "bestPrice": 396,
+      "rrp": 434
     }
   ]
 }

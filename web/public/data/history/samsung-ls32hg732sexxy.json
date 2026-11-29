@@ -12,6 +12,15 @@
       },
       "bestPrice": 949,
       "rrp": 1099
+    },
+    {
+      "date": "2026-11-29",
+      "prices": {
+        "centrecom": 989,
+        "samsung": 999
+      },
+      "bestPrice": 989,
+      "rrp": 1099
     }
   ]
 }

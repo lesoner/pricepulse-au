@@ -1,7 +1,7 @@
 {
   "id": "nothing-a10600064",
   "title": "Nothing Ear (a) - White",
-  "rrp": 249,
+  "rrp": 169,
   "points": [
     {
       "date": "2026-11-28",
@@ -12,6 +12,15 @@
       },
       "bestPrice": 159,
       "rrp": 249
+    },
+    {
+      "date": "2026-11-29",
+      "prices": {
+        "goodguys": 159,
+        "jbhifi": 169
+      },
+      "bestPrice": 159,
+      "rrp": 169
     }
   ]
 }

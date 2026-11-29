@@ -1,7 +1,7 @@
 {
   "id": "apple-mjlj4xa",
   "title": "Apple Watch SE 3 40mm Midnight Aluminium Case GPS + Cellular Sport Band (M/L) [2026]",
-  "rrp": 529,
+  "rrp": 489,
   "points": [
     {
       "date": "2026-11-28",
@@ -13,6 +13,16 @@
       },
       "bestPrice": 319,
       "rrp": 529
+    },
+    {
+      "date": "2026-11-29",
+      "prices": {
+        "goodguys": 319,
+        "officeworks": 407,
+        "jbhifi": 409
+      },
+      "bestPrice": 319,
+      "rrp": 489
     }
   ]
 }

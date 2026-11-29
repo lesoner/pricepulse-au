@@ -1,7 +1,7 @@
 {
   "id": "bose-8843670100qcblk",
   "title": "Bose QuietComfort Noise Cancelling Headphones (Black)",
-  "rrp": 449,
+  "rrp": 329,
   "points": [
     {
       "date": "2026-11-28",
@@ -11,6 +11,14 @@
       },
       "bestPrice": 299,
       "rrp": 449
+    },
+    {
+      "date": "2026-11-29",
+      "prices": {
+        "jbhifi": 299
+      },
+      "bestPrice": 299,
+      "rrp": 329
     }
   ]
 }

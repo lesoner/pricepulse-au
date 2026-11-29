@@ -1,7 +1,7 @@
 {
   "id": "samsung-qa65qn80hawxxy",
   "title": "Samsung 65\" QN80H NEO QLED 4K Mini LED Smart AI TV [2026]",
-  "rrp": 2199,
+  "rrp": 2195,
   "points": [
     {
       "date": "2026-11-28",
@@ -12,6 +12,15 @@
       },
       "bestPrice": 1445,
       "rrp": 2199
+    },
+    {
+      "date": "2026-11-29",
+      "prices": {
+        "jbhifi": 1445,
+        "goodguys": 1445
+      },
+      "bestPrice": 1445,
+      "rrp": 2195
     }
   ]
 }

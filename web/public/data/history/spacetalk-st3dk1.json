@@ -1,7 +1,7 @@
 {
   "id": "spacetalk-st3dk1",
   "title": "Spacetalk Adventurer 2 4G Dusk",
-  "rrp": 399,
+  "rrp": 349,
   "points": [
     {
       "date": "2026-11-28",
@@ -13,6 +13,16 @@
       },
       "bestPrice": 226,
       "rrp": 399
+    },
+    {
+      "date": "2026-11-29",
+      "prices": {
+        "jbhifi": 226,
+        "officeworks": 237,
+        "goodguys": 239
+      },
+      "bestPrice": 226,
+      "rrp": 349
     }
   ]
 }
