@@ -23,6 +23,17 @@
       },
       "bestPrice": 349,
       "rrp": 449
+    },
+    {
+      "date": "2026-11-30",
+      "prices": {
+        "jbhifi": 349,
+        "mwave": 349,
+        "pccasegear": 349,
+        "ple": 349
+      },
+      "bestPrice": 349,
+      "rrp": 449
     }
   ]
 }

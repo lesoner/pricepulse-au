@@ -1,7 +1,7 @@
 {
   "id": "logitech-910006262m650",
   "title": "Logitech Signature M650 Wireless Mouse (Graphite)",
-  "rrp": 59.95,
+  "rrp": 59,
   "points": [
     {
       "date": "2026-11-28",
@@ -26,6 +26,17 @@
       },
       "bestPrice": 35,
       "rrp": 59.95
+    },
+    {
+      "date": "2026-11-30",
+      "prices": {
+        "jbhifi": 35,
+        "mwave": 35,
+        "goodguys": 35,
+        "centrecom": 42
+      },
+      "bestPrice": 35,
+      "rrp": 59
     }
   ]
 }

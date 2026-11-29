@@ -18,6 +18,14 @@
       },
       "bestPrice": 1199,
       "rrp": 1599
+    },
+    {
+      "date": "2026-11-30",
+      "prices": {
+        "samsung": 1199
+      },
+      "bestPrice": 1199,
+      "rrp": 1599
     }
   ]
 }

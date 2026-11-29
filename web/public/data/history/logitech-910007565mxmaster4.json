@@ -1,7 +1,7 @@
 {
   "id": "logitech-910007565mxmaster4",
   "title": "Logitech MX Master 4 Mouse (Graphite)",
-  "rrp": 249.95,
+  "rrp": 199,
   "points": [
     {
       "date": "2026-11-28",
@@ -28,6 +28,18 @@
       },
       "bestPrice": 175,
       "rrp": 249.95
+    },
+    {
+      "date": "2026-11-30",
+      "prices": {
+        "centrecom": 175,
+        "officeworks": 178,
+        "jbhifi": 179,
+        "goodguys": 179,
+        "mwave": 189.05
+      },
+      "bestPrice": 175,
+      "rrp": 199
     }
   ]
 }

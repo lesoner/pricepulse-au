@@ -22,6 +22,16 @@
       },
       "bestPrice": 259,
       "rrp": 449
+    },
+    {
+      "date": "2026-11-30",
+      "prices": {
+        "centrecom": 259,
+        "officeworks": 347,
+        "samsung": 349
+      },
+      "bestPrice": 259,
+      "rrp": 449
     }
   ]
 }

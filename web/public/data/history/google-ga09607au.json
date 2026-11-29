@@ -21,6 +21,15 @@
       },
       "bestPrice": 847,
       "rrp": 1099
+    },
+    {
+      "date": "2026-11-30",
+      "prices": {
+        "jbhifi": 847,
+        "officeworks": 847
+      },
+      "bestPrice": 847,
+      "rrp": 1099
     }
   ]
 }

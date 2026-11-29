@@ -1,7 +1,7 @@
 {
   "id": "logitech-920011563mxbundle",
   "title": "Logitech MX Master 4 Combo",
-  "rrp": 399.95,
+  "rrp": 349,
   "points": [
     {
       "date": "2026-11-28",
@@ -26,6 +26,17 @@
       },
       "bestPrice": 175,
       "rrp": 399.95
+    },
+    {
+      "date": "2026-11-30",
+      "prices": {
+        "centrecom": 175,
+        "goodguys": 179,
+        "mwave": 189.05,
+        "jbhifi": 329
+      },
+      "bestPrice": 175,
+      "rrp": 349
     }
   ]
 }

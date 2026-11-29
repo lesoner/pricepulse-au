@@ -21,6 +21,15 @@
       },
       "bestPrice": 1735,
       "rrp": 2799
+    },
+    {
+      "date": "2026-11-30",
+      "prices": {
+        "goodguys": 1735,
+        "camerahouse": 2099
+      },
+      "bestPrice": 1735,
+      "rrp": 2799
     }
   ]
 }

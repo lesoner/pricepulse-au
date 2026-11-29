@@ -20,6 +20,15 @@
       },
       "bestPrice": 1139.05,
       "rrp": 1899
+    },
+    {
+      "date": "2026-11-30",
+      "prices": {
+        "mwave": 1139.05,
+        "goodguys": 1519
+      },
+      "bestPrice": 1139.05,
+      "rrp": 1899
     }
   ]
 }
