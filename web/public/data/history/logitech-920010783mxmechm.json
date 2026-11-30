@@ -1,7 +1,7 @@
 {
   "id": "logitech-920010783mxmechm",
   "title": "Logitech MX Mechanical Mini Wireless Keyboard [Tactile Quiet]",
-  "rrp": 229.95,
+  "rrp": 229,
   "points": [
     {
       "date": "2026-11-28",
@@ -29,13 +29,12 @@
       "date": "2026-11-30",
       "prices": {
         "officeworks": 130,
-        "centrecom": 159,
+        "centrecom": 169,
         "mwave": 169.8,
-        "jbhifi": 179,
-        "ple": 179
+        "jbhifi": 179
       },
       "bestPrice": 130,
-      "rrp": 229.95
+      "rrp": 229
     }
   ]
 }

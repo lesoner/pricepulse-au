@@ -1,7 +1,7 @@
 {
   "id": "asus-906261",
   "title": "ASUS ROG Strix Morph 96 Wireless Gaming Keyboard",
-  "rrp": 289,
+  "rrp": 269,
   "points": [
     {
       "date": "2026-11-28",
@@ -30,14 +30,13 @@
     {
       "date": "2026-11-30",
       "prices": {
-        "centrecom": 228,
         "mwave": 228,
         "officeworks": 228,
         "jbhifi": 229,
-        "ple": 289
+        "centrecom": 289
       },
       "bestPrice": 228,
-      "rrp": 289
+      "rrp": 269
     }
   ]
 }

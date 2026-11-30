@@ -1,7 +1,7 @@
 {
   "id": "asus-xg27aqdmgr",
   "title": "ASUS ROG Strix XG27AQDMGR 27\" QHD 240Hz OLED Gaming Monitor",
-  "rrp": 1299,
+  "rrp": 1099,
   "points": [
     {
       "date": "2026-11-28",
@@ -30,11 +30,11 @@
       "prices": {
         "jbhifi": 649,
         "goodguys": 649,
-        "mwave": 799,
-        "centrecom": 999
+        "centrecom": 795,
+        "mwave": 799
       },
       "bestPrice": 649,
-      "rrp": 1299
+      "rrp": 1099
     }
   ]
 }
