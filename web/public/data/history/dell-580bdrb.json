@@ -32,6 +32,16 @@
       },
       "bestPrice": 29,
       "rrp": 49
+    },
+    {
+      "date": "2026-12-01",
+      "prices": {
+        "goodguys": 29,
+        "mwave": 48.05,
+        "centrecom": 59
+      },
+      "bestPrice": 29,
+      "rrp": 49
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "id": "canon-r8body",
   "title": "Canon EOS R8 Body Only Full Frame Mirrorless Camera",
-  "rrp": 1819,
+  "rrp": 1979,
   "points": [
     {
       "date": "2026-11-28",
@@ -32,6 +32,16 @@
       },
       "bestPrice": 1499.95,
       "rrp": 1819
+    },
+    {
+      "date": "2026-12-01",
+      "prices": {
+        "teds": 1499.95,
+        "camerahouse": 1599,
+        "jbhifi": 1682.15
+      },
+      "bestPrice": 1499.95,
+      "rrp": 1979
     }
   ]
 }

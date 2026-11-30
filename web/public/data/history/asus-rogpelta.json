@@ -1,0 +1,19 @@
+{
+  "id": "asus-rogpelta",
+  "title": "ASUS ROG Pelta Wireless Gaming Headset",
+  "rrp": 249,
+  "points": [
+    {
+      "date": "2026-12-01",
+      "prices": {
+        "centrecom": 149,
+        "mwave": 149,
+        "ple": 188,
+        "jbhifi": 189,
+        "officeworks": 288
+      },
+      "bestPrice": 149,
+      "rrp": 249
+    }
+  ]
+}

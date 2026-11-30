@@ -1,6 +1,6 @@
 {
   "id": "fujifilm-xc1545mm",
-  "title": "Fujifilm X-S20 Mirrorless Camera with XC15-45mm Lens",
+  "title": "Fujifilm X-T50 Silver Body w/ XC15-45mm Lens (HB) Compact System Camera",
   "rrp": 2599,
   "points": [
     {
@@ -31,6 +31,15 @@
         "camerahouse": 2059
       },
       "bestPrice": 1873,
+      "rrp": 2599
+    },
+    {
+      "date": "2026-12-01",
+      "prices": {
+        "jbhifi": 1922,
+        "camerahouse": 2059
+      },
+      "bestPrice": 1922,
       "rrp": 2599
     }
   ]

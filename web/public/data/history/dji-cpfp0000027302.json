@@ -30,6 +30,15 @@
       },
       "bestPrice": 898,
       "rrp": 989
+    },
+    {
+      "date": "2026-12-01",
+      "prices": {
+        "jbhifi": 898,
+        "teds": 989
+      },
+      "bestPrice": 898,
+      "rrp": 989
     }
   ]
 }

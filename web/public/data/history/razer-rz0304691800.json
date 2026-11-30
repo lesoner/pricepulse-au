@@ -1,7 +1,7 @@
 {
   "id": "razer-rz0304691800",
   "title": "Razer BlackWidow V4 Mechanical Gaming Keyboard (Yellow Switch)",
-  "rrp": 299,
+  "rrp": 300,
   "points": [
     {
       "date": "2026-11-28",
@@ -34,6 +34,18 @@
       },
       "bestPrice": 199,
       "rrp": 299
+    },
+    {
+      "date": "2026-12-01",
+      "prices": {
+        "mwave": 209,
+        "centrecom": 229,
+        "jbhifi": 229,
+        "pccasegear": 229,
+        "ple": 279
+      },
+      "bestPrice": 209,
+      "rrp": 300
     }
   ]
 }

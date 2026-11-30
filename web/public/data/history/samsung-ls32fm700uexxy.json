@@ -1,6 +1,6 @@
 {
   "id": "samsung-ls32fm700uexxy",
-  "title": "Samsung 32\" M70F 4K UHD Smart Monitor",
+  "title": "32\" Smart Monitor M7 M70F (Black) 4K Samsung Vision AI",
   "rrp": 699,
   "points": [
     {
@@ -37,6 +37,17 @@
         "goodguys": 499
       },
       "bestPrice": 469,
+      "rrp": 699
+    },
+    {
+      "date": "2026-12-01",
+      "prices": {
+        "jbhifi": 489,
+        "samsung": 489,
+        "officeworks": 497,
+        "goodguys": 699
+      },
+      "bestPrice": 489,
       "rrp": 699
     }
   ]

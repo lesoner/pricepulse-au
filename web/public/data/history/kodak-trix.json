@@ -1,0 +1,17 @@
+{
+  "id": "kodak-trix",
+  "title": "Kodak  TRI-X 400 Black & White 27 Exposure Disposable Film Camera",
+  "rrp": 47,
+  "points": [
+    {
+      "date": "2026-12-01",
+      "prices": {
+        "teds": 24.95,
+        "camerahouse": 29.95,
+        "jbhifi": 39
+      },
+      "bestPrice": 24.95,
+      "rrp": 47
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "id": "sony-wh1000xm4cb",
-  "title": "Sony WH-1000XM4C Noise Cancelling Wireless Headphones - Black",
+  "title": "Sony WH-1000XM4C Wireless Noise Cancelling Over-Ear Headphones (Black)",
   "rrp": 449,
   "points": [
     {
@@ -27,6 +27,17 @@
     },
     {
       "date": "2026-11-30",
+      "prices": {
+        "goodguys": 325,
+        "jbhifi": 329,
+        "officeworks": 329,
+        "mwave": 375.25
+      },
+      "bestPrice": 325,
+      "rrp": 449
+    },
+    {
+      "date": "2026-12-01",
       "prices": {
         "goodguys": 325,
         "jbhifi": 329,

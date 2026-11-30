@@ -39,6 +39,18 @@
       },
       "bestPrice": 329,
       "rrp": 549
+    },
+    {
+      "date": "2026-12-01",
+      "prices": {
+        "teds": 329,
+        "goodguys": 448,
+        "camerahouse": 489,
+        "officeworks": 489,
+        "jbhifi": 499
+      },
+      "bestPrice": 329,
+      "rrp": 549
     }
   ]
 }

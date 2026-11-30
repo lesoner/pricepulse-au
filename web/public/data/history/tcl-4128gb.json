@@ -1,6 +1,6 @@
 {
   "id": "tcl-4128gb",
-  "title": "TCL K70 5G 4/128GB Midnight Black",
+  "title": "TCL K70 4G 4/128GB Stardust Blue",
   "rrp": 329,
   "points": [
     {
@@ -22,6 +22,14 @@
     },
     {
       "date": "2026-11-30",
+      "prices": {
+        "goodguys": 229
+      },
+      "bestPrice": 229,
+      "rrp": 329
+    },
+    {
+      "date": "2026-12-01",
       "prices": {
         "goodguys": 229
       },

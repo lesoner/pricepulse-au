@@ -32,6 +32,16 @@
       },
       "bestPrice": 23.4,
       "rrp": 39
+    },
+    {
+      "date": "2026-12-01",
+      "prices": {
+        "officeworks": 23.4,
+        "goodguys": 29,
+        "centrecom": 32
+      },
+      "bestPrice": 23.4,
+      "rrp": 39
     }
   ]
 }

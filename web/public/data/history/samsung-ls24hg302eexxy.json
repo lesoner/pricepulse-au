@@ -1,6 +1,6 @@
 {
   "id": "samsung-ls24hg302eexxy",
-  "title": "Samsung Odyssey G3 G30H 24\" FHD 200Hz Gaming Monitor",
+  "title": "24 Inch Odyssey G3 G30H FHD 200Hz Gaming Monitor",
   "rrp": 249,
   "points": [
     {
@@ -34,6 +34,17 @@
         "goodguys": 179
       },
       "bestPrice": 167,
+      "rrp": 249
+    },
+    {
+      "date": "2026-12-01",
+      "prices": {
+        "samsung": 179,
+        "jbhifi": 249,
+        "officeworks": 249,
+        "goodguys": 249
+      },
+      "bestPrice": 179,
       "rrp": 249
     }
   ]

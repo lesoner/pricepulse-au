@@ -32,6 +32,16 @@
       },
       "bestPrice": 1148,
       "rrp": 1199
+    },
+    {
+      "date": "2026-12-01",
+      "prices": {
+        "goodguys": 1148,
+        "camerahouse": 1199,
+        "jbhifi": 1199
+      },
+      "bestPrice": 1148,
+      "rrp": 1199
     }
   ]
 }

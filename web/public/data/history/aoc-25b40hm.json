@@ -1,0 +1,18 @@
+{
+  "id": "aoc-25b40hm",
+  "title": "AOC 25B40HM - 25\" 1080p 100Hz VA Monitor",
+  "rrp": 99,
+  "points": [
+    {
+      "date": "2026-12-01",
+      "prices": {
+        "centrecom": 84,
+        "mwave": 85,
+        "pccasegear": 85,
+        "ple": 85
+      },
+      "bestPrice": 84,
+      "rrp": 99
+    }
+  ]
+}

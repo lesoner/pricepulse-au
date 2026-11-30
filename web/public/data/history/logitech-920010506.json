@@ -35,6 +35,17 @@
       },
       "bestPrice": 122,
       "rrp": 179
+    },
+    {
+      "date": "2026-12-01",
+      "prices": {
+        "officeworks": 122,
+        "mwave": 125.05,
+        "centrecom": 129,
+        "goodguys": 145
+      },
+      "bestPrice": 122,
+      "rrp": 179
     }
   ]
 }

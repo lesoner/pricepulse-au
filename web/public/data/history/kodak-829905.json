@@ -1,7 +1,7 @@
 {
   "id": "kodak-829905",
   "title": "Kodak HD Power 27 + 12 Exposure Disposable Film Camera with Flash",
-  "rrp": 40,
+  "rrp": 39.95,
   "points": [
     {
       "date": "2026-11-28",
@@ -29,6 +29,15 @@
       },
       "bestPrice": 34.95,
       "rrp": 40
+    },
+    {
+      "date": "2026-12-01",
+      "prices": {
+        "jbhifi": 32,
+        "camerahouse": 34.95
+      },
+      "bestPrice": 32,
+      "rrp": 39.95
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "id": "sony-hts100f",
-  "title": "Sony HTS100F Soundbar with Bluetooth",
+  "title": "Sony 2.0Ch 120W Soundbar",
   "rrp": 249,
   "points": [
     {
@@ -28,6 +28,16 @@
         "goodguys": 140
       },
       "bestPrice": 140,
+      "rrp": 249
+    },
+    {
+      "date": "2026-12-01",
+      "prices": {
+        "officeworks": 139,
+        "goodguys": 140,
+        "jbhifi": 177
+      },
+      "bestPrice": 139,
       "rrp": 249
     }
   ]

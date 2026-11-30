@@ -33,6 +33,17 @@
       },
       "bestPrice": 89,
       "rrp": 189
+    },
+    {
+      "date": "2026-12-01",
+      "prices": {
+        "centrecom": 99,
+        "mwave": 119,
+        "ple": 119,
+        "jbhifi": 139
+      },
+      "bestPrice": 99,
+      "rrp": 189
     }
   ]
 }
