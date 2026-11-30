@@ -1,7 +1,7 @@
 {
   "id": "razer-rz0304460100",
   "title": "Razer Ornata V3 Low Profile Gaming Keyboard",
-  "rrp": 129.95,
+  "rrp": 130,
   "points": [
     {
       "date": "2026-11-28",
@@ -32,10 +32,11 @@
         "mwave": 69,
         "centrecom": 89,
         "jbhifi": 99,
-        "pccasegear": 99
+        "pccasegear": 99,
+        "ple": 99
       },
       "bestPrice": 69,
-      "rrp": 129.95
+      "rrp": 130
     }
   ]
 }

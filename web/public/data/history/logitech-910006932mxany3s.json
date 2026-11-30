@@ -1,7 +1,7 @@
 {
   "id": "logitech-910006932mxany3s",
   "title": "Logitech MX Anywhere 3S Wireless Mouse (Graphite)",
-  "rrp": 139,
+  "rrp": 139.95,
   "points": [
     {
       "date": "2026-11-28",
@@ -36,10 +36,11 @@
         "jbhifi": 99,
         "mwave": 99,
         "officeworks": 99,
-        "goodguys": 99
+        "goodguys": 99,
+        "ple": 109
       },
       "bestPrice": 99,
-      "rrp": 139
+      "rrp": 139.95
     }
   ]
 }

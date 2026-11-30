@@ -1,7 +1,7 @@
 {
   "id": "logitech-920010760mxmech",
   "title": "Logitech MX Mechanical Wireless Keyboard [Tactile Quiet]",
-  "rrp": 269,
+  "rrp": 269.95,
   "points": [
     {
       "date": "2026-11-28",
@@ -33,10 +33,11 @@
         "officeworks": 155,
         "centrecom": 185,
         "mwave": 189,
-        "jbhifi": 209
+        "jbhifi": 209,
+        "ple": 219
       },
       "bestPrice": 155,
-      "rrp": 269
+      "rrp": 269.95
     }
   ]
 }
