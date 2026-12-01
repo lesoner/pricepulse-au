@@ -38,6 +38,15 @@
       },
       "bestPrice": 599,
       "rrp": 749
+    },
+    {
+      "date": "2026-12-02",
+      "prices": {
+        "samsung": 599,
+        "officeworks": 749
+      },
+      "bestPrice": 599,
+      "rrp": 749
     }
   ]
 }

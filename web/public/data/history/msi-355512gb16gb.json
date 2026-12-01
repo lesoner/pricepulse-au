@@ -38,6 +38,15 @@
       },
       "bestPrice": 1577,
       "rrp": 2099
+    },
+    {
+      "date": "2026-12-02",
+      "prices": {
+        "jbhifi": 1577,
+        "mwave": 1628
+      },
+      "bestPrice": 1577,
+      "rrp": 2099
     }
   ]
 }

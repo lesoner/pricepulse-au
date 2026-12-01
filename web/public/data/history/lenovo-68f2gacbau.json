@@ -42,6 +42,16 @@
       },
       "bestPrice": 124,
       "rrp": 249
+    },
+    {
+      "date": "2026-12-02",
+      "prices": {
+        "jbhifi": 124,
+        "lenovo": 129,
+        "goodguys": 129
+      },
+      "bestPrice": 124,
+      "rrp": 249
     }
   ]
 }

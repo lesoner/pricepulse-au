@@ -41,6 +41,16 @@
       },
       "bestPrice": 969,
       "rrp": 1099
+    },
+    {
+      "date": "2026-12-02",
+      "prices": {
+        "centrecom": 969,
+        "samsung": 999,
+        "mwave": 1099
+      },
+      "bestPrice": 969,
+      "rrp": 1099
     }
   ]
 }

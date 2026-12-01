@@ -48,6 +48,17 @@
       },
       "bestPrice": 1199,
       "rrp": 2699
+    },
+    {
+      "date": "2026-12-02",
+      "prices": {
+        "centrecom": 1199,
+        "officeworks": 1997,
+        "samsung": 1998,
+        "jbhifi": 2699
+      },
+      "bestPrice": 1199,
+      "rrp": 2699
     }
   ]
 }

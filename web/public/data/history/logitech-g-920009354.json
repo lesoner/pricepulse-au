@@ -49,6 +49,18 @@
       },
       "bestPrice": 99,
       "rrp": 219.95
+    },
+    {
+      "date": "2026-12-02",
+      "prices": {
+        "jbhifi": 99,
+        "officeworks": 99,
+        "goodguys": 99,
+        "pccasegear": 159,
+        "ple": 179
+      },
+      "bestPrice": 99,
+      "rrp": 219.95
     }
   ]
 }

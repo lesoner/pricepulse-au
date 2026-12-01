@@ -49,6 +49,18 @@
       },
       "bestPrice": 99,
       "rrp": 219
+    },
+    {
+      "date": "2026-12-02",
+      "prices": {
+        "goodguys": 99,
+        "jbhifi": 105,
+        "centrecom": 129,
+        "mwave": 149,
+        "pccasegear": 169
+      },
+      "bestPrice": 99,
+      "rrp": 219
     }
   ]
 }

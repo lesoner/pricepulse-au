@@ -42,6 +42,16 @@
       },
       "bestPrice": 584,
       "rrp": 899
+    },
+    {
+      "date": "2026-12-02",
+      "prices": {
+        "officeworks": 584,
+        "samsung": 629.3,
+        "goodguys": 894
+      },
+      "bestPrice": 584,
+      "rrp": 899
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "id": "logitech-920009182mk470",
   "title": "Logitech MK470 Slim Wireless Keyboard and Mouse Combo (Black)",
-  "rrp": 99.95,
+  "rrp": 99,
   "points": [
     {
       "date": "2026-11-28",
@@ -44,6 +44,16 @@
       },
       "bestPrice": 65,
       "rrp": 99.95
+    },
+    {
+      "date": "2026-12-02",
+      "prices": {
+        "centrecom": 65,
+        "jbhifi": 69,
+        "mwave": 74
+      },
+      "bestPrice": 65,
+      "rrp": 99
     }
   ]
 }

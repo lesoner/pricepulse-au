@@ -50,6 +50,18 @@
       },
       "bestPrice": 22,
       "rrp": 39
+    },
+    {
+      "date": "2026-12-02",
+      "prices": {
+        "officeworks": 22,
+        "goodguys": 25,
+        "mwave": 29,
+        "jbhifi": 29.95,
+        "centrecom": 35
+      },
+      "bestPrice": 22,
+      "rrp": 39
     }
   ]
 }
