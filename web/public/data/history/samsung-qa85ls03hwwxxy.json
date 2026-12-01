@@ -1,7 +1,7 @@
 {
   "id": "samsung-qa85ls03hwwxxy",
   "title": "Samsung 85\" The Frame Pro NEO QLED 4K Mini LED Smart AI TV [2026]",
-  "rrp": 4995,
+  "rrp": 4999,
   "points": [
     {
       "date": "2026-11-28",
@@ -30,10 +30,11 @@
     {
       "date": "2026-12-01",
       "prices": {
-        "jbhifi": 3766
+        "jbhifi": 3766,
+        "samsung": 3799
       },
       "bestPrice": 3766,
-      "rrp": 4995
+      "rrp": 4999
     }
   ]
 }

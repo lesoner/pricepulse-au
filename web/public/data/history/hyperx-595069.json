@@ -1,7 +1,7 @@
 {
   "id": "hyperx-595069",
   "title": "HyperX Wrist Rest Keyboard Compact 60 & 65",
-  "rrp": 39,
+  "rrp": 29,
   "points": [
     {
       "date": "2026-11-28",
@@ -34,11 +34,10 @@
       "date": "2026-12-01",
       "prices": {
         "jbhifi": 23,
-        "centrecom": 23.5,
-        "ple": 24
+        "centrecom": 23.5
       },
       "bestPrice": 23,
-      "rrp": 39
+      "rrp": 29
     }
   ]
 }

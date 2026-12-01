@@ -1,7 +1,7 @@
 {
   "id": "logitech-920006314mk270r",
   "title": "Logitech MK270R Wireless Combo",
-  "rrp": 69.95,
+  "rrp": 59,
   "points": [
     {
       "date": "2026-11-28",
@@ -38,11 +38,10 @@
       "prices": {
         "jbhifi": 35,
         "centrecom": 40,
-        "mwave": 53,
-        "ple": 59
+        "mwave": 53
       },
       "bestPrice": 35,
-      "rrp": 69.95
+      "rrp": 59
     }
   ]
 }

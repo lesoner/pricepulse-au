@@ -6,8 +6,8 @@
     {
       "date": "2026-12-01",
       "prices": {
+        "centrecom": 349,
         "mwave": 349,
-        "centrecom": 353,
         "pccasegear": 355,
         "ple": 359,
         "jbhifi": 399

@@ -35,11 +35,11 @@
     {
       "date": "2026-12-01",
       "prices": {
-        "centrecom": 498,
+        "centrecom": 479,
         "pccasegear": 499,
         "samsung": 499
       },
-      "bestPrice": 498,
+      "bestPrice": 479,
       "rrp": 799
     }
   ]
