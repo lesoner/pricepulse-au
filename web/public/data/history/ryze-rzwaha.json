@@ -1,6 +1,6 @@
 {
   "id": "ryze-rzwaha",
-  "title": "Ryze Flex Gen-2 Smart Watch - Black & Blue",
+  "title": "Ryze Flex Gen 2 Smart Watch",
   "rrp": 149,
   "points": [
     {
@@ -45,6 +45,16 @@
     },
     {
       "date": "2026-12-02",
+      "prices": {
+        "jbhifi": 117,
+        "officeworks": 117,
+        "goodguys": 119
+      },
+      "bestPrice": 117,
+      "rrp": 149
+    },
+    {
+      "date": "2026-12-03",
       "prices": {
         "jbhifi": 117,
         "officeworks": 117,

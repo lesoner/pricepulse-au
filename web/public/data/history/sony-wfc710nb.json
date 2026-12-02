@@ -1,7 +1,7 @@
 {
   "id": "sony-wfc710nb",
   "title": "Sony WF-C710N Noise Cancelling Earbuds - Black",
-  "rrp": 349.95,
+  "rrp": 189,
   "points": [
     {
       "date": "2026-11-28",
@@ -52,6 +52,15 @@
       },
       "bestPrice": 127,
       "rrp": 349.95
+    },
+    {
+      "date": "2026-12-03",
+      "prices": {
+        "jbhifi": 127,
+        "goodguys": 128
+      },
+      "bestPrice": 127,
+      "rrp": 189
     }
   ]
 }

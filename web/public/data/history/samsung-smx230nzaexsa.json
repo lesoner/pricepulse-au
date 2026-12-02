@@ -1,6 +1,6 @@
 {
   "id": "samsung-smx230nzaexsa",
-  "title": "Samsung Galaxy Tab A11+ 11\" Wi-Fi 256GB (Grey)",
+  "title": "Galaxy Tab A11+ (Wi-Fi)",
   "rrp": 599,
   "points": [
     {
@@ -54,6 +54,17 @@
         "jbhifi": 419,
         "samsung": 419,
         "goodguys": 419
+      },
+      "bestPrice": 389,
+      "rrp": 599
+    },
+    {
+      "date": "2026-12-03",
+      "prices": {
+        "officeworks": 389,
+        "samsung": 419,
+        "jbhifi": 599,
+        "goodguys": 599
       },
       "bestPrice": 389,
       "rrp": 599

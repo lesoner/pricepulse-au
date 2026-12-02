@@ -1,6 +1,6 @@
 {
   "id": "samsung-hwq930hxy",
-  "title": "Samsung Q-series HW-Q930H 9.1.4ch Soundbar with Subwoofer & Rear Speaker [2026]",
+  "title": "Q-series Soundbar HW-Q930H 9.1.4ch Subwoofer & Rear Speaker (2026)",
   "rrp": 1699,
   "points": [
     {
@@ -51,6 +51,16 @@
         "goodguys": 1099
       },
       "bestPrice": 1096,
+      "rrp": 1699
+    },
+    {
+      "date": "2026-12-03",
+      "prices": {
+        "samsung": 1099,
+        "jbhifi": 1699,
+        "goodguys": 1699
+      },
+      "bestPrice": 1099,
       "rrp": 1699
     }
   ]

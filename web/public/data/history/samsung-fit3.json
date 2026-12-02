@@ -1,0 +1,17 @@
+{
+  "id": "samsung-fit3",
+  "title": "Samsung Galaxy Fit3 (Grey)",
+  "rrp": 149,
+  "points": [
+    {
+      "date": "2026-12-03",
+      "prices": {
+        "jbhifi": 96,
+        "goodguys": 99,
+        "officeworks": 147
+      },
+      "bestPrice": 96,
+      "rrp": 149
+    }
+  ]
+}

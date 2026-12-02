@@ -1,6 +1,6 @@
 {
   "id": "samsung-hwq990hxy",
-  "title": "Samsung Q-series HW-Q990H 11.1.4ch Sound with Subwoofer & Rear Speaker [2026]",
+  "title": "Q-Series Soundbar HW-Q990H 11.1.4ch Subwoofer & Rear Speaker (2026)",
   "rrp": 1999,
   "points": [
     {
@@ -51,6 +51,16 @@
         "samsung": 1499
       },
       "bestPrice": 1392,
+      "rrp": 1999
+    },
+    {
+      "date": "2026-12-03",
+      "prices": {
+        "samsung": 1499,
+        "jbhifi": 1999,
+        "goodguys": 1999
+      },
+      "bestPrice": 1499,
       "rrp": 1999
     }
   ]

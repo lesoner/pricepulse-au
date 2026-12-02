@@ -1,7 +1,7 @@
 {
   "id": "samsung-qa48s85haexxy",
   "title": "48\" OLED S85H 4K Samsung Vision AI Smart TV (2026)",
-  "rrp": 1999,
+  "rrp": 2395,
   "points": [
     {
       "date": "2026-11-28",
@@ -52,6 +52,16 @@
       },
       "bestPrice": 1299,
       "rrp": 1999
+    },
+    {
+      "date": "2026-12-03",
+      "prices": {
+        "samsung": 1299,
+        "jbhifi": 1795,
+        "goodguys": 2395
+      },
+      "bestPrice": 1299,
+      "rrp": 2395
     }
   ]
 }

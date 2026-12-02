@@ -1,6 +1,6 @@
 {
   "id": "samsung-smr420nzaaasa",
-  "title": "Samsung Galaxy Buds3 FE - Grey",
+  "title": "Galaxy Buds3 FE",
   "rrp": 249,
   "points": [
     {
@@ -55,6 +55,17 @@
         "jbhifi": 159,
         "goodguys": 162,
         "samsung": 174.3
+      },
+      "bestPrice": 158,
+      "rrp": 249
+    },
+    {
+      "date": "2026-12-03",
+      "prices": {
+        "officeworks": 158,
+        "samsung": 174.3,
+        "jbhifi": 249,
+        "goodguys": 249
       },
       "bestPrice": 158,
       "rrp": 249

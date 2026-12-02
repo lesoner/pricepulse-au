@@ -1,7 +1,7 @@
 {
   "id": "jbl-680nc",
-  "title": "JBL Tune 680NC Wireless On-Ear Noise Cancelling Headphones (Black)",
-  "rrp": 109,
+  "title": "JBL Live 680NC Wireless Noise Cancelling On-ear Headphones (Champagne)",
+  "rrp": 219,
   "points": [
     {
       "date": "2026-11-28",
@@ -42,6 +42,15 @@
       },
       "bestPrice": 90,
       "rrp": 109
+    },
+    {
+      "date": "2026-12-03",
+      "prices": {
+        "goodguys": 129,
+        "jbhifi": 179
+      },
+      "bestPrice": 129,
+      "rrp": 219
     }
   ]
 }

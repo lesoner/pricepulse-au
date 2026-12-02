@@ -1,6 +1,6 @@
 {
   "id": "samsung-ua100m90hwxxy",
-  "title": "Samsung 100\" M90H Mini LED 4K Smart AI TV [2026]",
+  "title": "100\" Mini LED M90H 4K Samsung Vision AI Smart TV (2026)",
   "rrp": 4499,
   "points": [
     {
@@ -51,6 +51,16 @@
         "samsung": 3299
       },
       "bestPrice": 2946,
+      "rrp": 4499
+    },
+    {
+      "date": "2026-12-03",
+      "prices": {
+        "samsung": 3299,
+        "jbhifi": 4495,
+        "goodguys": 4495
+      },
+      "bestPrice": 3299,
       "rrp": 4499
     }
   ]

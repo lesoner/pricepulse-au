@@ -1,6 +1,6 @@
 {
   "id": "hisense-85u6sau",
-  "title": "Hisense 85\" U6SAU Mini-LED Hi-QLED 4K Smart AI TV [2026]",
+  "title": "Hisense 85\" U6SAU 4K ULED MiniLED Hi-QLED 144Hz Smart AI TV 2026",
   "rrp": 2995,
   "points": [
     {
@@ -46,6 +46,15 @@
         "goodguys": 1977
       },
       "bestPrice": 1977,
+      "rrp": 2995
+    },
+    {
+      "date": "2026-12-03",
+      "prices": {
+        "jbhifi": 1995,
+        "goodguys": 1995
+      },
+      "bestPrice": 1995,
       "rrp": 2995
     }
   ]

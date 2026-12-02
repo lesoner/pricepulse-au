@@ -1,7 +1,7 @@
 {
   "id": "canon-1855mm",
   "title": "Canon EOS 1500D Kit with  EF-S 18-55mm III",
-  "rrp": 849,
+  "rrp": 799.95,
   "points": [
     {
       "date": "2026-11-28",
@@ -52,6 +52,16 @@
       },
       "bestPrice": 667,
       "rrp": 849
+    },
+    {
+      "date": "2026-12-03",
+      "prices": {
+        "camerahouse": 679,
+        "teds": 699.95,
+        "jbhifi": 849
+      },
+      "bestPrice": 679,
+      "rrp": 799.95
     }
   ]
 }

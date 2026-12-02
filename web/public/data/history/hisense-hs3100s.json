@@ -1,6 +1,6 @@
 {
   "id": "hisense-hs3100s",
-  "title": "Hisense HS3100S 500W 3.1 CH Soundbar with Wireless Subwoofer",
+  "title": "Hisense HS3100S 500W 3.1 CH Soundbar with Subwoofer",
   "rrp": 399,
   "points": [
     {
@@ -46,6 +46,15 @@
         "goodguys": 249
       },
       "bestPrice": 247,
+      "rrp": 399
+    },
+    {
+      "date": "2026-12-03",
+      "prices": {
+        "jbhifi": 299,
+        "goodguys": 299
+      },
+      "bestPrice": 299,
       "rrp": 399
     }
   ]

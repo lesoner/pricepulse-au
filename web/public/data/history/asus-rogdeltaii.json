@@ -1,7 +1,7 @@
 {
   "id": "asus-rogdeltaii",
   "title": "ASUS ROG DELTA II Tri-Mode Wireless Gaming Headset",
-  "rrp": 369,
+  "rrp": 459,
   "points": [
     {
       "date": "2026-12-01",
@@ -24,6 +24,17 @@
       },
       "bestPrice": 287.1,
       "rrp": 369
+    },
+    {
+      "date": "2026-12-03",
+      "prices": {
+        "mwave": 287.1,
+        "centrecom": 288,
+        "ple": 288,
+        "jbhifi": 359
+      },
+      "bestPrice": 287.1,
+      "rrp": 459
     }
   ]
 }

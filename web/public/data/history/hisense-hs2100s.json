@@ -1,6 +1,6 @@
 {
   "id": "hisense-hs2100s",
-  "title": "Hisense HS2100S 280W 2.1 CH Soundbar with Wireless Subwoofer",
+  "title": "Hisense HS2100S 280W 2.1 CH Soundbar with Subwoofer",
   "rrp": 299,
   "points": [
     {
@@ -46,6 +46,15 @@
         "goodguys": 185
       },
       "bestPrice": 185,
+      "rrp": 299
+    },
+    {
+      "date": "2026-12-03",
+      "prices": {
+        "jbhifi": 199,
+        "goodguys": 199
+      },
+      "bestPrice": 199,
       "rrp": 299
     }
   ]

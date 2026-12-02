@@ -1,6 +1,6 @@
 {
   "id": "samsung-qa100qn80hwxxy",
-  "title": "Samsung 100\" QN80H NEO QLED 4K Mini LED Smart AI TV [2026]",
+  "title": "100\" Neo QLED QN80H 4K Samsung Vision AI Smart TV (2026)",
   "rrp": 6999,
   "points": [
     {
@@ -51,6 +51,16 @@
         "samsung": 4499
       },
       "bestPrice": 3987,
+      "rrp": 6999
+    },
+    {
+      "date": "2026-12-03",
+      "prices": {
+        "samsung": 5499,
+        "jbhifi": 6995,
+        "goodguys": 6995
+      },
+      "bestPrice": 5499,
       "rrp": 6999
     }
   ]

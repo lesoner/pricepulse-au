@@ -1,7 +1,7 @@
 {
   "id": "jbl-openear",
-  "title": "JBL Endurance Zone True Wireless Open-Ear Sports Headphones (Black/Lime)",
-  "rrp": 199,
+  "title": "JBL Sense Lite TWS Open-Ear Headphones (Black)",
+  "rrp": 169,
   "points": [
     {
       "date": "2026-11-28",
@@ -62,6 +62,18 @@
       },
       "bestPrice": 69,
       "rrp": 199
+    },
+    {
+      "date": "2026-12-03",
+      "prices": {
+        "centrecom": 69,
+        "mwave": 69,
+        "jbhifi": 119,
+        "goodguys": 119,
+        "officeworks": 169
+      },
+      "bestPrice": 69,
+      "rrp": 169
     }
   ]
 }

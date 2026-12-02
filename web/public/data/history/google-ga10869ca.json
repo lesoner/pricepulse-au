@@ -1,7 +1,7 @@
 {
   "id": "google-ga10869ca",
   "title": "Google Pixel 11 Pro 5G 256GB (Obsidian)",
-  "rrp": 2099,
+  "rrp": 1849,
   "points": [
     {
       "date": "2026-11-28",
@@ -52,6 +52,16 @@
       },
       "bestPrice": 1347,
       "rrp": 2099
+    },
+    {
+      "date": "2026-12-03",
+      "prices": {
+        "jbhifi": 1347,
+        "officeworks": 1347,
+        "goodguys": 2099
+      },
+      "bestPrice": 1347,
+      "rrp": 1849
     }
   ]
 }

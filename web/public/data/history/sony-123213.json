@@ -1,0 +1,17 @@
+{
+  "id": "sony-123213",
+  "title": "Sony A7 V Body Only",
+  "rrp": 4399.95,
+  "points": [
+    {
+      "date": "2026-12-03",
+      "prices": {
+        "jbhifi": 2869,
+        "camerahouse": 3829,
+        "teds": 3999.95
+      },
+      "bestPrice": 2869,
+      "rrp": 4399.95
+    }
+  ]
+}

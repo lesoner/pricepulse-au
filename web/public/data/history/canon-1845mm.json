@@ -1,0 +1,19 @@
+{
+  "id": "canon-1845mm",
+  "title": "Canon EOS R100 + 18-45mm STM Kit",
+  "rrp": 1299.95,
+  "points": [
+    {
+      "date": "2026-12-03",
+      "prices": {
+        "camerahouse": 449,
+        "jbhifi": 569,
+        "officeworks": 798,
+        "teds": 849.95,
+        "goodguys": 1099
+      },
+      "bestPrice": 449,
+      "rrp": 1299.95
+    }
+  ]
+}

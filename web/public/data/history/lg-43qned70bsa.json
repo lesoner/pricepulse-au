@@ -1,6 +1,6 @@
 {
   "id": "lg-43qned70bsa",
-  "title": "LG 43\" QNED70B AI Mini-LED 4K Smart TV [2026]",
+  "title": "LG 43\" QNED70B AI Mini LED 4K Smart TV 2026",
   "rrp": 745,
   "points": [
     {
@@ -46,6 +46,15 @@
         "jbhifi": 595
       },
       "bestPrice": 594,
+      "rrp": 745
+    },
+    {
+      "date": "2026-12-03",
+      "prices": {
+        "jbhifi": 695,
+        "goodguys": 695
+      },
+      "bestPrice": 695,
       "rrp": 745
     }
   ]

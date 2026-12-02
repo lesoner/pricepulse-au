@@ -1,6 +1,6 @@
 {
   "id": "panasonic-dcg97mgn",
-  "title": "Panasonic LUMIX G97 Mirrorless Camera with 12-60mm Lens",
+  "title": "Panasonic Lumix G97 w/ 12-60mm f/3.5-5.6 ASPH Power O.I.SLens Compact System Camera",
   "rrp": 1499,
   "points": [
     {
@@ -46,6 +46,15 @@
         "camerahouse": 859
       },
       "bestPrice": 849,
+      "rrp": 1499
+    },
+    {
+      "date": "2026-12-03",
+      "prices": {
+        "camerahouse": 859,
+        "jbhifi": 899
+      },
+      "bestPrice": 859,
       "rrp": 1499
     }
   ]

@@ -1,6 +1,6 @@
 {
   "id": "lenovo-67c9uac1au",
-  "title": "LP 34WD-10(A243403Y0)34 Monitor-HDMI",
+  "title": "Lenovo Legion Pro 34wd-10 34\" WQHD 240Hz OLED Curved Gaming Monitor",
   "rrp": 1899,
   "points": [
     {
@@ -28,6 +28,15 @@
         "jbhifi": 1899
       },
       "bestPrice": 1599,
+      "rrp": 1899
+    },
+    {
+      "date": "2026-12-03",
+      "prices": {
+        "jbhifi": 1199,
+        "lenovo": 1199
+      },
+      "bestPrice": 1199,
       "rrp": 1899
     }
   ]

@@ -1,6 +1,6 @@
 {
   "id": "samsung-ua27lsm7faxxxy",
-  "title": "Samsung 27\" The Movingstyle LSM7F QHD Touch Interaction Movable Screen [2026]",
+  "title": "27\" The Movingstyle LSM7F QHD Touch Interaction Movable Screen",
   "rrp": 1999,
   "points": [
     {
@@ -46,6 +46,15 @@
         "samsung": 1477
       },
       "bestPrice": 1477,
+      "rrp": 1999
+    },
+    {
+      "date": "2026-12-03",
+      "prices": {
+        "samsung": 1499,
+        "jbhifi": 1995
+      },
+      "bestPrice": 1499,
       "rrp": 1999
     }
   ]

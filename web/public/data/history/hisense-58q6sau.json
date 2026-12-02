@@ -1,6 +1,6 @@
 {
   "id": "hisense-58q6sau",
-  "title": "Hisense 58\" Q6SAU 4K Hi-QLED Smart TV [2026]",
+  "title": "Hisense 58\"  4K Hi-QLED TV (2026)",
   "rrp": 895,
   "points": [
     {
@@ -46,6 +46,15 @@
         "goodguys": 612
       },
       "bestPrice": 612,
+      "rrp": 895
+    },
+    {
+      "date": "2026-12-03",
+      "prices": {
+        "jbhifi": 695,
+        "goodguys": 695
+      },
+      "bestPrice": 695,
       "rrp": 895
     }
   ]

@@ -1,6 +1,6 @@
 {
   "id": "samsung-mra65r85hawxxy",
-  "title": "Samsung 65\" R85H Micro RGB 4K Smart AI TV [2026]",
+  "title": "65\" Micro RGB R85H 4K Samsung Vision AI Smart TV (2026)",
   "rrp": 3299,
   "points": [
     {
@@ -51,6 +51,16 @@
         "samsung": 1999
       },
       "bestPrice": 1781,
+      "rrp": 3299
+    },
+    {
+      "date": "2026-12-03",
+      "prices": {
+        "samsung": 2299,
+        "jbhifi": 2795,
+        "goodguys": 2795
+      },
+      "bestPrice": 2299,
       "rrp": 3299
     }
   ]

@@ -57,6 +57,18 @@
       },
       "bestPrice": 99,
       "rrp": 189
+    },
+    {
+      "date": "2026-12-03",
+      "prices": {
+        "pccasegear": 99,
+        "officeworks": 109,
+        "jbhifi": 129,
+        "centrecom": 149,
+        "ple": 169
+      },
+      "bestPrice": 99,
+      "rrp": 189
     }
   ]
 }

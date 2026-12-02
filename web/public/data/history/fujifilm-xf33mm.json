@@ -1,7 +1,7 @@
 {
   "id": "fujifilm-xf33mm",
   "title": "Fujifilm XF33mm f/1.4 R LM WR Lens",
-  "rrp": 1299.95,
+  "rrp": 1249,
   "points": [
     {
       "date": "2026-12-02",
@@ -12,6 +12,16 @@
       },
       "bestPrice": 1019,
       "rrp": 1299.95
+    },
+    {
+      "date": "2026-12-03",
+      "prices": {
+        "camerahouse": 1019,
+        "teds": 1299.95,
+        "jbhifi": 1469
+      },
+      "bestPrice": 1019,
+      "rrp": 1249
     }
   ]
 }

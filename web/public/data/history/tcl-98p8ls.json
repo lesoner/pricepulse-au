@@ -1,6 +1,6 @@
 {
   "id": "tcl-98p8ls",
-  "title": "TCL 98\" P8LS QD Mini-LED Google TV [2026]",
+  "title": "TCL 98\" P8LS QD-MINI LED Google TV with Gemini 2026",
   "rrp": 6995,
   "points": [
     {
@@ -46,6 +46,15 @@
         "goodguys": 2888
       },
       "bestPrice": 2888,
+      "rrp": 6995
+    },
+    {
+      "date": "2026-12-03",
+      "prices": {
+        "jbhifi": 4495,
+        "goodguys": 4495
+      },
+      "bestPrice": 4495,
       "rrp": 6995
     }
   ]

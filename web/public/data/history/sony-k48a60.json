@@ -1,6 +1,6 @@
 {
   "id": "sony-k48a60",
-  "title": "Sony 48\" BRAVIA 6 OLED 4K HDR Google TV with Gemini [2026]",
+  "title": "Sony 48\" BRAVIA 6 OLED 4K HDR Google TV with Gemini",
   "rrp": 2595,
   "points": [
     {
@@ -44,6 +44,15 @@
       "prices": {
         "jbhifi": 1888,
         "goodguys": 1895
+      },
+      "bestPrice": 1888,
+      "rrp": 2595
+    },
+    {
+      "date": "2026-12-03",
+      "prices": {
+        "jbhifi": 1888,
+        "goodguys": 1995
       },
       "bestPrice": 1888,
       "rrp": 2595

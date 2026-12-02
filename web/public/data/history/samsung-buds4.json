@@ -1,7 +1,7 @@
 {
   "id": "samsung-buds4",
-  "title": "Samsung Galaxy Buds4 Pro (Black)",
-  "rrp": 399,
+  "title": "Samsung Galaxy Buds4 (Black)",
+  "rrp": 299,
   "points": [
     {
       "date": "2026-11-28",
@@ -53,6 +53,16 @@
       },
       "bestPrice": 255,
       "rrp": 399
+    },
+    {
+      "date": "2026-12-03",
+      "prices": {
+        "jbhifi": 194,
+        "goodguys": 194,
+        "officeworks": 255
+      },
+      "bestPrice": 194,
+      "rrp": 299
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "id": "ryze-rzwaga",
-  "title": "Ryze Elevate Gen-2 Smart Watch - Black & Olive",
+  "title": "Ryze Elevate Gen2 Smart Watch",
   "rrp": 99,
   "points": [
     {
@@ -45,6 +45,16 @@
     },
     {
       "date": "2026-12-02",
+      "prices": {
+        "officeworks": 77,
+        "goodguys": 77,
+        "jbhifi": 78
+      },
+      "bestPrice": 77,
+      "rrp": 99
+    },
+    {
+      "date": "2026-12-03",
       "prices": {
         "officeworks": 77,
         "goodguys": 77,

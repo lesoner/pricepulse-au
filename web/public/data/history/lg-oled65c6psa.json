@@ -1,6 +1,6 @@
 {
   "id": "lg-oled65c6psa",
-  "title": "LG 65\" OLED EVO AI C6 4K Smart TV [2026]",
+  "title": "LG 65\" OLED EVO AI C6 4K Smart TV 2026",
   "rrp": 3995,
   "points": [
     {
@@ -44,6 +44,15 @@
       "prices": {
         "jbhifi": 2741,
         "goodguys": 2741
+      },
+      "bestPrice": 2741,
+      "rrp": 3995
+    },
+    {
+      "date": "2026-12-03",
+      "prices": {
+        "jbhifi": 2741,
+        "goodguys": 2995
       },
       "bestPrice": 2741,
       "rrp": 3995

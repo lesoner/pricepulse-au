@@ -1,6 +1,6 @@
 {
   "id": "sonos-b2e1slau1hb",
-  "title": "Sonos Era 100 SL Speaker Bundle - White",
+  "title": "Sonos Era 100 SL Speaker Pair Hard Bundle (White)",
   "rrp": 578,
   "points": [
     {
@@ -14,6 +14,15 @@
     },
     {
       "date": "2026-12-02",
+      "prices": {
+        "jbhifi": 499,
+        "goodguys": 499
+      },
+      "bestPrice": 499,
+      "rrp": 578
+    },
+    {
+      "date": "2026-12-03",
       "prices": {
         "jbhifi": 499,
         "goodguys": 499
