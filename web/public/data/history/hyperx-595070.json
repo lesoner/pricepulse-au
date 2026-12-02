@@ -1,7 +1,7 @@
 {
   "id": "hyperx-595070",
   "title": "HyperX Wrist Rest Keyboard Tenkeyless",
-  "rrp": 29,
+  "rrp": 39,
   "points": [
     {
       "date": "2026-11-28",
@@ -46,12 +46,13 @@
     {
       "date": "2026-12-02",
       "prices": {
+        "ple": 22,
         "jbhifi": 23,
         "centrecom": 23.5,
         "officeworks": 23.5
       },
-      "bestPrice": 23,
-      "rrp": 29
+      "bestPrice": 22,
+      "rrp": 39
     }
   ]
 }

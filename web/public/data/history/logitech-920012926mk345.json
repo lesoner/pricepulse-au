@@ -1,7 +1,7 @@
 {
   "id": "logitech-920012926mk345",
   "title": "Logitech MK345 Wireless Keyboard and Mouse Combo",
-  "rrp": 79,
+  "rrp": 99.95,
   "points": [
     {
       "date": "2026-11-28",
@@ -55,10 +55,11 @@
         "centrecom": 32,
         "officeworks": 52.2,
         "jbhifi": 59,
-        "mwave": 59
+        "mwave": 59,
+        "ple": 79
       },
       "bestPrice": 32,
-      "rrp": 79
+      "rrp": 99.95
     }
   ]
 }

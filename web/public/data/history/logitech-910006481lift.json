@@ -1,7 +1,7 @@
 {
   "id": "logitech-910006481lift",
   "title": "Logitech Lift Vertical Ergonomic Mouse (Rose)",
-  "rrp": 129,
+  "rrp": 129.95,
   "points": [
     {
       "date": "2026-11-28",
@@ -57,13 +57,14 @@
       "date": "2026-12-02",
       "prices": {
         "jbhifi": 74,
-        "mwave": 82.33,
+        "mwave": 84,
         "centrecom": 87,
+        "ple": 99,
         "goodguys": 99,
         "officeworks": 129
       },
       "bestPrice": 74,
-      "rrp": 129
+      "rrp": 129.95
     }
   ]
 }

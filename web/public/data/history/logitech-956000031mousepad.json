@@ -1,7 +1,7 @@
 {
   "id": "logitech-956000031mousepad",
   "title": "Logitech Mouse Pad Studio Series (Graphite)",
-  "rrp": 19,
+  "rrp": 19.95,
   "points": [
     {
       "date": "2026-11-28",
@@ -53,10 +53,11 @@
         "mwave": 8.1,
         "jbhifi": 9.95,
         "goodguys": 10,
+        "ple": 16,
         "centrecom": 19
       },
       "bestPrice": 8.1,
-      "rrp": 19
+      "rrp": 19.95
     }
   ]
 }

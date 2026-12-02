@@ -1,7 +1,7 @@
 {
   "id": "logitech-910006934mxany3s",
   "title": "Logitech MX Anywhere 3S Wireless Mouse (Rose)",
-  "rrp": 139,
+  "rrp": 139.95,
   "points": [
     {
       "date": "2026-11-28",
@@ -58,10 +58,11 @@
         "mwave": 99,
         "goodguys": 99,
         "centrecom": 105,
-        "jbhifi": 109
+        "jbhifi": 109,
+        "ple": 109
       },
       "bestPrice": 82,
-      "rrp": 139
+      "rrp": 139.95
     }
   ]
 }

@@ -14,6 +14,7 @@
     {
       "date": "2026-12-02",
       "prices": {
+        "mwave": 179,
         "ple": 179
       },
       "bestPrice": 179,

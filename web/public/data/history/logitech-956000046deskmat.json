@@ -1,7 +1,7 @@
 {
   "id": "logitech-956000046deskmat",
   "title": "Logitech Desk Mat (Mid Grey)",
-  "rrp": 39,
+  "rrp": 39.95,
   "points": [
     {
       "date": "2026-11-28",
@@ -58,10 +58,11 @@
         "goodguys": 25,
         "mwave": 29,
         "jbhifi": 29.95,
-        "centrecom": 35
+        "centrecom": 35,
+        "ple": 35
       },
       "bestPrice": 22,
-      "rrp": 39
+      "rrp": 39.95
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "id": "steelseries-587832",
   "title": "SteelSeries Aerox 9 Wireless Gaming Mouse",
-  "rrp": 279,
+  "rrp": 329,
   "points": [
     {
       "date": "2026-11-28",
@@ -50,13 +50,14 @@
     {
       "date": "2026-12-02",
       "prices": {
+        "centrecom": 169,
         "mwave": 173.56,
         "officeworks": 228,
-        "centrecom": 229,
+        "ple": 229,
         "jbhifi": 239
       },
-      "bestPrice": 173.56,
-      "rrp": 279
+      "bestPrice": 169,
+      "rrp": 329
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "id": "logitech-920010955k650",
   "title": "Logitech K650 Signature Wireless Keyboard (Graphite)",
-  "rrp": 89,
+  "rrp": 89.95,
   "points": [
     {
       "date": "2026-11-28",
@@ -58,10 +58,11 @@
         "jbhifi": 59,
         "centrecom": 65,
         "mwave": 69,
+        "ple": 75,
         "goodguys": 89
       },
       "bestPrice": 52,
-      "rrp": 89
+      "rrp": 89.95
     }
   ]
 }

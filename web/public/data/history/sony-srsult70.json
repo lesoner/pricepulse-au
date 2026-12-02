@@ -42,6 +42,7 @@
     {
       "date": "2026-12-02",
       "prices": {
+        "mwave": 395,
         "goodguys": 395,
         "jbhifi": 399
       },

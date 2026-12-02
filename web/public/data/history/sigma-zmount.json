@@ -1,7 +1,7 @@
 {
   "id": "sigma-zmount",
   "title": "Sigma AF 56mm f/1.4 DC DN (C) - Z-Mount",
-  "rrp": 699,
+  "rrp": 599.95,
   "points": [
     {
       "date": "2026-11-28",
@@ -42,11 +42,11 @@
     {
       "date": "2026-12-02",
       "prices": {
-        "teds": 509.96,
-        "camerahouse": 599
+        "camerahouse": 499,
+        "teds": 509.96
       },
-      "bestPrice": 509.96,
-      "rrp": 699
+      "bestPrice": 499,
+      "rrp": 599.95
     }
   ]
 }
