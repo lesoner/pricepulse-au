@@ -56,9 +56,9 @@
     {
       "date": "2026-12-03",
       "prices": {
-        "officeworks": 35,
         "goodguys": 35,
-        "mwave": 39
+        "mwave": 39,
+        "officeworks": 59
       },
       "bestPrice": 35,
       "rrp": 59

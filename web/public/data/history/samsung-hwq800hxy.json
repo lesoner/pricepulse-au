@@ -1,14 +1,14 @@
 {
   "id": "samsung-hwq800hxy",
-  "title": "Samsung Q-Series 5.1.2 ch Soundbar Subwoofer 2026",
+  "title": "Samsung Q-series HW-Q800H 5.1.2ch Soundbar with Subwoofer [2026]",
   "rrp": 1099,
   "points": [
     {
       "date": "2026-12-03",
       "prices": {
+        "jbhifi": 799,
         "samsung": 799,
-        "goodguys": 799,
-        "jbhifi": 1099
+        "goodguys": 799
       },
       "bestPrice": 799,
       "rrp": 1099

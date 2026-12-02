@@ -1,16 +1,16 @@
 {
   "id": "samsung-qa48s90haexxy",
-  "title": "Samsung 48\" S90H OLED 4K Smart AI TV [2026]",
+  "title": "Samsung 48\" OLED S90H 4K Smart AI TV 2026",
   "rrp": 2399,
   "points": [
     {
       "date": "2026-12-03",
       "prices": {
-        "jbhifi": 1795,
-        "samsung": 1799,
-        "goodguys": 2395
+        "jbhifi": 1722,
+        "goodguys": 1795,
+        "samsung": 1799
       },
-      "bestPrice": 1795,
+      "bestPrice": 1722,
       "rrp": 2399
     }
   ]

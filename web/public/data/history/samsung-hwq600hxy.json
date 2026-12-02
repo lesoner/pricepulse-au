@@ -1,16 +1,16 @@
 {
   "id": "samsung-hwq600hxy",
-  "title": "Samsung Q-Series 3.1.2 ch Soundbar with Subwoofer 2026",
+  "title": "Samsung Q-series HW-Q600H 3.1.2ch Soundbar with Subwoofer [2026]",
   "rrp": 899,
   "points": [
     {
       "date": "2026-12-03",
       "prices": {
+        "jbhifi": 598,
         "samsung": 599,
-        "goodguys": 599,
-        "jbhifi": 899
+        "goodguys": 599
       },
-      "bestPrice": 599,
+      "bestPrice": 598,
       "rrp": 899
     }
   ]

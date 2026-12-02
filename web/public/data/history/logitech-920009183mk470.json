@@ -64,9 +64,9 @@
       "prices": {
         "centrecom": 65,
         "jbhifi": 69,
-        "officeworks": 69,
         "mwave": 74,
-        "ple": 79
+        "ple": 79,
+        "officeworks": 99
       },
       "bestPrice": 65,
       "rrp": 99.95

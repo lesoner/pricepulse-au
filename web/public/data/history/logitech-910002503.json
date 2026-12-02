@@ -1,7 +1,7 @@
 {
   "id": "logitech-910002503",
   "title": "Logitech M185 Wireless Mouse (Red)",
-  "rrp": 24.95,
+  "rrp": 22,
   "points": [
     {
       "date": "2026-11-28",
@@ -64,11 +64,10 @@
         "mwave": 10.8,
         "jbhifi": 12,
         "goodguys": 12,
-        "centrecom": 19,
-        "ple": 23
+        "centrecom": 19
       },
       "bestPrice": 10.8,
-      "rrp": 24.95
+      "rrp": 22
     }
   ]
 }

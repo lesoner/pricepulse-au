@@ -57,9 +57,9 @@
     {
       "date": "2026-12-03",
       "prices": {
-        "camerahouse": 1099,
         "jbhifi": 1099,
-        "goodguys": 1099
+        "goodguys": 1099,
+        "camerahouse": 1229
       },
       "bestPrice": 1099,
       "rrp": 1229

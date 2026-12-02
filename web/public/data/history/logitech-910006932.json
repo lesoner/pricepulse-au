@@ -68,9 +68,9 @@
       "prices": {
         "jbhifi": 99,
         "mwave": 99,
-        "officeworks": 99,
         "goodguys": 99,
-        "centrecom": 105
+        "centrecom": 105,
+        "officeworks": 139
       },
       "bestPrice": 99,
       "rrp": 139

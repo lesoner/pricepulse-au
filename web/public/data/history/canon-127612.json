@@ -1,17 +1,17 @@
 {
   "id": "canon-127612",
   "title": "Canon EOS R6 Mark III Body Only",
-  "rrp": 4199,
+  "rrp": 3999.95,
   "points": [
     {
       "date": "2026-12-03",
       "prices": {
-        "camerahouse": 3489,
         "teds": 3699.95,
-        "jbhifi": 3899
+        "jbhifi": 3899,
+        "camerahouse": 4199
       },
-      "bestPrice": 3489,
-      "rrp": 4199
+      "bestPrice": 3699.95,
+      "rrp": 3999.95
     }
   ]
 }

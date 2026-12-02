@@ -1,16 +1,16 @@
 {
   "id": "samsung-qa32ls03cbwxxy",
-  "title": "Samsung 32\" The Frame QLED Full HD Smart TV [2023]",
+  "title": "Samsung 32\" LS03C QLED The Frame FHD Smart TV 23",
   "rrp": 799,
   "points": [
     {
       "date": "2026-12-03",
       "prices": {
+        "goodguys": 595,
         "samsung": 649,
-        "jbhifi": 695,
-        "goodguys": 795
+        "jbhifi": 671
       },
-      "bestPrice": 649,
+      "bestPrice": 595,
       "rrp": 799
     }
   ]

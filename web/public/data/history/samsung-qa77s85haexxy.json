@@ -6,11 +6,11 @@
     {
       "date": "2026-12-03",
       "prices": {
+        "jbhifi": 3277,
         "samsung": 3499,
-        "jbhifi": 3795,
-        "goodguys": 4495
+        "goodguys": 3795
       },
-      "bestPrice": 3499,
+      "bestPrice": 3277,
       "rrp": 4499
     }
   ]
