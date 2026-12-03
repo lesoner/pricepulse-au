@@ -1,6 +1,6 @@
 {
   "id": "sony-wf1000xm6b",
-  "title": "Sony WF-1000XM6 Noise Cancelling Earbuds Black",
+  "title": "Sony WF-1000X M6 Truly Wireless Noise Cancelling Earbuds (Black)",
   "rrp": 499,
   "points": [
     {
@@ -61,12 +61,10 @@
     {
       "date": "2026-12-03",
       "prices": {
-        "officeworks": 299,
-        "centrecom": 349,
-        "jbhifi": 397,
-        "goodguys": 399
+        "goodguys": 368,
+        "jbhifi": 369
       },
-      "bestPrice": 299,
+      "bestPrice": 368,
       "rrp": 499
     }
   ]

@@ -1,6 +1,6 @@
 {
   "id": "sony-ilce7cm2s",
-  "title": "Sony Alpha A7C II Full Frame Mirrorless Camera (Silver) [Body Only]",
+  "title": "Sony Alpha A7C Mark II Silver Compact System Camera (Body Only)",
   "rrp": 2999,
   "points": [
     {
@@ -28,6 +28,14 @@
         "camerahouse": 2529
       },
       "bestPrice": 2399,
+      "rrp": 2999
+    },
+    {
+      "date": "2026-12-03",
+      "prices": {
+        "camerahouse": 2529
+      },
+      "bestPrice": 2529,
       "rrp": 2999
     }
   ]

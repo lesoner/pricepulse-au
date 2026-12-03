@@ -1,6 +1,6 @@
 {
   "id": "sony-wh1000xm6s",
-  "title": "Sony WH-1000XM6 Premium Noise Cancelling Headphones - Silver",
+  "title": "Sony WH-1000XM6 Premium Noise Cancelling Over-Ear Headphones (Silver)",
   "rrp": 699,
   "points": [
     {
@@ -56,11 +56,12 @@
     {
       "date": "2026-12-03",
       "prices": {
-        "goodguys": 495,
-        "jbhifi": 498,
+        "mwave": 375.25,
+        "goodguys": 418,
+        "jbhifi": 419,
         "officeworks": 499
       },
-      "bestPrice": 495,
+      "bestPrice": 375.25,
       "rrp": 699
     }
   ]

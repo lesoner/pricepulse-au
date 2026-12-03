@@ -1,7 +1,7 @@
 {
   "id": "logitech-910006479",
   "title": "Logitech Lift Vertical Ergonomic Mouse (Graphite)",
-  "rrp": 129,
+  "rrp": 129.95,
   "points": [
     {
       "date": "2026-11-28",
@@ -68,12 +68,13 @@
       "prices": {
         "jbhifi": 74,
         "mwave": 84,
+        "ple": 86,
         "centrecom": 87,
         "goodguys": 99,
         "officeworks": 129
       },
       "bestPrice": 74,
-      "rrp": 129
+      "rrp": 129.95
     }
   ]
 }

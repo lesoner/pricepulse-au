@@ -1,7 +1,7 @@
 {
   "id": "logitech-910006264",
   "title": "Logitech M650 Signature Wireless Mouse (Off White)",
-  "rrp": 59,
+  "rrp": 59.95,
   "points": [
     {
       "date": "2026-11-28",
@@ -70,10 +70,11 @@
         "goodguys": 35,
         "mwave": 39,
         "centrecom": 49,
+        "ple": 54,
         "officeworks": 59
       },
       "bestPrice": 35,
-      "rrp": 59
+      "rrp": 59.95
     }
   ]
 }

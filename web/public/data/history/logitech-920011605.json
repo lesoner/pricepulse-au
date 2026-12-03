@@ -1,7 +1,7 @@
 {
   "id": "logitech-920011605",
   "title": "Logitech MX Keys S Combo Performance Combo",
-  "rrp": 399,
+  "rrp": 399.95,
   "points": [
     {
       "date": "2026-11-28",
@@ -66,14 +66,15 @@
     {
       "date": "2026-12-03",
       "prices": {
+        "ple": 284,
         "centrecom": 285,
         "mwave": 289,
         "goodguys": 289,
         "jbhifi": 299,
         "officeworks": 348
       },
-      "bestPrice": 285,
-      "rrp": 399
+      "bestPrice": 284,
+      "rrp": 399.95
     }
   ]
 }

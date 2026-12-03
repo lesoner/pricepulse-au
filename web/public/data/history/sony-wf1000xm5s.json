@@ -1,6 +1,6 @@
 {
   "id": "sony-wf1000xm5s",
-  "title": "Sony WF-1000XM5 Noise Cancelling Earbuds - Silver",
+  "title": "Sony WF-1000XM5 True Wireless Noise Cancelling Earbuds (Platinum Silver)",
   "rrp": 399,
   "points": [
     {
@@ -56,11 +56,11 @@
     {
       "date": "2026-12-03",
       "prices": {
-        "jbhifi": 296,
-        "goodguys": 297,
+        "goodguys": 268,
+        "jbhifi": 269,
         "officeworks": 299
       },
-      "bestPrice": 296,
+      "bestPrice": 268,
       "rrp": 399
     }
   ]

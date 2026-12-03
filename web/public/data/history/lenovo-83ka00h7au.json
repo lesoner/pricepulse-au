@@ -6,9 +6,10 @@
     {
       "date": "2026-12-03",
       "prices": {
+        "lenovo-outlet": 719.6,
         "jbhifi": 1199
       },
-      "bestPrice": 1199,
+      "bestPrice": 719.6,
       "rrp": 1799
     }
   ]

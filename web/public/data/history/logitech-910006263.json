@@ -1,7 +1,7 @@
 {
   "id": "logitech-910006263",
   "title": "Logitech M650 Signature Wireless Mouse (Rose)",
-  "rrp": 59,
+  "rrp": 59.95,
   "points": [
     {
       "date": "2026-11-28",
@@ -69,11 +69,12 @@
         "jbhifi": 35,
         "goodguys": 35,
         "mwave": 39,
+        "ple": 41,
         "centrecom": 49,
         "officeworks": 59
       },
       "bestPrice": 35,
-      "rrp": 59
+      "rrp": 59.95
     }
   ]
 }

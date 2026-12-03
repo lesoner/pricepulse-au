@@ -1,6 +1,6 @@
 {
   "id": "lg-oled77w6psa",
-  "title": "LG 77\"  OLED EVO AI W6 Wallpaper 4K Smart TV [2026]",
+  "title": "LG 77\" OLED EVO AI W6 Wallpaper 4K Smart TV 2026",
   "rrp": 9495,
   "points": [
     {
@@ -41,6 +41,15 @@
     },
     {
       "date": "2026-12-02",
+      "prices": {
+        "jbhifi": 6887,
+        "goodguys": 6887
+      },
+      "bestPrice": 6887,
+      "rrp": 9495
+    },
+    {
+      "date": "2026-12-03",
       "prices": {
         "jbhifi": 6887,
         "goodguys": 6887

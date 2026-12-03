@@ -1,6 +1,6 @@
 {
   "id": "tcl-q75h",
-  "title": "TCL Q75H 620W 5.1.2ch Dolby Atmos Soundbar with Wireless Subwoofer",
+  "title": "TCL 5.1.2ch 620W Dolby Atmos soundbar",
   "rrp": 699,
   "points": [
     {
@@ -46,6 +46,15 @@
         "jbhifi": 599
       },
       "bestPrice": 588,
+      "rrp": 699
+    },
+    {
+      "date": "2026-12-03",
+      "prices": {
+        "goodguys": 595,
+        "jbhifi": 699
+      },
+      "bestPrice": 595,
       "rrp": 699
     }
   ]

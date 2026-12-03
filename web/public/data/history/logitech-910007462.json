@@ -1,7 +1,7 @@
 {
   "id": "logitech-910007462",
   "title": "Logitech M196 Bluetooth Mouse (Graphite)",
-  "rrp": 19,
+  "rrp": 29.95,
   "points": [
     {
       "date": "2026-11-28",
@@ -70,10 +70,11 @@
         "jbhifi": 10,
         "goodguys": 10,
         "centrecom": 19,
-        "officeworks": 20
+        "officeworks": 20,
+        "ple": 20
       },
       "bestPrice": 8.12,
-      "rrp": 19
+      "rrp": 29.95
     }
   ]
 }

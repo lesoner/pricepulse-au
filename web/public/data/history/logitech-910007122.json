@@ -1,7 +1,7 @@
 {
   "id": "logitech-910007122",
   "title": "Logitech M240 Silent Bluetooth Mouse (Graphite)",
-  "rrp": 29,
+  "rrp": 29.95,
   "points": [
     {
       "date": "2026-11-28",
@@ -70,10 +70,11 @@
         "centrecom": 19,
         "jbhifi": 19,
         "goodguys": 19,
+        "ple": 20,
         "officeworks": 29
       },
       "bestPrice": 18.01,
-      "rrp": 29
+      "rrp": 29.95
     }
   ]
 }
