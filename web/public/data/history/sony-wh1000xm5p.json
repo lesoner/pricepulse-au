@@ -67,6 +67,16 @@
       },
       "bestPrice": 375.25,
       "rrp": 549
+    },
+    {
+      "date": "2026-12-04",
+      "prices": {
+        "mwave": 375.25,
+        "goodguys": 388,
+        "jbhifi": 389
+      },
+      "bestPrice": 375.25,
+      "rrp": 549
     }
   ]
 }

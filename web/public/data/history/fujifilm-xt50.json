@@ -1,7 +1,7 @@
 {
   "id": "fujifilm-xt50",
   "title": "Fujifilm X-T50 Mirrorless Camera with 15-45mm Lens (Black)",
-  "rrp": 2399,
+  "rrp": 2124,
   "points": [
     {
       "date": "2026-12-01",
@@ -32,6 +32,16 @@
       },
       "bestPrice": 1949,
       "rrp": 2399
+    },
+    {
+      "date": "2026-12-04",
+      "prices": {
+        "jbhifi": 1952,
+        "teds": 2099.95,
+        "camerahouse": 2399
+      },
+      "bestPrice": 1952,
+      "rrp": 2124
     }
   ]
 }

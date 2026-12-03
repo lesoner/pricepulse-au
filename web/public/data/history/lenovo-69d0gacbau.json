@@ -1,6 +1,6 @@
 {
   "id": "lenovo-69d0gacbau",
-  "title": "Legion Pro LP 32UD-10 31.5\" 4K UHD 240Hz OLED Gaming Monitor",
+  "title": "LP 32UD-10 (G25315UY0) 31.5 Monitor-HDMI",
   "rrp": 1699,
   "points": [
     {
@@ -53,6 +53,16 @@
         "officeworks": 999
       },
       "bestPrice": 999,
+      "rrp": 1699
+    },
+    {
+      "date": "2026-12-04",
+      "prices": {
+        "lenovo": 1199,
+        "officeworks": 1697,
+        "jbhifi": 1699
+      },
+      "bestPrice": 1199,
       "rrp": 1699
     }
   ]

@@ -12,6 +12,16 @@
       },
       "bestPrice": 139,
       "rrp": 179
+    },
+    {
+      "date": "2026-12-04",
+      "prices": {
+        "jbhifi": 139,
+        "centrecom": 145,
+        "officeworks": 145
+      },
+      "bestPrice": 139,
+      "rrp": 179
     }
   ]
 }

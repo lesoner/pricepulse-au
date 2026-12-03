@@ -32,6 +32,16 @@
       },
       "bestPrice": 288,
       "rrp": 369
+    },
+    {
+      "date": "2026-12-04",
+      "prices": {
+        "centrecom": 288,
+        "mwave": 288,
+        "ple": 288
+      },
+      "bestPrice": 288,
+      "rrp": 369
     }
   ]
 }

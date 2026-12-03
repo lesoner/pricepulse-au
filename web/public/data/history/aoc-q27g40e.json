@@ -35,6 +35,17 @@
       },
       "bestPrice": 159,
       "rrp": 249
+    },
+    {
+      "date": "2026-12-04",
+      "prices": {
+        "centrecom": 159,
+        "mwave": 164.42,
+        "pccasegear": 169,
+        "ple": 169
+      },
+      "bestPrice": 159,
+      "rrp": 249
     }
   ]
 }

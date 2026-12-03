@@ -35,6 +35,17 @@
       },
       "bestPrice": 120,
       "rrp": 299
+    },
+    {
+      "date": "2026-12-04",
+      "prices": {
+        "officeworks": 120,
+        "centrecom": 228,
+        "mwave": 228,
+        "ple": 228
+      },
+      "bestPrice": 120,
+      "rrp": 299
     }
   ]
 }
