@@ -1,7 +1,7 @@
 {
   "id": "logitech-910006932",
   "title": "Logitech MX Anywhere 3S Mouse (Graphite)",
-  "rrp": 139.95,
+  "rrp": 139,
   "points": [
     {
       "date": "2026-11-28",
@@ -83,11 +83,10 @@
         "mwave": 99,
         "officeworks": 99,
         "goodguys": 99,
-        "ple": 104,
         "centrecom": 105
       },
       "bestPrice": 99,
-      "rrp": 139.95
+      "rrp": 139
     }
   ]
 }

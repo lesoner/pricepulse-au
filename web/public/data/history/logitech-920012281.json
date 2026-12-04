@@ -1,7 +1,7 @@
 {
   "id": "logitech-920012281",
   "title": "Logitech Wave Keys Wireless Ergonomic Keyboard",
-  "rrp": 149.95,
+  "rrp": 149,
   "points": [
     {
       "date": "2026-11-28",
@@ -79,15 +79,14 @@
     {
       "date": "2026-12-04",
       "prices": {
-        "ple": 97,
         "jbhifi": 99,
         "goodguys": 99,
         "mwave": 101.08,
         "centrecom": 107,
         "officeworks": 149
       },
-      "bestPrice": 97,
-      "rrp": 149.95
+      "bestPrice": 99,
+      "rrp": 149
     }
   ]
 }
