@@ -1,7 +1,7 @@
 {
   "id": "samsung-ls49dg930sexxy",
   "title": "49\" Odyssey OLED G93SD Curved DQHD Gaming Monitor",
-  "rrp": 1699,
+  "rrp": 2299,
   "points": [
     {
       "date": "2026-12-03",
@@ -27,6 +27,19 @@
       },
       "bestPrice": 1199,
       "rrp": 1699
+    },
+    {
+      "date": "2026-12-05",
+      "prices": {
+        "centrecom": 1199,
+        "ple": 1249,
+        "pccasegear": 1299,
+        "mwave": 1399,
+        "samsung": 1399,
+        "jbhifi": 1999
+      },
+      "bestPrice": 1199,
+      "rrp": 2299
     }
   ]
 }

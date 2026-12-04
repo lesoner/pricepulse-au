@@ -1,6 +1,6 @@
 {
   "id": "lenovo-83qm007bau",
-  "title": "New - Yoga Slim 7i Aura Edition (14\", Gen 11)",
+  "title": "NB YGS7 14IPH11 U5 16G 512G 11H",
   "rrp": 2579,
   "points": [
     {
@@ -29,6 +29,14 @@
     },
     {
       "date": "2026-12-04",
+      "prices": {
+        "lenovo": 1499
+      },
+      "bestPrice": 1499,
+      "rrp": 2579
+    },
+    {
+      "date": "2026-12-05",
       "prices": {
         "lenovo": 1499
       },

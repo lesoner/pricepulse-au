@@ -1,7 +1,7 @@
 {
   "id": "samsung-ls34dg850sexxy",
   "title": "34\" Odyssey OLED G8 Curved WQHD Gaming Monitor",
-  "rrp": 1499,
+  "rrp": 1799,
   "points": [
     {
       "date": "2026-12-03",
@@ -21,6 +21,16 @@
       },
       "bestPrice": 1029,
       "rrp": 1499
+    },
+    {
+      "date": "2026-12-05",
+      "prices": {
+        "centrecom": 1029,
+        "ple": 1029,
+        "samsung": 1099
+      },
+      "bestPrice": 1029,
+      "rrp": 1799
     }
   ]
 }

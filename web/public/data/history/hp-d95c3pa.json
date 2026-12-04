@@ -72,6 +72,16 @@
       },
       "bestPrice": 1399,
       "rrp": 1999
+    },
+    {
+      "date": "2026-12-05",
+      "prices": {
+        "goodguys": 1399,
+        "officeworks": 1547,
+        "mwave": 2783
+      },
+      "bestPrice": 1399,
+      "rrp": 1999
     }
   ]
 }

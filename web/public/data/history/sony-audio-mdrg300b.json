@@ -1,7 +1,7 @@
 {
   "id": "sony-audio-mdrg300b",
   "title": "Sony INZONE H3 Wired Gaming Headset (Black)",
-  "rrp": 89,
+  "rrp": 149.95,
   "points": [
     {
       "date": "2026-12-03",
@@ -13,6 +13,17 @@
       },
       "bestPrice": 79,
       "rrp": 89
+    },
+    {
+      "date": "2026-12-05",
+      "prices": {
+        "centrecom": 79,
+        "jbhifi": 79,
+        "officeworks": 149,
+        "ple": 149
+      },
+      "bestPrice": 79,
+      "rrp": 149.95
     }
   ]
 }
