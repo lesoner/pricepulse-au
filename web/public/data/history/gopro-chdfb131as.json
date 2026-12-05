@@ -1,7 +1,7 @@
 {
   "id": "gopro-chdfb131as",
   "title": "GoPro Hero13 Black Creator Edition",
-  "rrp": 979.95,
+  "rrp": 979,
   "points": [
     {
       "date": "2026-11-28",
@@ -84,12 +84,12 @@
       "date": "2026-12-05",
       "prices": {
         "officeworks": 927,
-        "camerahouse": 929,
         "jbhifi": 929,
-        "goodguys": 929
+        "goodguys": 929,
+        "camerahouse": 979.95
       },
       "bestPrice": 927,
-      "rrp": 979.95
+      "rrp": 979
     }
   ]
 }

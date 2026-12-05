@@ -1,7 +1,7 @@
 {
   "id": "gopro-chdhx131rw",
   "title": "GoPro Hero13 Black",
-  "rrp": 649.95,
+  "rrp": 649,
   "points": [
     {
       "date": "2026-11-28",
@@ -92,12 +92,12 @@
       "prices": {
         "teds": 249.95,
         "goodguys": 548,
-        "camerahouse": 589,
         "officeworks": 597,
-        "jbhifi": 599
+        "jbhifi": 599,
+        "camerahouse": 649.95
       },
       "bestPrice": 249.95,
-      "rrp": 649.95
+      "rrp": 649
     }
   ]
 }
