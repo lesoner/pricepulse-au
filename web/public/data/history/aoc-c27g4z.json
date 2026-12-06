@@ -109,14 +109,14 @@
     {
       "date": "2026-12-06",
       "prices": {
-        "centrecom": 201,
         "mwave": 205,
+        "centrecom": 207,
         "officeworks": 207,
         "jbhifi": 219,
         "pccasegear": 219,
         "ple": 219
       },
-      "bestPrice": 201,
+      "bestPrice": 205,
       "rrp": 339
     }
   ]
