@@ -1,6 +1,6 @@
 {
   "id": "keychron-kbkck2hf1",
-  "title": "Keychron K2 HE 75% Wireless Magnetic Switch Custom Keyboard (Black)",
+  "title": "Keychron K2 HE Special Edition - 75% QMK RGB Wireless Custom Keyboard - Black (Gateron Nebula Magnetic Switch)",
   "rrp": 249,
   "points": [
     {
@@ -50,6 +50,15 @@
         "centrecom": 249
       },
       "bestPrice": 199,
+      "rrp": 249
+    },
+    {
+      "date": "2026-12-07",
+      "prices": {
+        "ple": 219,
+        "jbhifi": 229
+      },
+      "bestPrice": 219,
       "rrp": 249
     }
   ]
