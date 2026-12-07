@@ -115,10 +115,10 @@
       "date": "2026-12-07",
       "prices": {
         "centrecom": 2099,
-        "mwave": 2297,
         "officeworks": 2297,
         "jbhifi": 2299,
-        "goodguys": 2299
+        "goodguys": 2299,
+        "mwave": 2453.14
       },
       "bestPrice": 2099,
       "rrp": 2549

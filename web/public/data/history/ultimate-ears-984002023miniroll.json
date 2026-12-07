@@ -1,7 +1,7 @@
 {
   "id": "ultimate-ears-984002023miniroll",
   "title": "Ultimate Ears MINIROLL Portable Bluetooth Speaker",
-  "rrp": 99,
+  "rrp": 229,
   "points": [
     {
       "date": "2026-12-03",
@@ -43,10 +43,11 @@
       "date": "2026-12-07",
       "prices": {
         "jbhifi": 79,
-        "officeworks": 98
+        "officeworks": 98,
+        "centrecom": 99
       },
       "bestPrice": 79,
-      "rrp": 99
+      "rrp": 229
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "id": "razer-rz0405180700ruea",
   "title": "Razer Kraken V4 X Wired Gaming Headset Espeon / Umbreon Edition",
-  "rrp": 169,
+  "rrp": 179,
   "points": [
     {
       "date": "2026-12-04",
@@ -44,12 +44,12 @@
       "prices": {
         "jbhifi": 149,
         "officeworks": 149,
+        "centrecom": 155,
         "mwave": 157.47,
-        "centrecom": 179,
         "ple": 179
       },
       "bestPrice": 149,
-      "rrp": 169
+      "rrp": 179
     }
   ]
 }

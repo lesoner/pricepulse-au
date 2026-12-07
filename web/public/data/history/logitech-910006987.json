@@ -1,7 +1,7 @@
 {
   "id": "logitech-910006987",
   "title": "Logitech M350s Pebble Wireless Mouse (Rose)",
-  "rrp": 55,
+  "rrp": 59,
   "points": [
     {
       "date": "2026-11-28",
@@ -114,14 +114,14 @@
     {
       "date": "2026-12-07",
       "prices": {
-        "centrecom": 25,
         "jbhifi": 29,
         "officeworks": 29,
         "goodguys": 29,
+        "centrecom": 35,
         "mwave": 39
       },
-      "bestPrice": 25,
-      "rrp": 55
+      "bestPrice": 29,
+      "rrp": 59
     }
   ]
 }

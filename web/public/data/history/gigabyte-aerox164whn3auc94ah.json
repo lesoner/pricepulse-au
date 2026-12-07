@@ -6,9 +6,9 @@
     {
       "date": "2026-12-07",
       "prices": {
-        "pccasegear": 2599,
         "ple": 2599,
-        "centrecom": 2899
+        "centrecom": 2899,
+        "pccasegear": 3799
       },
       "bestPrice": 2599,
       "rrp": 3799
