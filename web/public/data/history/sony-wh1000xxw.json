@@ -1,6 +1,6 @@
 {
   "id": "sony-wh1000xxw",
-  "title": "Sony 1000X THE COLLEXION Wireless Noise Cancelling Headphones (Platinum)",
+  "title": "Sony 1000X THE COLLEXION Nose Cancelling Headphones - Platinum",
   "rrp": 999,
   "points": [
     {
@@ -91,6 +91,15 @@
         "jbhifi": 719
       },
       "bestPrice": 718,
+      "rrp": 999
+    },
+    {
+      "date": "2026-12-08",
+      "prices": {
+        "jbhifi": 799,
+        "goodguys": 799
+      },
+      "bestPrice": 799,
       "rrp": 999
     }
   ]

@@ -1,6 +1,6 @@
 {
   "id": "sony-wf1000xm5b",
-  "title": "Sony WF-1000XM5 True Wireless Noise Cancelling Earbuds (Black)",
+  "title": "Sony WF-1000XM5 Noise Cancelling Earbuds",
   "rrp": 399,
   "points": [
     {
@@ -106,6 +106,17 @@
         "jbhifi": 269
       },
       "bestPrice": 268,
+      "rrp": 399
+    },
+    {
+      "date": "2026-12-08",
+      "prices": {
+        "centrecom": 219,
+        "officeworks": 268,
+        "jbhifi": 296,
+        "goodguys": 297
+      },
+      "bestPrice": 219,
       "rrp": 399
     }
   ]

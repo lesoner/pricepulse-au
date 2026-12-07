@@ -82,6 +82,14 @@
       },
       "bestPrice": 849,
       "rrp": 1589
+    },
+    {
+      "date": "2026-12-08",
+      "prices": {
+        "lenovo": 849
+      },
+      "bestPrice": 849,
+      "rrp": 1589
     }
   ]
 }

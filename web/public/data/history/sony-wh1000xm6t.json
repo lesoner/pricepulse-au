@@ -1,6 +1,6 @@
 {
   "id": "sony-wh1000xm6t",
-  "title": "Sony WH-1000XM6 Premium Noise Cancelling Over-Ear Headphones (Sandstone)",
+  "title": "Sony WH-1000XM6 Premium Noise Cancelling Headphones - Sandstone",
   "rrp": 699,
   "points": [
     {
@@ -96,6 +96,15 @@
         "jbhifi": 419
       },
       "bestPrice": 375.25,
+      "rrp": 699
+    },
+    {
+      "date": "2026-12-08",
+      "prices": {
+        "goodguys": 495,
+        "jbhifi": 498
+      },
+      "bestPrice": 495,
       "rrp": 699
     }
   ]

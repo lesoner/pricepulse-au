@@ -1,6 +1,6 @@
 {
   "id": "sony-wf1000xm6s",
-  "title": "Sony WF-1000X M6 Truly Wireless Noise Cancelling Earbuds (Platinum Silver)",
+  "title": "Sony WF-1000XM6 Noise Cancelling Earbuds Silver",
   "rrp": 499,
   "points": [
     {
@@ -96,6 +96,16 @@
         "jbhifi": 369
       },
       "bestPrice": 368,
+      "rrp": 499
+    },
+    {
+      "date": "2026-12-08",
+      "prices": {
+        "officeworks": 268,
+        "jbhifi": 397,
+        "goodguys": 399
+      },
+      "bestPrice": 268,
       "rrp": 499
     }
   ]

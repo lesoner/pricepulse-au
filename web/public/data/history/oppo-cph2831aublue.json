@@ -1,6 +1,6 @@
 {
   "id": "oppo-cph2831aublue",
-  "title": "OPPO A6 5G 256GB (Sapphire Black)",
+  "title": "OPPO A6 5G Sapphire Black",
   "rrp": 399,
   "points": [
     {
@@ -49,6 +49,16 @@
       "prices": {
         "officeworks": 367,
         "jbhifi": 368,
+        "goodguys": 369
+      },
+      "bestPrice": 367,
+      "rrp": 399
+    },
+    {
+      "date": "2026-12-08",
+      "prices": {
+        "officeworks": 367,
+        "jbhifi": 369,
         "goodguys": 369
       },
       "bestPrice": 367,

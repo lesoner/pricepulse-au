@@ -11,6 +11,15 @@
       },
       "bestPrice": 2599,
       "rrp": 3799
+    },
+    {
+      "date": "2026-12-08",
+      "prices": {
+        "centrecom": 2599,
+        "ple": 2599
+      },
+      "bestPrice": 2599,
+      "rrp": 3799
     }
   ]
 }

@@ -12,6 +12,16 @@
       },
       "bestPrice": 1799,
       "rrp": 2799
+    },
+    {
+      "date": "2026-12-08",
+      "prices": {
+        "centrecom": 1799,
+        "ple": 1799,
+        "pccasegear": 2799
+      },
+      "bestPrice": 1799,
+      "rrp": 2799
     }
   ]
 }
