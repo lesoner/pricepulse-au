@@ -1,7 +1,7 @@
 {
   "id": "lenovo-21uycto1wwau5",
   "title": "TB14G9IRL_AU_C2_2CD",
-  "rrp": 1849,
+  "rrp": 1869,
   "points": [
     {
       "date": "2026-11-29",
@@ -18,6 +18,14 @@
       },
       "bestPrice": 1596,
       "rrp": 1849
+    },
+    {
+      "date": "2026-12-09",
+      "prices": {
+        "lenovo": 1616
+      },
+      "bestPrice": 1616,
+      "rrp": 1869
     }
   ]
 }

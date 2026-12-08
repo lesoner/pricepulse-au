@@ -83,6 +83,15 @@
       },
       "bestPrice": 248,
       "rrp": 299
+    },
+    {
+      "date": "2026-12-09",
+      "prices": {
+        "officeworks": 248,
+        "lenovo": 249
+      },
+      "bestPrice": 248,
+      "rrp": 299
     }
   ]
 }
