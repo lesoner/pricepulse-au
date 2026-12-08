@@ -1,7 +1,7 @@
 {
   "id": "canon-psv1",
   "title": "Canon PowerShot V1 Vlog Camera",
-  "rrp": 1449,
+  "rrp": 1198,
   "points": [
     {
       "date": "2026-11-28",
@@ -53,6 +53,16 @@
       },
       "bestPrice": 594.96,
       "rrp": 1449
+    },
+    {
+      "date": "2026-12-08",
+      "prices": {
+        "teds": 699.95,
+        "jbhifi": 1098,
+        "camerahouse": 1399
+      },
+      "bestPrice": 699.95,
+      "rrp": 1198
     }
   ]
 }
