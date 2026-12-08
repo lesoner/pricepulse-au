@@ -1,6 +1,6 @@
 {
   "id": "asus-ux3407qaqd105w",
-  "title": "ASUS Zenbook A14 14\" OLED Copilot+ AI PC Laptop (Snapdragon X Plus)[512GB/16GB]",
+  "title": "Asus Zenbook A14 14\" Copilot+ 16GB 512GB Laptop",
   "rrp": 1999,
   "points": [
     {
@@ -47,6 +47,16 @@
       "prices": {
         "jbhifi": 1277,
         "goodguys": 1499
+      },
+      "bestPrice": 1277,
+      "rrp": 1999
+    },
+    {
+      "date": "2026-12-08",
+      "prices": {
+        "officeworks": 1277,
+        "goodguys": 1499,
+        "jbhifi": 1999
       },
       "bestPrice": 1277,
       "rrp": 1999

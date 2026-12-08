@@ -1,7 +1,7 @@
 {
   "id": "lenovo-21y4cto1wwau5",
   "title": "E16AMDG4_21Y4_AU_C2_2CD",
-  "rrp": 2159,
+  "rrp": 2149,
   "points": [
     {
       "date": "2026-12-07",
@@ -14,10 +14,10 @@
     {
       "date": "2026-12-08",
       "prices": {
-        "lenovo": 1629
+        "lenovo": 1619
       },
-      "bestPrice": 1629,
-      "rrp": 2159
+      "bestPrice": 1619,
+      "rrp": 2149
     }
   ]
 }

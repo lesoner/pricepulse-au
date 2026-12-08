@@ -1,6 +1,6 @@
 {
   "id": "keychron-kbkcr6m3",
-  "title": "Keychron R6 Full Size Retro Hot-Swap Wireless Mechanical Keyboard (Brown Switch)",
+  "title": "Keychron R6 QMK RGB Wireless Hot-Swappable Mechanical Keyboard - Retro (Keychron Super Brown Switch)",
   "rrp": 149,
   "points": [
     {
@@ -44,6 +44,16 @@
         "ple": 149
       },
       "bestPrice": 129,
+      "rrp": 149
+    },
+    {
+      "date": "2026-12-08",
+      "prices": {
+        "mwave": 99,
+        "ple": 129,
+        "jbhifi": 139
+      },
+      "bestPrice": 99,
       "rrp": 149
     }
   ]
