@@ -75,11 +75,11 @@
     {
       "date": "2026-12-10",
       "prices": {
-        "centrecom": 1029,
-        "ple": 1029,
-        "samsung": 1099
+        "samsung": 1099,
+        "centrecom": 1369,
+        "ple": 1399
       },
-      "bestPrice": 1029,
+      "bestPrice": 1099,
       "rrp": 1799
     }
   ]

@@ -1,17 +1,17 @@
 {
   "id": "samsung-smx526bzaaats",
-  "title": "Samsung Tab S10 FE 5G 8GB 128GB - Grey",
+  "title": "Samsung Galaxy Tab S10 FE 10.9\" 5G 128GB (Grey)",
   "rrp": 1049,
   "points": [
     {
       "date": "2026-12-10",
       "prices": {
-        "goodguys": 849,
-        "officeworks": 1047,
-        "jbhifi": 1049,
-        "samsung": 1049
+        "officeworks": 847,
+        "jbhifi": 849,
+        "samsung": 849,
+        "goodguys": 849
       },
-      "bestPrice": 849,
+      "bestPrice": 847,
       "rrp": 1049
     }
   ]
