@@ -1,7 +1,7 @@
 {
   "id": "bose-8954910300qch2eugrn",
   "title": "Bose QuietComfort Headphones Gen 2 (Eucalyptus Green)",
-  "rrp": 469,
+  "rrp": 439,
   "points": [
     {
       "date": "2026-11-28",
@@ -26,6 +26,14 @@
       },
       "bestPrice": 439,
       "rrp": 469
+    },
+    {
+      "date": "2026-12-09",
+      "prices": {
+        "jbhifi": 399
+      },
+      "bestPrice": 399,
+      "rrp": 439
     }
   ]
 }

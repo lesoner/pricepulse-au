@@ -1,7 +1,7 @@
 {
   "id": "lenovo-82xjx009r1",
   "title": "[Outlet] Used S&D - IdeaPad Slim 3 Chromebook (14\", Gen 8)",
-  "rrp": 469,
+  "rrp": 389,
   "points": [
     {
       "date": "2026-11-28",
@@ -82,6 +82,14 @@
       },
       "bestPrice": 117.25,
       "rrp": 469
+    },
+    {
+      "date": "2026-12-09",
+      "prices": {
+        "lenovo-outlet": 155.6
+      },
+      "bestPrice": 155.6,
+      "rrp": 389
     }
   ]
 }
