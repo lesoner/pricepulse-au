@@ -1,7 +1,7 @@
 {
   "id": "bowers-wilkins-fp45330",
   "title": "B&W PX7 S3 Noise-Cancelling Over-Ear Headphones",
-  "rrp": 699,
+  "rrp": 569,
   "points": [
     {
       "date": "2026-11-28",
@@ -42,6 +42,14 @@
       },
       "bestPrice": 569,
       "rrp": 699
+    },
+    {
+      "date": "2026-12-10",
+      "prices": {
+        "jbhifi": 545
+      },
+      "bestPrice": 545,
+      "rrp": 569
     }
   ]
 }
