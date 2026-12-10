@@ -1,7 +1,7 @@
 {
   "id": "jbl-899238",
   "title": "JBL PartyBox 130 Portable Party Speaker (White)",
-  "rrp": 549,
+  "rrp": 419,
   "points": [
     {
       "date": "2026-11-28",
@@ -58,6 +58,14 @@
       },
       "bestPrice": 419,
       "rrp": 549
+    },
+    {
+      "date": "2026-12-11",
+      "prices": {
+        "jbhifi": 349
+      },
+      "bestPrice": 349,
+      "rrp": 419
     }
   ]
 }

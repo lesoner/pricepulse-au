@@ -82,6 +82,16 @@
       },
       "bestPrice": 1199,
       "rrp": 1599.95
+    },
+    {
+      "date": "2026-12-11",
+      "prices": {
+        "jbhifi": 1199,
+        "teds": 1499.95,
+        "camerahouse": 1649
+      },
+      "bestPrice": 1199,
+      "rrp": 1599.95
     }
   ]
 }

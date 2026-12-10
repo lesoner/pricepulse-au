@@ -119,6 +119,15 @@
       },
       "bestPrice": 799,
       "rrp": 899
+    },
+    {
+      "date": "2026-12-11",
+      "prices": {
+        "jbhifi": 799,
+        "camerahouse": 899
+      },
+      "bestPrice": 799,
+      "rrp": 899
     }
   ]
 }
