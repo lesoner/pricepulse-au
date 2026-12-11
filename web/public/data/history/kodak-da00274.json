@@ -90,6 +90,14 @@
       },
       "bestPrice": 52,
       "rrp": 67
+    },
+    {
+      "date": "2026-12-12",
+      "prices": {
+        "jbhifi": 52
+      },
+      "bestPrice": 52,
+      "rrp": 67
     }
   ]
 }
