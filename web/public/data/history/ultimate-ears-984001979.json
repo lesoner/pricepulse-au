@@ -18,9 +18,9 @@
       "date": "2026-12-11",
       "prices": {
         "centrecom": 99,
+        "officeworks": 166,
         "goodguys": 167,
-        "jbhifi": 169,
-        "officeworks": 169
+        "jbhifi": 169
       },
       "bestPrice": 99,
       "rrp": 229

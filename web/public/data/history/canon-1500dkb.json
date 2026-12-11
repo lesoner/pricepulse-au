@@ -1,6 +1,6 @@
 {
   "id": "canon-1500dkb",
-  "title": "Canon EOS 1500D DSLR Camera with 18-55mm Lens",
+  "title": "Canon 1500D Single Lens Kit",
   "rrp": 849,
   "points": [
     {
@@ -56,6 +56,17 @@
         "officeworks": 698
       },
       "bestPrice": 667,
+      "rrp": 849
+    },
+    {
+      "date": "2026-12-11",
+      "prices": {
+        "officeworks": 698,
+        "goodguys": 798,
+        "camerahouse": 799,
+        "jbhifi": 849
+      },
+      "bestPrice": 698,
       "rrp": 849
     }
   ]

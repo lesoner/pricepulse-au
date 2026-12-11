@@ -1,7 +1,7 @@
 {
   "id": "canon-r50kis",
-  "title": "Canon EOS R50 Mirrorless Camera with RFS 18-45mm Lens Kit",
-  "rrp": 1399,
+  "title": "Canon R50 Single Lens Kit",
+  "rrp": 1599.95,
   "points": [
     {
       "date": "2026-11-28",
@@ -57,6 +57,18 @@
       },
       "bestPrice": 987,
       "rrp": 1399
+    },
+    {
+      "date": "2026-12-11",
+      "prices": {
+        "officeworks": 1099,
+        "camerahouse": 1169,
+        "goodguys": 1198,
+        "jbhifi": 1399,
+        "teds": 1399.95
+      },
+      "bestPrice": 1099,
+      "rrp": 1599.95
     }
   ]
 }

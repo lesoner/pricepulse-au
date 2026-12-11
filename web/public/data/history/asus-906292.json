@@ -86,11 +86,11 @@
     {
       "date": "2026-12-11",
       "prices": {
-        "mwave": 66,
+        "mwave": 65,
         "jbhifi": 74,
         "ple": 99
       },
-      "bestPrice": 66,
+      "bestPrice": 65,
       "rrp": 99
     }
   ]
