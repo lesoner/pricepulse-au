@@ -83,12 +83,12 @@
     {
       "date": "2026-12-12",
       "prices": {
+        "goodguys": 97,
         "officeworks": 98,
-        "goodguys": 109,
         "teds": 129.95,
         "camerahouse": 139
       },
-      "bestPrice": 98,
+      "bestPrice": 97,
       "rrp": 139
     }
   ]
