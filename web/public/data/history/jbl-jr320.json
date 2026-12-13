@@ -1,6 +1,6 @@
 {
   "id": "jbl-jr320",
-  "title": "JBL JR320 Kids On Ear Headphones - Blue",
+  "title": "JBL JR320 BT Kids On Ear Headphones - Purple",
   "rrp": 69,
   "points": [
     {
@@ -155,6 +155,16 @@
     },
     {
       "date": "2026-12-13",
+      "prices": {
+        "jbhifi": 19,
+        "officeworks": 19,
+        "goodguys": 25
+      },
+      "bestPrice": 19,
+      "rrp": 69
+    },
+    {
+      "date": "2026-12-14",
       "prices": {
         "jbhifi": 19,
         "officeworks": 19,

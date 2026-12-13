@@ -1,7 +1,7 @@
 {
   "id": "hyperx-610758",
   "title": "HyperX Cloud Stinger 2 Core Gaming Headset",
-  "rrp": 69,
+  "rrp": 59,
   "points": [
     {
       "date": "2026-11-28",
@@ -82,6 +82,18 @@
       },
       "bestPrice": 44,
       "rrp": 69
+    },
+    {
+      "date": "2026-12-14",
+      "prices": {
+        "jbhifi": 45,
+        "mwave": 45,
+        "ple": 54,
+        "centrecom": 59,
+        "officeworks": 59
+      },
+      "bestPrice": 45,
+      "rrp": 59
     }
   ]
 }
