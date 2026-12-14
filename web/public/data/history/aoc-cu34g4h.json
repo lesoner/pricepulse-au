@@ -1,6 +1,6 @@
 {
   "id": "aoc-cu34g4h",
-  "title": "AOC CU34G4H 34\" Ultrawide WQHD 200Hz Curved Gaming Monitor",
+  "title": "AOC AGON CU34G4H - 34\" Curved 3K 1440p 200Hz 0.3ms Fast VA Gaming Monitor",
   "rrp": 439,
   "points": [
     {
@@ -82,6 +82,15 @@
       "prices": {
         "jbhifi": 349,
         "pccasegear": 349,
+        "ple": 349
+      },
+      "bestPrice": 349,
+      "rrp": 439
+    },
+    {
+      "date": "2026-12-15",
+      "prices": {
+        "jbhifi": 349,
         "ple": 349
       },
       "bestPrice": 349,

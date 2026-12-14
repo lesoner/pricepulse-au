@@ -1,6 +1,6 @@
 {
   "id": "aoc-agp346ucsd",
-  "title": "AOC AGON AGP346UCSD 34\" Ultrawide QD-OLED 360Hz Curved Gaming Monitor",
+  "title": "AOC AGON AGP346UCSD QD-OLED - 34\" Curved 1440p 360Hz 0.03Ms Gaming Monitor",
   "rrp": 1899,
   "points": [
     {
@@ -85,6 +85,16 @@
     },
     {
       "date": "2026-12-06",
+      "prices": {
+        "centrecom": 1599,
+        "jbhifi": 1599,
+        "ple": 1599
+      },
+      "bestPrice": 1599,
+      "rrp": 1899
+    },
+    {
+      "date": "2026-12-15",
       "prices": {
         "centrecom": 1599,
         "jbhifi": 1599,

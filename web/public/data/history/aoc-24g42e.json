@@ -1,6 +1,6 @@
 {
   "id": "aoc-24g42e",
-  "title": "AOC 24G42E 24\" FHD 200Hz Gaming Monitor",
+  "title": "AOC Gaming 24G42E 23.8\" 1080p 180Hz 0.5ms IPS Monitor",
   "rrp": 199,
   "points": [
     {
@@ -85,6 +85,16 @@
     },
     {
       "date": "2026-12-06",
+      "prices": {
+        "centrecom": 119,
+        "jbhifi": 119,
+        "ple": 119
+      },
+      "bestPrice": 119,
+      "rrp": 199
+    },
+    {
+      "date": "2026-12-15",
       "prices": {
         "centrecom": 119,
         "jbhifi": 119,

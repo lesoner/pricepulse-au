@@ -1,6 +1,6 @@
 {
   "id": "denon-avrx580btbkea",
-  "title": "Denon AVR-X580BT 5.2 Channel 8K AV Receiver with Bluetooth",
+  "title": "Denon 5.2Ch Home Theatre Amplifier",
   "rrp": 849,
   "points": [
     {
@@ -44,6 +44,15 @@
       "prices": {
         "jbhifi": 699,
         "goodguys": 699
+      },
+      "bestPrice": 699,
+      "rrp": 849
+    },
+    {
+      "date": "2026-12-15",
+      "prices": {
+        "goodguys": 699,
+        "jbhifi": 849
       },
       "bestPrice": 699,
       "rrp": 849

@@ -1,6 +1,6 @@
 {
   "id": "aoc-27b30h3bw",
-  "title": "AOC 27B30H3/BW 27\" FHD 120Hz Monitor",
+  "title": "AOC 27B30H3 - 27\" 1080p 120Hz 1ms IPS Monitor - White",
   "rrp": 199,
   "points": [
     {
@@ -100,6 +100,17 @@
         "ple": 139
       },
       "bestPrice": 137,
+      "rrp": 199
+    },
+    {
+      "date": "2026-12-15",
+      "prices": {
+        "centrecom": 139,
+        "jbhifi": 139,
+        "ple": 139,
+        "officeworks": 189
+      },
+      "bestPrice": 139,
       "rrp": 199
     }
   ]
