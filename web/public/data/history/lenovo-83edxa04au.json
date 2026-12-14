@@ -1,7 +1,7 @@
 {
   "id": "lenovo-83edxa04au",
   "title": "Refurbished - Yoga Slim 7x Snapdragon X (14\", Gen 9)",
-  "rrp": 2829,
+  "rrp": 2519,
   "points": [
     {
       "date": "2026-12-02",
@@ -11,6 +11,14 @@
       },
       "bestPrice": 1131.6,
       "rrp": 2829
+    },
+    {
+      "date": "2026-12-14",
+      "prices": {
+        "lenovo-outlet": 1385.45
+      },
+      "bestPrice": 1385.45,
+      "rrp": 2519
     }
   ]
 }
