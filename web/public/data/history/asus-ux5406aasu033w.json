@@ -1,6 +1,6 @@
 {
   "id": "asus-ux5406aasu033w",
-  "title": "ASUS Zenbook S 14 14\" 3K Copilot+ AI PC Laptop (Intel Core Ultra 9-386H)[1TB/32GB]",
+  "title": "ASUS Zenbook S 14 (UX5406) - 14\" 3K OLED 120Hz Touch, Ultra 9 386H, 32GB/1TB - Win 11 Notebook",
   "rrp": 4999,
   "points": [
     {
@@ -51,6 +51,16 @@
         "officeworks": 4497
       },
       "bestPrice": 3888,
+      "rrp": 4999
+    },
+    {
+      "date": "2026-12-16",
+      "prices": {
+        "officeworks": 4497,
+        "ple": 4699,
+        "jbhifi": 4999
+      },
+      "bestPrice": 4497,
       "rrp": 4999
     }
   ]

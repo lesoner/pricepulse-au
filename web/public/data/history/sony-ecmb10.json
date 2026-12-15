@@ -1,0 +1,16 @@
+{
+  "id": "sony-ecmb10",
+  "title": "Sony ECM-B10 Standard Beamforming Microphone",
+  "rrp": 299,
+  "points": [
+    {
+      "date": "2026-12-16",
+      "prices": {
+        "camerahouse": 289,
+        "teds": 299.95
+      },
+      "bestPrice": 289,
+      "rrp": 299
+    }
+  ]
+}

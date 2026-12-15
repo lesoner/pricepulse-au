@@ -1,7 +1,7 @@
 {
   "id": "lenovo-21v0cto1wwau4",
   "title": "TB14G9AHP_AU_C1_2CD",
-  "rrp": 1699,
+  "rrp": 1679,
   "points": [
     {
       "date": "2026-11-28",
@@ -98,6 +98,14 @@
       },
       "bestPrice": 1519,
       "rrp": 1699
+    },
+    {
+      "date": "2026-12-16",
+      "prices": {
+        "lenovo": 1499
+      },
+      "bestPrice": 1499,
+      "rrp": 1679
     }
   ]
 }

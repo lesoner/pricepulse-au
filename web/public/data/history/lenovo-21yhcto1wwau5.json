@@ -1,7 +1,7 @@
 {
   "id": "lenovo-21yhcto1wwau5",
   "title": "X13G7_21YH_AU_C2_2CD",
-  "rrp": 2659,
+  "rrp": 2709,
   "points": [
     {
       "date": "2026-12-11",
@@ -34,6 +34,14 @@
       },
       "bestPrice": 1947,
       "rrp": 2659
+    },
+    {
+      "date": "2026-12-16",
+      "prices": {
+        "lenovo": 1997
+      },
+      "bestPrice": 1997,
+      "rrp": 2709
     }
   ]
 }

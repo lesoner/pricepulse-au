@@ -1,6 +1,6 @@
 {
   "id": "aoc-cu34g4z",
-  "title": "AOC CU34G4Z 34\" WQHD 240Hz Curved Gaming Monitor",
+  "title": "AOC CU34G4Z - 34\" Curved 1440p 240Hz 0.3ms Fast VA Monitor",
   "rrp": 649,
   "points": [
     {
@@ -114,6 +114,18 @@
         "mwave": 565.29
       },
       "bestPrice": 497,
+      "rrp": 649
+    },
+    {
+      "date": "2026-12-16",
+      "prices": {
+        "mwave": 474.05,
+        "jbhifi": 499,
+        "ple": 499,
+        "officeworks": 599,
+        "centrecom": 1199
+      },
+      "bestPrice": 474.05,
       "rrp": 649
     }
   ]
