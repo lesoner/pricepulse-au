@@ -83,12 +83,12 @@
     {
       "date": "2026-12-16",
       "prices": {
-        "mwave": 79.8,
         "centrecom": 84,
+        "mwave": 85,
         "pccasegear": 85,
         "ple": 85
       },
-      "bestPrice": 79.8,
+      "bestPrice": 84,
       "rrp": 99
     }
   ]

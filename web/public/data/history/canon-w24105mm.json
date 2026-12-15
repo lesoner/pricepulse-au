@@ -1,7 +1,7 @@
 {
   "id": "canon-w24105mm",
   "title": "Canon EOS R6 Mark II w/24-105mm L IS U Kit",
-  "rrp": 4599,
+  "rrp": 4499.95,
   "points": [
     {
       "date": "2026-12-03",
@@ -123,11 +123,11 @@
     {
       "date": "2026-12-16",
       "prices": {
-        "camerahouse": 3999,
-        "teds": 3999.95
+        "teds": 3999.95,
+        "camerahouse": 4599
       },
-      "bestPrice": 3999,
-      "rrp": 4599
+      "bestPrice": 3999.95,
+      "rrp": 4499.95
     }
   ]
 }
