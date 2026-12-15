@@ -126,11 +126,11 @@
     {
       "date": "2026-12-15",
       "prices": {
-        "centrecom": 199,
+        "centrecom": 299,
         "jbhifi": 299,
         "lenovo": 299
       },
-      "bestPrice": 199,
+      "bestPrice": 299,
       "rrp": 399
     }
   ]
