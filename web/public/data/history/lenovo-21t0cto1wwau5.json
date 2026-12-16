@@ -1,7 +1,7 @@
 {
   "id": "lenovo-21t0cto1wwau5",
   "title": "E14AMDG7_AU_C2_2CD",
-  "rrp": 1909,
+  "rrp": 1929,
   "points": [
     {
       "date": "2026-11-28",
@@ -118,10 +118,10 @@
     {
       "date": "2026-12-16",
       "prices": {
-        "lenovo": 1500
+        "lenovo": 1520
       },
-      "bestPrice": 1500,
-      "rrp": 1909
+      "bestPrice": 1520,
+      "rrp": 1929
     }
   ]
 }
