@@ -11,6 +11,15 @@
       },
       "bestPrice": 1699,
       "rrp": 2479
+    },
+    {
+      "date": "2026-12-16",
+      "prices": {
+        "centrecom": 1699,
+        "lenovo": 1743
+      },
+      "bestPrice": 1699,
+      "rrp": 2479
     }
   ]
 }

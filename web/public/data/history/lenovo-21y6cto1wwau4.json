@@ -1,7 +1,7 @@
 {
   "id": "lenovo-21y6cto1wwau4",
   "title": "E14G8_21Y6_AU_C1_2CD",
-  "rrp": 1999,
+  "rrp": 2019,
   "points": [
     {
       "date": "2026-11-28",
@@ -118,10 +118,10 @@
     {
       "date": "2026-12-16",
       "prices": {
-        "lenovo": 1568
+        "lenovo": 1588
       },
-      "bestPrice": 1568,
-      "rrp": 1999
+      "bestPrice": 1588,
+      "rrp": 2019
     }
   ]
 }

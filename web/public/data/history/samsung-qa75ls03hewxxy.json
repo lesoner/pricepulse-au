@@ -1,7 +1,7 @@
 {
   "id": "samsung-qa75ls03hewxxy",
   "title": "Samsung 75\" The Frame QLED 4K Smart TV [2026]",
-  "rrp": 2995,
+  "rrp": 2999,
   "points": [
     {
       "date": "2026-12-03",
@@ -129,10 +129,11 @@
       "date": "2026-12-16",
       "prices": {
         "jbhifi": 2295,
-        "goodguys": 2295
+        "goodguys": 2295,
+        "samsung": 2499
       },
       "bestPrice": 2295,
-      "rrp": 2995
+      "rrp": 2999
     }
   ]
 }
