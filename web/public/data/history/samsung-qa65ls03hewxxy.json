@@ -1,7 +1,7 @@
 {
   "id": "samsung-qa65ls03hewxxy",
   "title": "Samsung 65\" The Frame QLED 4K Smart TV [2026]",
-  "rrp": 2195,
+  "rrp": 2199,
   "points": [
     {
       "date": "2026-12-03",
@@ -129,10 +129,11 @@
       "date": "2026-12-16",
       "prices": {
         "jbhifi": 1595,
-        "goodguys": 1595
+        "goodguys": 1595,
+        "samsung": 1999
       },
       "bestPrice": 1595,
-      "rrp": 2195
+      "rrp": 2199
     }
   ]
 }

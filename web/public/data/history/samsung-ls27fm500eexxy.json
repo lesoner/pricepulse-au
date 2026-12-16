@@ -148,12 +148,11 @@
     {
       "date": "2026-12-16",
       "prices": {
-        "centrecom": 215,
         "mwave": 219,
         "officeworks": 277,
         "samsung": 299
       },
-      "bestPrice": 215,
+      "bestPrice": 219,
       "rrp": 399
     }
   ]

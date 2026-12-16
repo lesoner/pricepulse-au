@@ -142,10 +142,9 @@
     {
       "date": "2026-12-16",
       "prices": {
-        "centrecom": 297,
         "ple": 299
       },
-      "bestPrice": 297,
+      "bestPrice": 299,
       "rrp": 499
     }
   ]
