@@ -1,6 +1,6 @@
 {
   "id": "samsung-qa75ls03hwwxxy",
-  "title": "75\" The Frame Pro LS03HW 4K Samsung Vision AI Smart TV (2026)",
+  "title": "Samsung 75\" The Frame Pro NEO QLED 4K Mini LED Smart AI TV [2026]",
   "rrp": 3999,
   "points": [
     {
@@ -55,6 +55,15 @@
         "jbhifi": 3995
       },
       "bestPrice": 3499,
+      "rrp": 3999
+    },
+    {
+      "date": "2026-12-17",
+      "prices": {
+        "jbhifi": 3495,
+        "samsung": 3499
+      },
+      "bestPrice": 3495,
       "rrp": 3999
     }
   ]

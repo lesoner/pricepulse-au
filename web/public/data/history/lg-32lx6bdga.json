@@ -1,7 +1,7 @@
 {
   "id": "lg-32lx6bdga",
   "title": "LG 32\" StanbyME 2 Max 4K UHD Portable Smart Touch Screen [2026]",
-  "rrp": 1995,
+  "rrp": 2495,
   "points": [
     {
       "date": "2026-11-28",
@@ -42,6 +42,14 @@
       },
       "bestPrice": 1891,
       "rrp": 1995
+    },
+    {
+      "date": "2026-12-17",
+      "prices": {
+        "jbhifi": 1995
+      },
+      "bestPrice": 1995,
+      "rrp": 2495
     }
   ]
 }

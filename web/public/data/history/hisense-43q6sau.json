@@ -1,6 +1,6 @@
 {
   "id": "hisense-43q6sau",
-  "title": "Hisense 43\" Q6SAU 4K Hi-QLED Smart TV 2026",
+  "title": "Hisense 43\" Q6SAU 4K Hi-QLED Smart TV [2026]",
   "rrp": 695,
   "points": [
     {
@@ -172,6 +172,15 @@
         "goodguys": 584
       },
       "bestPrice": 584,
+      "rrp": 695
+    },
+    {
+      "date": "2026-12-17",
+      "prices": {
+        "jbhifi": 532,
+        "goodguys": 545
+      },
+      "bestPrice": 532,
       "rrp": 695
     }
   ]

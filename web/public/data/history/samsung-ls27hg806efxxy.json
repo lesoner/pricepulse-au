@@ -62,6 +62,15 @@
       },
       "bestPrice": 949.05,
       "rrp": 1299
+    },
+    {
+      "date": "2026-12-17",
+      "prices": {
+        "samsung": 1099,
+        "mwave": 1100.1
+      },
+      "bestPrice": 1099,
+      "rrp": 1299
     }
   ]
 }

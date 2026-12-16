@@ -1,7 +1,7 @@
 {
   "id": "apple-meh94xa",
   "title": "Apple Watch SE 3GPS 40mmMidnight Aluminium Case - Midnight Sport Band S/M",
-  "rrp": 449,
+  "rrp": 399,
   "points": [
     {
       "date": "2026-11-28",
@@ -53,6 +53,16 @@
       },
       "bestPrice": 317,
       "rrp": 449
+    },
+    {
+      "date": "2026-12-17",
+      "prices": {
+        "officeworks": 317,
+        "goodguys": 319,
+        "jbhifi": 449
+      },
+      "bestPrice": 317,
+      "rrp": 399
     }
   ]
 }

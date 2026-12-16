@@ -1,7 +1,7 @@
 {
   "id": "microsoft-zgm00016",
   "title": "Microsoft Surface Laptop Copilot+ AI PC 13.8\" Snapdragon X Plus 10 Core/16GB/512GB Platinum (7th Edition)",
-  "rrp": 2599,
+  "rrp": 2399,
   "points": [
     {
       "date": "2026-11-28",
@@ -52,6 +52,16 @@
       },
       "bestPrice": 1648,
       "rrp": 2599
+    },
+    {
+      "date": "2026-12-17",
+      "prices": {
+        "officeworks": 1648,
+        "jbhifi": 1697,
+        "goodguys": 2599
+      },
+      "bestPrice": 1648,
+      "rrp": 2399
     }
   ]
 }

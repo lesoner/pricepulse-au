@@ -1,7 +1,7 @@
 {
   "id": "samsung-50097860",
   "title": "Samsung Galaxy S26 Ultra 512GB Cobalt Violet",
-  "rrp": 2497,
+  "rrp": 2599,
   "points": [
     {
       "date": "2026-11-28",
@@ -53,6 +53,16 @@
       },
       "bestPrice": 1979,
       "rrp": 2497
+    },
+    {
+      "date": "2026-12-17",
+      "prices": {
+        "goodguys": 2197,
+        "jbhifi": 2199,
+        "officeworks": 2597
+      },
+      "bestPrice": 2197,
+      "rrp": 2599
     }
   ]
 }

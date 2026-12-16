@@ -1,7 +1,7 @@
 {
   "id": "logitech-920013584k98m",
   "title": "Logitech K98M Alto Keys Hot-Swap Mechanical Keyboard (Linear Switch)",
-  "rrp": 169,
+  "rrp": 139,
   "points": [
     {
       "date": "2026-11-28",
@@ -58,6 +58,14 @@
       },
       "bestPrice": 139,
       "rrp": 169
+    },
+    {
+      "date": "2026-12-17",
+      "prices": {
+        "jbhifi": 129
+      },
+      "bestPrice": 129,
+      "rrp": 139
     }
   ]
 }

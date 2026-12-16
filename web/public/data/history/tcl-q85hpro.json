@@ -1,6 +1,6 @@
 {
   "id": "tcl-q85hpro",
-  "title": "TCL 7.1.4ch 860W Dolby Atmos Soundbar",
+  "title": "TCL Q85H Pro 860W 7.1.4ch Dolby Atmos Soundbar with Wireless Subwoofer",
   "rrp": 899,
   "points": [
     {
@@ -46,6 +46,15 @@
         "jbhifi": 799
       },
       "bestPrice": 788,
+      "rrp": 899
+    },
+    {
+      "date": "2026-12-17",
+      "prices": {
+        "jbhifi": 799,
+        "goodguys": 799
+      },
+      "bestPrice": 799,
       "rrp": 899
     }
   ]

@@ -1,7 +1,7 @@
 {
   "id": "microsoft-ep233097",
   "title": "Microsoft Surface Pro 12\" (1st Edition) Keyboard with Slim Pen (Violet)",
-  "rrp": 454,
+  "rrp": 449,
   "points": [
     {
       "date": "2026-11-28",
@@ -52,6 +52,16 @@
       },
       "bestPrice": 277,
       "rrp": 454
+    },
+    {
+      "date": "2026-12-17",
+      "prices": {
+        "officeworks": 197,
+        "goodguys": 279,
+        "jbhifi": 454
+      },
+      "bestPrice": 197,
+      "rrp": 449
     }
   ]
 }

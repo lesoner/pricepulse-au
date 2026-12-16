@@ -1,7 +1,7 @@
 {
   "id": "microsoft-ep233047",
-  "title": "Microsoft Surface Pro 12-inch (1st Edition) Keyboard with Slim Pen",
-  "rrp": 454,
+  "title": "Microsoft Surface Pro 12\" (1st Edition) Keyboard with Slim Pen (Slate)",
+  "rrp": 449,
   "points": [
     {
       "date": "2026-11-28",
@@ -52,6 +52,16 @@
       },
       "bestPrice": 277,
       "rrp": 454
+    },
+    {
+      "date": "2026-12-17",
+      "prices": {
+        "goodguys": 279,
+        "officeworks": 295,
+        "jbhifi": 454
+      },
+      "bestPrice": 279,
+      "rrp": 449
     }
   ]
 }

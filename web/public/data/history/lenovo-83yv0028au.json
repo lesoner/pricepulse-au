@@ -1,7 +1,7 @@
 {
   "id": "lenovo-83yv0028au",
-  "title": "[Outlet] New - IdeaPad Slim 5i Ultra (14\", Gen 11)",
-  "rrp": 2349,
+  "title": "Lenovo IdeaPad Slim 5i Ultra 14'' OLED AI PC Notebook (Intel Core 5)[512GB/16GB] (Dreamy Violet)",
+  "rrp": 1999,
   "points": [
     {
       "date": "2026-12-03",
@@ -29,6 +29,14 @@
       },
       "bestPrice": 939.6,
       "rrp": 2349
+    },
+    {
+      "date": "2026-12-17",
+      "prices": {
+        "jbhifi": 1449
+      },
+      "bestPrice": 1449,
+      "rrp": 1999
     }
   ]
 }

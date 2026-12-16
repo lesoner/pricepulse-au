@@ -1,7 +1,7 @@
 {
   "id": "canon-r6iiipk",
   "title": "Canon EOS R6 Mark III Mirrorless Camera with RF 24-105 f/4L IS USM",
-  "rrp": 5999,
+  "rrp": 5226,
   "points": [
     {
       "date": "2026-11-28",
@@ -47,6 +47,15 @@
       },
       "bestPrice": 4989,
       "rrp": 5999
+    },
+    {
+      "date": "2026-12-17",
+      "prices": {
+        "jbhifi": 4759,
+        "camerahouse": 5379
+      },
+      "bestPrice": 4759,
+      "rrp": 5226
     }
   ]
 }

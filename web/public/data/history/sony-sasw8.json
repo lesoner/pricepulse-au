@@ -1,6 +1,6 @@
 {
   "id": "sony-sasw8",
-  "title": "Sony BRAVIA Theatre Sub 8",
+  "title": "Sony Bravia Theatre Sub 8",
   "rrp": 749,
   "points": [
     {
@@ -41,6 +41,15 @@
     },
     {
       "date": "2026-12-02",
+      "prices": {
+        "jbhifi": 599,
+        "goodguys": 599
+      },
+      "bestPrice": 599,
+      "rrp": 749
+    },
+    {
+      "date": "2026-12-17",
       "prices": {
         "jbhifi": 599,
         "goodguys": 599

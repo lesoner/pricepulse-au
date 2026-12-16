@@ -1,7 +1,7 @@
 {
   "id": "lg-sg10tydausllk",
   "title": "LG G Series SG10TY 420W 3.1 Channel Soundbar with Dolby Atmos",
-  "rrp": 1499,
+  "rrp": 1299,
   "points": [
     {
       "date": "2026-12-03",
@@ -114,6 +114,14 @@
       },
       "bestPrice": 1299,
       "rrp": 1499
+    },
+    {
+      "date": "2026-12-17",
+      "prices": {
+        "jbhifi": 1099
+      },
+      "bestPrice": 1099,
+      "rrp": 1299
     }
   ]
 }

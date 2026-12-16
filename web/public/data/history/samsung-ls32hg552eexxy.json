@@ -86,6 +86,16 @@
       },
       "bestPrice": 255.55,
       "rrp": 599
+    },
+    {
+      "date": "2026-12-17",
+      "prices": {
+        "samsung": 249,
+        "mwave": 299,
+        "jbhifi": 479
+      },
+      "bestPrice": 249,
+      "rrp": 599
     }
   ]
 }

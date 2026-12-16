@@ -1,7 +1,7 @@
 {
   "id": "lg-s80trdausllk",
   "title": "LG Home Theatre S80TR 5.1.3Ch Sound Bar with Rear Speakers",
-  "rrp": 1299,
+  "rrp": 1199,
   "points": [
     {
       "date": "2026-11-28",
@@ -154,6 +154,14 @@
       },
       "bestPrice": 1199,
       "rrp": 1299
+    },
+    {
+      "date": "2026-12-17",
+      "prices": {
+        "jbhifi": 1099
+      },
+      "bestPrice": 1099,
+      "rrp": 1199
     }
   ]
 }

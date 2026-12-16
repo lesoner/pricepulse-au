@@ -1,6 +1,6 @@
 {
   "id": "sony-k43xr30m2",
-  "title": "Sony 43\" BRAVIA 3 II 4K HDR AI Google TV with Gemini 2026",
+  "title": "Sony 43\" BRAVIA 3 II 4K LED AI Google TV [2026]",
   "rrp": 1295,
   "points": [
     {
@@ -155,6 +155,15 @@
         "goodguys": 1095
       },
       "bestPrice": 1095,
+      "rrp": 1295
+    },
+    {
+      "date": "2026-12-17",
+      "prices": {
+        "jbhifi": 895,
+        "goodguys": 895
+      },
+      "bestPrice": 895,
       "rrp": 1295
     }
   ]

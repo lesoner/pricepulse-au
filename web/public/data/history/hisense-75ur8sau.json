@@ -1,6 +1,6 @@
 {
   "id": "hisense-75ur8sau",
-  "title": "Hisense 75\" UR8SAU ULED 4K UHD RGB Mini-LED Smart TV [2026]",
+  "title": "Hisense 75'' UR8SAU 4K RGB MiniLED 180Hz Smart AI TV 2026",
   "rrp": 3995,
   "points": [
     {
@@ -46,6 +46,15 @@
         "goodguys": 2195
       },
       "bestPrice": 2195,
+      "rrp": 3995
+    },
+    {
+      "date": "2026-12-17",
+      "prices": {
+        "jbhifi": 2395,
+        "goodguys": 2395
+      },
+      "bestPrice": 2395,
       "rrp": 3995
     }
   ]

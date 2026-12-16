@@ -1,6 +1,6 @@
 {
   "id": "samsung-ls49dg910sexxy",
-  "title": "Samsung Odyssey G91SD 49\" DQHD 144Hz OLED Curved Gaming Monitor",
+  "title": "49\" Odyssey OLED G91SD Curved DQHD Gaming Monitor",
   "rrp": 1999,
   "points": [
     {
@@ -59,6 +59,17 @@
         "samsung": 1399
       },
       "bestPrice": 1199,
+      "rrp": 1999
+    },
+    {
+      "date": "2026-12-17",
+      "prices": {
+        "officeworks": 1497,
+        "samsung": 1499,
+        "mwave": 1573.81,
+        "jbhifi": 1999
+      },
+      "bestPrice": 1497,
       "rrp": 1999
     }
   ]

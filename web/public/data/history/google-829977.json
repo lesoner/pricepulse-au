@@ -1,7 +1,7 @@
 {
   "id": "google-829977",
   "title": "Google Pixel Watch 4 Wi-Fi 41mm (Matte Black with Obsidian Active Band)",
-  "rrp": 579,
+  "rrp": 429,
   "points": [
     {
       "date": "2026-11-28",
@@ -42,6 +42,14 @@
       },
       "bestPrice": 429,
       "rrp": 579
+    },
+    {
+      "date": "2026-12-17",
+      "prices": {
+        "jbhifi": 347
+      },
+      "bestPrice": 347,
+      "rrp": 429
     }
   ]
 }

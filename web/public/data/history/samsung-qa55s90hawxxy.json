@@ -1,6 +1,6 @@
 {
   "id": "samsung-qa55s90hawxxy",
-  "title": "55\" OLED S90H 4K Samsung Vision AI Smart TV (2026)",
+  "title": "Samsung 55\" S90H OLED 4K Smart AI TV [2026]",
   "rrp": 2999,
   "points": [
     {
@@ -61,6 +61,16 @@
         "goodguys": 2995
       },
       "bestPrice": 2199,
+      "rrp": 2999
+    },
+    {
+      "date": "2026-12-17",
+      "prices": {
+        "jbhifi": 2284,
+        "goodguys": 2295,
+        "samsung": 2499
+      },
+      "bestPrice": 2284,
       "rrp": 2999
     }
   ]

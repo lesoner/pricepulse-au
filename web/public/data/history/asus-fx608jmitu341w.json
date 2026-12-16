@@ -1,6 +1,6 @@
 {
   "id": "asus-fx608jmitu341w",
-  "title": "Asus TUF F16 16\" WUXGA 144Hz Gaming Laptop (Intel Core i7-14650HX)[GeForce RTX 5060]",
+  "title": "ASUS TUF Gaming F16 16\" WUXGA 144Hz Gaming Laptop (Intel Core i7-14650HX)[GeForce RTX 5060]",
   "rrp": 3699,
   "points": [
     {
@@ -41,6 +41,14 @@
         "jbhifi": 2357
       },
       "bestPrice": 2357,
+      "rrp": 3699
+    },
+    {
+      "date": "2026-12-17",
+      "prices": {
+        "jbhifi": 2589
+      },
+      "bestPrice": 2589,
       "rrp": 3699
     }
   ]

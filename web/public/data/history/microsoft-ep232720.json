@@ -1,7 +1,7 @@
 {
   "id": "microsoft-ep232720",
   "title": "Microsoft Surface Pro 12\" (1st Edition) Keyboard (Violet)",
-  "rrp": 274,
+  "rrp": 269,
   "points": [
     {
       "date": "2026-11-28",
@@ -52,6 +52,16 @@
       },
       "bestPrice": 167,
       "rrp": 274
+    },
+    {
+      "date": "2026-12-17",
+      "prices": {
+        "officeworks": 147,
+        "goodguys": 169,
+        "jbhifi": 274
+      },
+      "bestPrice": 147,
+      "rrp": 269
     }
   ]
 }

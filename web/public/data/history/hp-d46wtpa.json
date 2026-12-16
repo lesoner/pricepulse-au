@@ -1,7 +1,7 @@
 {
   "id": "hp-d46wtpa",
   "title": "HP 14\" N150 4GB 64GB  Chromebook",
-  "rrp": 699,
+  "rrp": 649,
   "points": [
     {
       "date": "2026-11-28",
@@ -47,6 +47,15 @@
       },
       "bestPrice": 389,
       "rrp": 699
+    },
+    {
+      "date": "2026-12-17",
+      "prices": {
+        "jbhifi": 349,
+        "goodguys": 349
+      },
+      "bestPrice": 349,
+      "rrp": 649
     }
   ]
 }

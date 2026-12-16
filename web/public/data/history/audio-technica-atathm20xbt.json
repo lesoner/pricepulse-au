@@ -1,6 +1,6 @@
 {
   "id": "audio-technica-atathm20xbt",
-  "title": "Audio-Technica ATH-M20xBT Wireless Over-Ear Headphones (Black)",
+  "title": "Audio Technica M20XBT Wireless Studio headphones",
   "rrp": 149,
   "points": [
     {
@@ -41,6 +41,15 @@
     },
     {
       "date": "2026-12-02",
+      "prices": {
+        "jbhifi": 99,
+        "goodguys": 99
+      },
+      "bestPrice": 99,
+      "rrp": 149
+    },
+    {
+      "date": "2026-12-17",
       "prices": {
         "jbhifi": 99,
         "goodguys": 99

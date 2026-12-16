@@ -1,6 +1,6 @@
 {
   "id": "lg-oled97g6psa",
-  "title": "LG 97\" OLED EVO AI G6 4K Smart TV 2026",
+  "title": "LG 97\" OLED EVO AI G6 4K Smart TV [2026]",
   "rrp": 29995,
   "points": [
     {
@@ -46,6 +46,15 @@
         "goodguys": 24112
       },
       "bestPrice": 24112,
+      "rrp": 29995
+    },
+    {
+      "date": "2026-12-17",
+      "prices": {
+        "jbhifi": 24995,
+        "goodguys": 24995
+      },
+      "bestPrice": 24995,
       "rrp": 29995
     }
   ]

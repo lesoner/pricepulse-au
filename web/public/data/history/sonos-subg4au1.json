@@ -1,6 +1,6 @@
 {
   "id": "sonos-subg4au1",
-  "title": "Sonos Sub Gen4 White",
+  "title": "Sonos Sub 4 (White)",
   "rrp": 1299,
   "points": [
     {
@@ -44,6 +44,15 @@
       "prices": {
         "jbhifi": 996,
         "goodguys": 999
+      },
+      "bestPrice": 996,
+      "rrp": 1299
+    },
+    {
+      "date": "2026-12-17",
+      "prices": {
+        "jbhifi": 996,
+        "goodguys": 1299
       },
       "bestPrice": 996,
       "rrp": 1299

@@ -1,7 +1,7 @@
 {
   "id": "shokz-s803bk",
   "title": "Shokz OpenRun Bone Conduction Headphones - Black",
-  "rrp": 219,
+  "rrp": 214,
   "points": [
     {
       "date": "2026-11-29",
@@ -22,6 +22,15 @@
       },
       "bestPrice": 129,
       "rrp": 219
+    },
+    {
+      "date": "2026-12-17",
+      "prices": {
+        "officeworks": 149,
+        "goodguys": 149
+      },
+      "bestPrice": 149,
+      "rrp": 214
     }
   ]
 }

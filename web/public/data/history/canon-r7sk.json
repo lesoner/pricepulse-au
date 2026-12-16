@@ -1,7 +1,7 @@
 {
   "id": "canon-r7sk",
-  "title": "Canon EOS R7 Body w/RF-S 18-150mm f/3.5-6.3 IS STM Lens Mirrorless Camera",
-  "rrp": 2499,
+  "title": "Canon EOS R7 Mirrorless Camera with RFS 18-150STM Lens",
+  "rrp": 2294,
   "points": [
     {
       "date": "2026-11-28",
@@ -52,6 +52,16 @@
       },
       "bestPrice": 2239,
       "rrp": 2499
+    },
+    {
+      "date": "2026-12-17",
+      "prices": {
+        "jbhifi": 2148,
+        "camerahouse": 2239,
+        "officeworks": 2849
+      },
+      "bestPrice": 2148,
+      "rrp": 2294
     }
   ]
 }

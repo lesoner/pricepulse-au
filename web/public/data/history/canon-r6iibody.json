@@ -1,7 +1,7 @@
 {
   "id": "canon-r6iibody",
   "title": "Canon EOS R6 Mark II Mirrorless Camera [Body Only]",
-  "rrp": 3299,
+  "rrp": 2799,
   "points": [
     {
       "date": "2026-11-28",
@@ -47,6 +47,15 @@
       },
       "bestPrice": 2519,
       "rrp": 3299
+    },
+    {
+      "date": "2026-12-17",
+      "prices": {
+        "jbhifi": 2379,
+        "camerahouse": 2669
+      },
+      "bestPrice": 2379,
+      "rrp": 2799
     }
   ]
 }

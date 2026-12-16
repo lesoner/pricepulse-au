@@ -1,7 +1,7 @@
 {
   "id": "canon-r8kis",
   "title": "Canon EOS R8 Mirrorless Camera RF 24-50 STM Lens Kit",
-  "rrp": 2269,
+  "rrp": 1949.9,
   "points": [
     {
       "date": "2026-11-28",
@@ -47,6 +47,15 @@
       },
       "bestPrice": 1899,
       "rrp": 2269
+    },
+    {
+      "date": "2026-12-17",
+      "prices": {
+        "jbhifi": 1869,
+        "camerahouse": 1999
+      },
+      "bestPrice": 1869,
+      "rrp": 1949.9
     }
   ]
 }

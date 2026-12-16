@@ -1,6 +1,6 @@
 {
   "id": "hisense-ax5100q",
-  "title": "Hisense AX5100Q 580W 5.1 Ch Soundbar with Dolby Atmos",
+  "title": "Hisense 5.1 Ch Dolby Atmos 580W Soundbar",
   "rrp": 499,
   "points": [
     {
@@ -41,6 +41,15 @@
     },
     {
       "date": "2026-12-02",
+      "prices": {
+        "jbhifi": 349,
+        "goodguys": 349
+      },
+      "bestPrice": 349,
+      "rrp": 499
+    },
+    {
+      "date": "2026-12-17",
       "prices": {
         "jbhifi": 349,
         "goodguys": 349

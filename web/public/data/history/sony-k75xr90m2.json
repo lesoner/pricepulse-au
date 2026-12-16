@@ -1,6 +1,6 @@
 {
   "id": "sony-k75xr90m2",
-  "title": "Sony 75\" BRAVIA 9 II True RGB Mini-LED AI 4K Google TV [2026]",
+  "title": "Sony 75\" BRAVIA 9 II True RGB 4K AI Google TV with Gemini 2026.",
   "rrp": 7495,
   "points": [
     {
@@ -82,6 +82,15 @@
         "goodguys": 5886
       },
       "bestPrice": 5886,
+      "rrp": 7495
+    },
+    {
+      "date": "2026-12-17",
+      "prices": {
+        "jbhifi": 5995,
+        "goodguys": 6495
+      },
+      "bestPrice": 5995,
       "rrp": 7495
     }
   ]

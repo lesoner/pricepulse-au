@@ -1,7 +1,7 @@
 {
   "id": "samsung-sms948bzkfats11901357832",
   "title": "Samsung Galaxy S26 Ultra 5G 1TB (Black)",
-  "rrp": 2949,
+  "rrp": 3199,
   "points": [
     {
       "date": "2026-11-28",
@@ -43,6 +43,14 @@
       },
       "bestPrice": 2548,
       "rrp": 2949
+    },
+    {
+      "date": "2026-12-17",
+      "prices": {
+        "jbhifi": 2799
+      },
+      "bestPrice": 2799,
+      "rrp": 3199
     }
   ]
 }

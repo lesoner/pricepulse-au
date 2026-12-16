@@ -1,7 +1,7 @@
 {
   "id": "samsung-sms948blbfats11901357831",
   "title": "Samsung Galaxy S26 Ultra 5G 1TB (Sky Blue)",
-  "rrp": 2949,
+  "rrp": 3199,
   "points": [
     {
       "date": "2026-11-28",
@@ -48,6 +48,15 @@
       },
       "bestPrice": 2547,
       "rrp": 2949
+    },
+    {
+      "date": "2026-12-17",
+      "prices": {
+        "officeworks": 2647,
+        "jbhifi": 2799
+      },
+      "bestPrice": 2647,
+      "rrp": 3199
     }
   ]
 }

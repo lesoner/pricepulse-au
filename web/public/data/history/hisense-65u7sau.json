@@ -1,6 +1,6 @@
 {
   "id": "hisense-65u7sau",
-  "title": "Hisense 65\" U7SAU 4K ULED MiniLED 165Hz TV 2026",
+  "title": "Hisense 65\" U7SAU Mini LED Hi-QLED 4K Smart AI TV [2026]",
   "rrp": 1995,
   "points": [
     {
@@ -172,6 +172,15 @@
         "goodguys": 1895
       },
       "bestPrice": 1895,
+      "rrp": 1995
+    },
+    {
+      "date": "2026-12-17",
+      "prices": {
+        "jbhifi": 1288,
+        "goodguys": 1395
+      },
+      "bestPrice": 1288,
       "rrp": 1995
     }
   ]

@@ -1,6 +1,6 @@
 {
   "id": "microsoft-ep200437",
-  "title": "Microsoft Surface Pro 13 Inch Keyboard (Black)",
+  "title": "Microsoft Surface Pro 13 inch Keyboard (Black))",
   "rrp": 239,
   "points": [
     {
@@ -51,6 +51,16 @@
         "jbhifi": 191
       },
       "bestPrice": 147,
+      "rrp": 239
+    },
+    {
+      "date": "2026-12-17",
+      "prices": {
+        "goodguys": 149,
+        "officeworks": 188,
+        "jbhifi": 239
+      },
+      "bestPrice": 149,
       "rrp": 239
     }
   ]

@@ -1,7 +1,7 @@
 {
   "id": "microsoft-ep232026",
-  "title": "Microsoft Surface Pro 12-inch (1st Edition) Keyboard",
-  "rrp": 274,
+  "title": "Microsoft Surface Pro 12\" (1st Edition) Keyboard (Slate)",
+  "rrp": 269,
   "points": [
     {
       "date": "2026-11-28",
@@ -52,6 +52,16 @@
       },
       "bestPrice": 167,
       "rrp": 274
+    },
+    {
+      "date": "2026-12-17",
+      "prices": {
+        "goodguys": 169,
+        "officeworks": 197,
+        "jbhifi": 274
+      },
+      "bestPrice": 169,
+      "rrp": 269
     }
   ]
 }

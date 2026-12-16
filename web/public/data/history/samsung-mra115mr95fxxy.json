@@ -1,6 +1,6 @@
 {
   "id": "samsung-mra115mr95fxxy",
-  "title": "115\" Micro RGB MR95F 4K Samsung Vision AI Smart TV",
+  "title": "Samsung 115\" R95F Micro RGB 4K Smart AI TV [2026]",
   "rrp": 41999,
   "points": [
     {
@@ -61,6 +61,15 @@
         "goodguys": 41995
       },
       "bestPrice": 29999,
+      "rrp": 41999
+    },
+    {
+      "date": "2026-12-17",
+      "prices": {
+        "jbhifi": 29995,
+        "samsung": 29999
+      },
+      "bestPrice": 29995,
       "rrp": 41999
     }
   ]
