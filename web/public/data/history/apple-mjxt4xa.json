@@ -1,7 +1,7 @@
 {
   "id": "apple-mjxt4xa",
-  "title": "Apple iPhone 18 Pro Max 512GB Black",
-  "rrp": 2697,
+  "title": "Apple iPhone 18 Pro Max 512GB (Black)",
+  "rrp": 2699,
   "points": [
     {
       "date": "2026-11-28",
@@ -52,6 +52,16 @@
       },
       "bestPrice": 2594,
       "rrp": 2697
+    },
+    {
+      "date": "2026-12-17",
+      "prices": {
+        "jbhifi": 2649,
+        "officeworks": 2697,
+        "goodguys": 2697
+      },
+      "bestPrice": 2649,
+      "rrp": 2699
     }
   ]
 }

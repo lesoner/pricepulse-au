@@ -6,11 +6,12 @@
     {
       "date": "2026-12-17",
       "prices": {
+        "centrecom": 149,
         "jbhifi": 179,
         "mwave": 179,
         "officeworks": 229
       },
-      "bestPrice": 179,
+      "bestPrice": 149,
       "rrp": 229
     }
   ]

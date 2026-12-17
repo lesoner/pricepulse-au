@@ -1,15 +1,16 @@
 {
   "id": "hp-322174",
   "title": "HP 200 Black Wireless Mouse (Black)",
-  "rrp": 22,
+  "rrp": 49,
   "points": [
     {
       "date": "2026-12-17",
       "prices": {
-        "jbhifi": 17
+        "jbhifi": 17,
+        "goodguys": 39
       },
       "bestPrice": 17,
-      "rrp": 22
+      "rrp": 49
     }
   ]
 }

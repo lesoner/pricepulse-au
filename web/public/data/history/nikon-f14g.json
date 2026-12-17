@@ -1,7 +1,7 @@
 {
   "id": "nikon-f14g",
   "title": "Nikon AF-S 50mm f1.4G Lens",
-  "rrp": 749,
+  "rrp": 599.95,
   "points": [
     {
       "date": "2026-11-28",
@@ -47,6 +47,15 @@
       },
       "bestPrice": 549.95,
       "rrp": 749
+    },
+    {
+      "date": "2026-12-17",
+      "prices": {
+        "teds": 509.96,
+        "camerahouse": 749
+      },
+      "bestPrice": 509.96,
+      "rrp": 599.95
     }
   ]
 }

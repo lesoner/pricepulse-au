@@ -62,9 +62,9 @@
       "date": "2026-12-17",
       "prices": {
         "lenovo": 129,
+        "goodguys": 129,
         "jbhifi": 139,
-        "centrecom": 199,
-        "goodguys": 199
+        "centrecom": 199
       },
       "bestPrice": 129,
       "rrp": 199

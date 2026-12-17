@@ -1,7 +1,7 @@
 {
   "id": "dji-122618",
   "title": "DJI NEO Drone Fly More Combo",
-  "rrp": 539,
+  "rrp": 459.95,
   "points": [
     {
       "date": "2026-11-28",
@@ -63,6 +63,18 @@
       },
       "bestPrice": 348,
       "rrp": 539
+    },
+    {
+      "date": "2026-12-17",
+      "prices": {
+        "camerahouse": 379,
+        "jbhifi": 379,
+        "teds": 379,
+        "officeworks": 709,
+        "goodguys": 709
+      },
+      "bestPrice": 379,
+      "rrp": 459.95
     }
   ]
 }

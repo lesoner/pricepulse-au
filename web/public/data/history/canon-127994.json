@@ -1,7 +1,7 @@
 {
   "id": "canon-127994",
   "title": "Canon EOS R50 Twin Lens Kit",
-  "rrp": 1599.95,
+  "rrp": 1699,
   "points": [
     {
       "date": "2026-12-03",
@@ -146,12 +146,12 @@
     {
       "date": "2026-12-17",
       "prices": {
-        "teds": 1399.95,
+        "teds": 1279.96,
         "jbhifi": 1444,
-        "goodguys": 1699
+        "goodguys": 1444
       },
-      "bestPrice": 1399.95,
-      "rrp": 1599.95
+      "bestPrice": 1279.96,
+      "rrp": 1699
     }
   ]
 }

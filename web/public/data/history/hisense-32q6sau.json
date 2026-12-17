@@ -1,6 +1,6 @@
 {
   "id": "hisense-32q6sau",
-  "title": "Hisense 32\" Q6SAU Full HD Hi-QLED Smart TV [2026]",
+  "title": "Hisense 32\" Q6SAU Full HD Hi-QLED Smart TV 2026",
   "rrp": 345,
   "points": [
     {
@@ -46,6 +46,15 @@
         "goodguys": 325
       },
       "bestPrice": 325,
+      "rrp": 345
+    },
+    {
+      "date": "2026-12-17",
+      "prices": {
+        "jbhifi": 331,
+        "goodguys": 331
+      },
+      "bestPrice": 331,
       "rrp": 345
     }
   ]

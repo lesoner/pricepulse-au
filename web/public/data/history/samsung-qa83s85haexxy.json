@@ -1,7 +1,7 @@
 {
   "id": "samsung-qa83s85haexxy",
-  "title": "Samsung 83\" S85H OLED 4K Smart AI TV [2026]",
-  "rrp": 6499,
+  "title": "Samsung 83\" OLED S85H 4K Smart AI TV 2026",
+  "rrp": 6495,
   "points": [
     {
       "date": "2026-12-03",
@@ -142,6 +142,16 @@
       },
       "bestPrice": 5495,
       "rrp": 6499
+    },
+    {
+      "date": "2026-12-17",
+      "prices": {
+        "jbhifi": 5495,
+        "goodguys": 5495,
+        "samsung": 6499
+      },
+      "bestPrice": 5495,
+      "rrp": 6495
     }
   ]
 }

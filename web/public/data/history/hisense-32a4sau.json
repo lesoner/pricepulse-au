@@ -1,6 +1,6 @@
 {
   "id": "hisense-32a4sau",
-  "title": "Hisense 32\" A4SAU HD Smart TV [2026]",
+  "title": "Hisense 32\" A4SAU HD Smart TV 2026",
   "rrp": 295,
   "points": [
     {
@@ -46,6 +46,15 @@
         "goodguys": 244
       },
       "bestPrice": 244,
+      "rrp": 295
+    },
+    {
+      "date": "2026-12-17",
+      "prices": {
+        "jbhifi": 288,
+        "goodguys": 288
+      },
+      "bestPrice": 288,
       "rrp": 295
     }
   ]

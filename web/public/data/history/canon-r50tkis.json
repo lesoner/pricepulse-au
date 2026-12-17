@@ -1,6 +1,6 @@
 {
   "id": "canon-r50tkis",
-  "title": "Canon EOS R50 Mirrorless Camera with RFS 18-45 + 55-210mm Twin Lens Kit",
+  "title": "Canon EOS R50 Twin Kit with RF-S 18-45mm and RF-S 55-210mm",
   "rrp": 1699,
   "points": [
     {
@@ -51,6 +51,16 @@
         "jbhifi": 1272.45
       },
       "bestPrice": 1209,
+      "rrp": 1699
+    },
+    {
+      "date": "2026-12-17",
+      "prices": {
+        "camerahouse": 1399,
+        "jbhifi": 1444,
+        "goodguys": 1444
+      },
+      "bestPrice": 1399,
       "rrp": 1699
     }
   ]

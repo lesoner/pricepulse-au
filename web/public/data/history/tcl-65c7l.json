@@ -177,10 +177,10 @@
     {
       "date": "2026-12-17",
       "prices": {
-        "jbhifi": 1274,
-        "goodguys": 1395
+        "goodguys": 1273,
+        "jbhifi": 1274
       },
-      "bestPrice": 1274,
+      "bestPrice": 1273,
       "rrp": 1995
     }
   ]

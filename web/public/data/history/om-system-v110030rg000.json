@@ -1,7 +1,7 @@
 {
   "id": "om-system-v110030rg000",
-  "title": "OM SYSTEM TG-7 Red Digital Compact Camera",
-  "rrp": 699,
+  "title": "OM System TG-7 Tough Digital Camera (Red)",
+  "rrp": 646,
   "points": [
     {
       "date": "2026-11-28",
@@ -56,6 +56,15 @@
       },
       "bestPrice": 646,
       "rrp": 699
+    },
+    {
+      "date": "2026-12-17",
+      "prices": {
+        "jbhifi": 596,
+        "camerahouse": 699
+      },
+      "bestPrice": 596,
+      "rrp": 646
     }
   ]
 }

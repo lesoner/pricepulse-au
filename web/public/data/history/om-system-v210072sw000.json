@@ -1,6 +1,6 @@
 {
   "id": "om-system-v210072sw000",
-  "title": "OM SYSTEM OM-5 Mark II Silver Body w/14-150mm f/4.0-5.6 Mark II Lens Compact System Camera",
+  "title": "OM SYSTEM OM-5 Mark II Mirrorless Camera with 14-150mm f/4-5.6 II Lens (Silver)",
   "rrp": 2099,
   "points": [
     {
@@ -55,6 +55,15 @@
         "jbhifi": 2099
       },
       "bestPrice": 1599,
+      "rrp": 2099
+    },
+    {
+      "date": "2026-12-17",
+      "prices": {
+        "jbhifi": 1889,
+        "camerahouse": 2099
+      },
+      "bestPrice": 1889,
       "rrp": 2099
     }
   ]

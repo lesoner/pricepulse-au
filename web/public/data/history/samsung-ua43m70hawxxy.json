@@ -1,6 +1,6 @@
 {
   "id": "samsung-ua43m70hawxxy",
-  "title": "Samsung 43\" M70H Mini LED 4K Smart AI TV [2026]",
+  "title": "Samsung 43\" M70H Mini LED 4K Smart TV 2026",
   "rrp": 745,
   "points": [
     {
@@ -45,6 +45,16 @@
     },
     {
       "date": "2026-12-02",
+      "prices": {
+        "jbhifi": 694,
+        "goodguys": 694,
+        "samsung": 749
+      },
+      "bestPrice": 694,
+      "rrp": 745
+    },
+    {
+      "date": "2026-12-17",
       "prices": {
         "jbhifi": 694,
         "goodguys": 694,

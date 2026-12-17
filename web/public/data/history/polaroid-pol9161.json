@@ -1,0 +1,19 @@
+{
+  "id": "polaroid-pol9161",
+  "title": "Polaroid Now+ Generation 3 - White",
+  "rrp": 269.95,
+  "points": [
+    {
+      "date": "2026-12-17",
+      "prices": {
+        "jbhifi": 117,
+        "teds": 219.95,
+        "officeworks": 229,
+        "goodguys": 229,
+        "camerahouse": 239.95
+      },
+      "bestPrice": 117,
+      "rrp": 269.95
+    }
+  ]
+}
