@@ -1,7 +1,7 @@
 {
   "id": "amazon-b0gmk6hrwf",
   "title": "Amazon Echo Dot (Glacier White) [2026]",
-  "rrp": 199,
+  "rrp": 149,
   "points": [
     {
       "date": "2026-12-10",
@@ -77,11 +77,12 @@
     {
       "date": "2026-12-18",
       "prices": {
-        "jbhifi": 149,
+        "goodguys": 49,
+        "jbhifi": 99,
         "officeworks": 197
       },
-      "bestPrice": 149,
-      "rrp": 199
+      "bestPrice": 49,
+      "rrp": 149
     }
   ]
 }

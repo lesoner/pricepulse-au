@@ -76,11 +76,11 @@
     {
       "date": "2026-12-18",
       "prices": {
-        "mwave": 259,
         "samsung": 349,
-        "officeworks": 399
+        "officeworks": 399,
+        "mwave": 449
       },
-      "bestPrice": 259,
+      "bestPrice": 349,
       "rrp": 449
     }
   ]
