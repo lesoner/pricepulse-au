@@ -20,6 +20,15 @@
       },
       "bestPrice": 449,
       "rrp": 699
+    },
+    {
+      "date": "2026-12-18",
+      "prices": {
+        "ple": 449,
+        "officeworks": 497
+      },
+      "bestPrice": 449,
+      "rrp": 699
     }
   ]
 }

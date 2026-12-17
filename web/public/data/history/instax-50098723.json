@@ -145,6 +145,16 @@
       },
       "bestPrice": 97,
       "rrp": 139
+    },
+    {
+      "date": "2026-12-18",
+      "prices": {
+        "officeworks": 97,
+        "goodguys": 97,
+        "camerahouse": 139
+      },
+      "bestPrice": 97,
+      "rrp": 139
     }
   ]
 }
