@@ -1,7 +1,7 @@
 {
   "id": "hp-659389",
   "title": "HP 430 Multi-Device Wireless Mouse",
-  "rrp": 49,
+  "rrp": 115,
   "points": [
     {
       "date": "2026-12-17",
@@ -20,6 +20,16 @@
       },
       "bestPrice": 39,
       "rrp": 49
+    },
+    {
+      "date": "2026-12-19",
+      "prices": {
+        "jbhifi": 39,
+        "mwave": 42.95,
+        "centrecom": 89
+      },
+      "bestPrice": 39,
+      "rrp": 115
     }
   ]
 }
