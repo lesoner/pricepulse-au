@@ -74,10 +74,10 @@
     {
       "date": "2026-12-19",
       "prices": {
-        "goodguys": 148,
-        "mwave": 169
+        "mwave": 125,
+        "goodguys": 148
       },
-      "bestPrice": 148,
+      "bestPrice": 125,
       "rrp": 229
     }
   ]
