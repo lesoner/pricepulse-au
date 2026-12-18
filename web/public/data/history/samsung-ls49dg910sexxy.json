@@ -75,12 +75,12 @@
     {
       "date": "2026-12-18",
       "prices": {
+        "mwave": 1399,
         "officeworks": 1497,
         "samsung": 1499,
-        "mwave": 1699,
         "jbhifi": 1999
       },
-      "bestPrice": 1497,
+      "bestPrice": 1399,
       "rrp": 1999
     }
   ]
