@@ -64,6 +64,16 @@
       },
       "bestPrice": 115,
       "rrp": 174
+    },
+    {
+      "date": "2026-12-21",
+      "prices": {
+        "mwave": 115,
+        "pccasegear": 115,
+        "ple": 115
+      },
+      "bestPrice": 115,
+      "rrp": 174
     }
   ]
 }
