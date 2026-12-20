@@ -33,6 +33,7 @@
     {
       "date": "2026-12-20",
       "prices": {
+        "centrecom": 365,
         "ple": 365,
         "jbhifi": 379
       },
