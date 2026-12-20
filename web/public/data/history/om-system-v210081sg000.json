@@ -1,7 +1,7 @@
 {
   "id": "om-system-v210081sg000",
   "title": "OM SYSTEM Pen Mirrorless Camera with 14-42mm III Lens Kit",
-  "rrp": 1799,
+  "rrp": 1799.95,
   "points": [
     {
       "date": "2026-12-17",
@@ -47,11 +47,11 @@
       "date": "2026-12-21",
       "prices": {
         "jbhifi": 1619,
-        "camerahouse": 1799,
-        "teds": 1799.95
+        "teds": 1619.95,
+        "camerahouse": 1799
       },
       "bestPrice": 1619,
-      "rrp": 1799
+      "rrp": 1799.95
     }
   ]
 }

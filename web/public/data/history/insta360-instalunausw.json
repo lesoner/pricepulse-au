@@ -214,8 +214,8 @@
     {
       "date": "2026-12-21",
       "prices": {
-        "goodguys": 1099,
-        "camerahouse": 1229
+        "camerahouse": 1099,
+        "goodguys": 1099
       },
       "bestPrice": 1099,
       "rrp": 1229
