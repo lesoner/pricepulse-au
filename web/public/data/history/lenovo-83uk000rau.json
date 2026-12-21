@@ -11,6 +11,15 @@
       },
       "bestPrice": 1260.35,
       "rrp": 1939
+    },
+    {
+      "date": "2026-12-22",
+      "prices": {
+        "lenovo-outlet": 1260.35,
+        "officeworks": 1747
+      },
+      "bestPrice": 1260.35,
+      "rrp": 1939
     }
   ]
 }
