@@ -1,6 +1,6 @@
 {
   "id": "lenovo-68f5gacbau",
-  "title": "Lenovo Legion 32Q-2C 31.5\" QHD 240Hz Curved Gaming Monitor",
+  "title": "Legion 32Q-2c(G26315QG0)31.5Monitor-HDMI",
   "rrp": 599,
   "points": [
     {
@@ -161,6 +161,16 @@
         "lenovo": 349
       },
       "bestPrice": 347,
+      "rrp": 599
+    },
+    {
+      "date": "2026-12-21",
+      "prices": {
+        "lenovo": 369,
+        "jbhifi": 499,
+        "officeworks": 499
+      },
+      "bestPrice": 369,
       "rrp": 599
     }
   ]

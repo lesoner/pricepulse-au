@@ -1,7 +1,7 @@
 {
   "id": "lenovo-83yv0029au",
   "title": "Lenovo IdeaPad Slim 5i Ultra 14'' OLED AI PC Notebook (Intel Core 5)[256GB/8GB] (Dreamy Violet)",
-  "rrp": 1499,
+  "rrp": 1919,
   "points": [
     {
       "date": "2026-12-17",
@@ -38,10 +38,11 @@
     {
       "date": "2026-12-21",
       "prices": {
-        "jbhifi": 1069
+        "jbhifi": 1069,
+        "lenovo-outlet": 1247.35
       },
       "bestPrice": 1069,
-      "rrp": 1499
+      "rrp": 1919
     }
   ]
 }

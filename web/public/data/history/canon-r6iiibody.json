@@ -87,10 +87,10 @@
     {
       "date": "2026-12-21",
       "prices": {
-        "jbhifi": 3314,
-        "camerahouse": 3649
+        "camerahouse": 3219,
+        "jbhifi": 3314
       },
-      "bestPrice": 3314,
+      "bestPrice": 3219,
       "rrp": 3654
     }
   ]
