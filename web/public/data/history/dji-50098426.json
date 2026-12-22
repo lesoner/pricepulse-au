@@ -1,7 +1,7 @@
 {
   "id": "dji-50098426",
   "title": "DJI Osmo Pocket 4 Creator Combo",
-  "rrp": 959,
+  "rrp": 1099.95,
   "points": [
     {
       "date": "2026-11-28",
@@ -75,6 +75,18 @@
       },
       "bestPrice": 788,
       "rrp": 959
+    },
+    {
+      "date": "2026-12-22",
+      "prices": {
+        "officeworks": 497,
+        "camerahouse": 665,
+        "goodguys": 887,
+        "jbhifi": 959,
+        "teds": 959
+      },
+      "bestPrice": 497,
+      "rrp": 1099.95
     }
   ]
 }
