@@ -1,7 +1,7 @@
 {
   "id": "msi-240h",
   "title": "MSI Cyborg 15 15.6\" FHD 144Hz Gaming Laptop (Intel Core 7 - 240H) [GeForce RTX 5060]",
-  "rrp": 2799,
+  "rrp": 2999,
   "points": [
     {
       "date": "2026-12-17",
@@ -57,12 +57,12 @@
     {
       "date": "2026-12-22",
       "prices": {
-        "ple": 1499,
         "jbhifi": 1929,
+        "ple": 2399,
         "mwave": 2899
       },
-      "bestPrice": 1499,
-      "rrp": 2799
+      "bestPrice": 1929,
+      "rrp": 2999
     }
   ]
 }
