@@ -1,6 +1,6 @@
 {
   "id": "shokz-openear",
-  "title": "Shokz OpenRun Wireless Open-Ear Headphones (Black)",
+  "title": "Shokz OpenRun Wireless Open-Ear Headphones",
   "rrp": 379,
   "points": [
     {
@@ -114,6 +114,17 @@
     },
     {
       "date": "2026-12-22",
+      "prices": {
+        "centrecom": 69,
+        "mwave": 69,
+        "jbhifi": 89,
+        "officeworks": 219
+      },
+      "bestPrice": 69,
+      "rrp": 379
+    },
+    {
+      "date": "2026-12-23",
       "prices": {
         "centrecom": 69,
         "mwave": 69,

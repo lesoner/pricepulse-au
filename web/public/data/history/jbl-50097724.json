@@ -227,6 +227,15 @@
       },
       "bestPrice": 91,
       "rrp": 169
+    },
+    {
+      "date": "2026-12-23",
+      "prices": {
+        "goodguys": 91,
+        "officeworks": 129
+      },
+      "bestPrice": 91,
+      "rrp": 169
     }
   ]
 }

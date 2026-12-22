@@ -92,6 +92,16 @@
       },
       "bestPrice": 1499,
       "rrp": 1999
+    },
+    {
+      "date": "2026-12-23",
+      "prices": {
+        "ple": 1499,
+        "goodguys": 1499,
+        "centrecom": 1699
+      },
+      "bestPrice": 1499,
+      "rrp": 1999
     }
   ]
 }

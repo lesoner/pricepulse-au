@@ -1,7 +1,7 @@
 {
   "id": "apple-mhfa4xa",
   "title": "Apple MacBook Neo 13\" A18 Pro chip 8GB 256GB - Silver",
-  "rrp": 1047,
+  "rrp": 1049,
   "points": [
     {
       "date": "2026-11-28",
@@ -128,6 +128,18 @@
       },
       "bestPrice": 997,
       "rrp": 1047
+    },
+    {
+      "date": "2026-12-23",
+      "prices": {
+        "officeworks": 997,
+        "goodguys": 997,
+        "centrecom": 999,
+        "mwave": 1001.94,
+        "jbhifi": 1049
+      },
+      "bestPrice": 997,
+      "rrp": 1049
     }
   ]
 }

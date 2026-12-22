@@ -1,7 +1,7 @@
 {
   "id": "asus-f1504mabq419w",
   "title": "Asus Vivobook 15 15.6\" Core 5 8GB 512GB Laptop",
-  "rrp": 1699,
+  "rrp": 1899,
   "points": [
     {
       "date": "2026-11-28",
@@ -128,6 +128,18 @@
       },
       "bestPrice": 749,
       "rrp": 1699
+    },
+    {
+      "date": "2026-12-23",
+      "prices": {
+        "jbhifi": 749,
+        "officeworks": 897,
+        "goodguys": 949,
+        "mwave": 999,
+        "centrecom": 1099
+      },
+      "bestPrice": 749,
+      "rrp": 1899
     }
   ]
 }
