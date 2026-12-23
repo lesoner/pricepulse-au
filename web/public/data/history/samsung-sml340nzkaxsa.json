@@ -212,11 +212,11 @@
     {
       "date": "2026-12-24",
       "prices": {
-        "officeworks": 447,
         "goodguys": 454,
+        "officeworks": 647,
         "samsung": 649
       },
-      "bestPrice": 447,
+      "bestPrice": 454,
       "rrp": 649
     }
   ]

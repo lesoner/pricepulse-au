@@ -1,7 +1,7 @@
 {
   "id": "kodak-fz55rd",
   "title": "Kodak Pixpro FZ55 Digital Compact Camera (Red)",
-  "rrp": 279,
+  "rrp": 280,
   "points": [
     {
       "date": "2026-12-17",
@@ -83,13 +83,13 @@
     {
       "date": "2026-12-24",
       "prices": {
-        "officeworks": 197,
         "jbhifi": 198,
-        "teds": 269.95,
-        "camerahouse": 280
+        "officeworks": 198,
+        "camerahouse": 239,
+        "teds": 269.95
       },
-      "bestPrice": 197,
-      "rrp": 279
+      "bestPrice": 198,
+      "rrp": 280
     }
   ]
 }

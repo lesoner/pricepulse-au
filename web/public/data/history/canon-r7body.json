@@ -1,7 +1,7 @@
 {
   "id": "canon-r7body",
   "title": "Canon EOS R7 Mirrorless Camera [Body Only]",
-  "rrp": 1954.15,
+  "rrp": 2199.95,
   "points": [
     {
       "date": "2026-11-28",
@@ -126,12 +126,12 @@
     {
       "date": "2026-12-24",
       "prices": {
-        "teds": 1399.95,
         "jbhifi": 1742,
-        "camerahouse": 1849
+        "camerahouse": 1849,
+        "teds": 1869.96
       },
-      "bestPrice": 1399.95,
-      "rrp": 1954.15
+      "bestPrice": 1742,
+      "rrp": 2199.95
     }
   ]
 }

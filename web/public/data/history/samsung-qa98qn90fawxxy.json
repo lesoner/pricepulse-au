@@ -1,7 +1,7 @@
 {
   "id": "samsung-qa98qn90fawxxy",
   "title": "Samsung 98\" QN90F NEO QLED 4K Mini LED Smart AI TV [2025]",
-  "rrp": 9999,
+  "rrp": 7488,
   "points": [
     {
       "date": "2026-12-03",
@@ -142,6 +142,16 @@
       },
       "bestPrice": 7488,
       "rrp": 9999
+    },
+    {
+      "date": "2026-12-24",
+      "prices": {
+        "jbhifi": 6647,
+        "goodguys": 9995,
+        "samsung": 9999
+      },
+      "bestPrice": 6647,
+      "rrp": 7488
     }
   ]
 }

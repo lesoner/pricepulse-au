@@ -1,7 +1,7 @@
 {
   "id": "kodak-fz55sl",
   "title": "Kodak Pixpro FZ55 Digital Compact Camera (Silver)",
-  "rrp": 279,
+  "rrp": 280,
   "points": [
     {
       "date": "2026-12-17",
@@ -77,11 +77,11 @@
       "date": "2026-12-24",
       "prices": {
         "jbhifi": 198,
-        "teds": 269.95,
-        "camerahouse": 280
+        "camerahouse": 239,
+        "teds": 269.95
       },
       "bestPrice": 198,
-      "rrp": 279
+      "rrp": 280
     }
   ]
 }

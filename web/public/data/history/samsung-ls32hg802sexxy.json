@@ -104,10 +104,10 @@
     {
       "date": "2026-12-24",
       "prices": {
-        "mwave": 999,
+        "mwave": 1299,
         "samsung": 1599
       },
-      "bestPrice": 999,
+      "bestPrice": 1299,
       "rrp": 2099
     }
   ]

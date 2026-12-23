@@ -215,8 +215,8 @@
     {
       "date": "2026-12-24",
       "prices": {
-        "officeworks": 97,
         "goodguys": 97,
+        "officeworks": 108,
         "teds": 129.95,
         "camerahouse": 139
       },

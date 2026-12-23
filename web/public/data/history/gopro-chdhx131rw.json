@@ -319,9 +319,9 @@
       "date": "2026-12-24",
       "prices": {
         "teds": 249.95,
+        "officeworks": 398,
         "goodguys": 548,
         "camerahouse": 589,
-        "officeworks": 597,
         "jbhifi": 599
       },
       "bestPrice": 249.95,

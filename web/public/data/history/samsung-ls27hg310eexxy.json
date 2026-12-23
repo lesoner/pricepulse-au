@@ -17,8 +17,8 @@
     {
       "date": "2026-12-24",
       "prices": {
+        "officeworks": 139,
         "samsung": 139,
-        "officeworks": 199,
         "jbhifi": 229
       },
       "bestPrice": 139,
