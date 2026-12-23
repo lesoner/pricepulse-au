@@ -256,11 +256,11 @@
     {
       "date": "2026-12-23",
       "prices": {
+        "officeworks": 68,
         "jbhifi": 69,
-        "officeworks": 69,
         "goodguys": 69
       },
-      "bestPrice": 69,
+      "bestPrice": 68,
       "rrp": 79
     }
   ]

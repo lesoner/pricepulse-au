@@ -6,10 +6,10 @@
     {
       "date": "2026-12-23",
       "prices": {
-        "goodguys": 169,
-        "officeworks": 197
+        "officeworks": 167,
+        "goodguys": 169
       },
-      "bestPrice": 169,
+      "bestPrice": 167,
       "rrp": 199
     }
   ]

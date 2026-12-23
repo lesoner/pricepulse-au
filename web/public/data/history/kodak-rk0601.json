@@ -206,11 +206,11 @@
     {
       "date": "2026-12-23",
       "prices": {
-        "officeworks": 44,
         "jbhifi": 45,
-        "camerahouse": 49.95
+        "camerahouse": 49.95,
+        "officeworks": 54
       },
-      "bestPrice": 44,
+      "bestPrice": 45,
       "rrp": 54.95
     }
   ]
