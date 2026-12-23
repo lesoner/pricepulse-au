@@ -1,7 +1,7 @@
 {
   "id": "dell-570aasj",
   "title": "Dell Corded Optical Mouse MS116 - Black",
-  "rrp": 17,
+  "rrp": 15,
   "points": [
     {
       "date": "2026-11-28",
@@ -52,6 +52,15 @@
       },
       "bestPrice": 10,
       "rrp": 17
+    },
+    {
+      "date": "2026-12-24",
+      "prices": {
+        "goodguys": 10,
+        "jbhifi": 17
+      },
+      "bestPrice": 10,
+      "rrp": 15
     }
   ]
 }

@@ -211,6 +211,17 @@
       },
       "bestPrice": 97,
       "rrp": 139
+    },
+    {
+      "date": "2026-12-24",
+      "prices": {
+        "officeworks": 97,
+        "goodguys": 97,
+        "teds": 129.95,
+        "camerahouse": 139
+      },
+      "bestPrice": 97,
+      "rrp": 139
     }
   ]
 }

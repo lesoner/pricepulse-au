@@ -1,7 +1,7 @@
 {
   "id": "samsung-sml705fzb1xsa",
   "title": "Samsung Galaxy Watch Ultra 2025 Blue LTE 47MM",
-  "rrp": 1299,
+  "rrp": 1294,
   "points": [
     {
       "date": "2026-11-28",
@@ -53,6 +53,16 @@
       },
       "bestPrice": 585,
       "rrp": 1299
+    },
+    {
+      "date": "2026-12-24",
+      "prices": {
+        "goodguys": 779,
+        "officeworks": 1297,
+        "jbhifi": 1299
+      },
+      "bestPrice": 779,
+      "rrp": 1294
     }
   ]
 }

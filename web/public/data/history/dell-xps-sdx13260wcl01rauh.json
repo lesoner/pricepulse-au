@@ -1,7 +1,7 @@
 {
   "id": "dell-xps-sdx13260wcl01rauh",
   "title": "Dell XPS 13 13.4\" 2.5K Touch Laptop (Intel Core 5 - 320)[512GB/8GB]",
-  "rrp": 1399,
+  "rrp": 1599,
   "points": [
     {
       "date": "2026-11-28",
@@ -47,6 +47,15 @@
       },
       "bestPrice": 996,
       "rrp": 1399
+    },
+    {
+      "date": "2026-12-24",
+      "prices": {
+        "jbhifi": 1199,
+        "goodguys": 1399
+      },
+      "bestPrice": 1199,
+      "rrp": 1599
     }
   ]
 }

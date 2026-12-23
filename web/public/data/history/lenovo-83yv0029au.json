@@ -61,6 +61,15 @@
       },
       "bestPrice": 1069,
       "rrp": 1919
+    },
+    {
+      "date": "2026-12-24",
+      "prices": {
+        "jbhifi": 1069,
+        "lenovo-outlet": 1247.35
+      },
+      "bestPrice": 1069,
+      "rrp": 1919
     }
   ]
 }

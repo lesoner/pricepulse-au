@@ -152,6 +152,16 @@
       },
       "bestPrice": 1279.96,
       "rrp": 1699
+    },
+    {
+      "date": "2026-12-24",
+      "prices": {
+        "teds": 1279.96,
+        "jbhifi": 1444,
+        "goodguys": 1444
+      },
+      "bestPrice": 1279.96,
+      "rrp": 1699
     }
   ]
 }

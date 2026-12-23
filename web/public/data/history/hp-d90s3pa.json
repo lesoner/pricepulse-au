@@ -1,7 +1,7 @@
 {
   "id": "hp-d90s3pa",
   "title": "HP 15.6\" N150 4GB 128GB Laptop",
-  "rrp": 649,
+  "rrp": 699,
   "points": [
     {
       "date": "2026-11-28",
@@ -122,6 +122,16 @@
       },
       "bestPrice": 427,
       "rrp": 649
+    },
+    {
+      "date": "2026-12-24",
+      "prices": {
+        "officeworks": 427,
+        "jbhifi": 429,
+        "goodguys": 449
+      },
+      "bestPrice": 427,
+      "rrp": 699
     }
   ]
 }

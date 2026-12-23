@@ -1,6 +1,6 @@
 {
   "id": "dell-580ahhg",
-  "title": "Dell Multimedia Keyboard",
+  "title": "Dell Multimedia Corded Keyboard",
   "rrp": 22,
   "points": [
     {
@@ -56,6 +56,15 @@
         "jbhifi": 16.5
       },
       "bestPrice": 12,
+      "rrp": 22
+    },
+    {
+      "date": "2026-12-24",
+      "prices": {
+        "goodguys": 15,
+        "jbhifi": 22
+      },
+      "bestPrice": 15,
       "rrp": 22
     }
   ]

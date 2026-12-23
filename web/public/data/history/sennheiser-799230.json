@@ -1,7 +1,7 @@
 {
   "id": "sennheiser-799230",
   "title": "Sennheiser HD 550 Open Back Wired Over-Ear Headphones",
-  "rrp": 399,
+  "rrp": 479,
   "points": [
     {
       "date": "2026-11-28",
@@ -42,6 +42,14 @@
       },
       "bestPrice": 299,
       "rrp": 399
+    },
+    {
+      "date": "2026-12-24",
+      "prices": {
+        "jbhifi": 349
+      },
+      "bestPrice": 349,
+      "rrp": 479
     }
   ]
 }

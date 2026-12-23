@@ -1,6 +1,6 @@
 {
   "id": "audio-technica-ataths300btbk",
-  "title": "Audio-Technica ATH-S300BT Wireless Noise-Cancelling Over-Ear Headphones (Black)",
+  "title": "Audio Technica Noise Cancelling Headphones",
   "rrp": 249,
   "points": [
     {
@@ -185,6 +185,15 @@
     },
     {
       "date": "2026-12-23",
+      "prices": {
+        "jbhifi": 149,
+        "goodguys": 149
+      },
+      "bestPrice": 149,
+      "rrp": 249
+    },
+    {
+      "date": "2026-12-24",
       "prices": {
         "jbhifi": 149,
         "goodguys": 149

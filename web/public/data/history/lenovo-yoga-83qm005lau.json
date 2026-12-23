@@ -1,7 +1,7 @@
 {
   "id": "lenovo-yoga-83qm005lau",
   "title": "Lenovo Yoga Slim 7 14\" WUXGA Copilot+ AI PC Laptop (Intel Core Ultra 7 - 355)[512GB/16GB]",
-  "rrp": 2249,
+  "rrp": 2699,
   "points": [
     {
       "date": "2026-11-28",
@@ -42,6 +42,14 @@
       },
       "bestPrice": 1697,
       "rrp": 2249
+    },
+    {
+      "date": "2026-12-24",
+      "prices": {
+        "jbhifi": 1799
+      },
+      "bestPrice": 1799,
+      "rrp": 2699
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "id": "lenovo-83hx00f6au",
-  "title": "NB IPS5 14AKP10 AI_R7 24G 1T 11H",
-  "rrp": 2629,
+  "title": "Lenovo IdeaPad Slim 5 14\" WUXGA Laptop (AMD Ryzen AI 7 - 350)[1TB/24GB]",
+  "rrp": 2899,
   "points": [
     {
       "date": "2026-11-29",
@@ -146,6 +146,14 @@
       },
       "bestPrice": 1899,
       "rrp": 2629
+    },
+    {
+      "date": "2026-12-24",
+      "prices": {
+        "jbhifi": 1799
+      },
+      "bestPrice": 1799,
+      "rrp": 2899
     }
   ]
 }

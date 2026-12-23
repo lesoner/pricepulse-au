@@ -1,7 +1,7 @@
 {
   "id": "ffalcon-ff75u65",
-  "title": "FFALCON 75\" U65 LED Google TV 2025",
-  "rrp": 899,
+  "title": "FFalcon 75\" U65 LED Google TV [2025]",
+  "rrp": 999,
   "points": [
     {
       "date": "2026-11-28",
@@ -47,6 +47,15 @@
       },
       "bestPrice": 885,
       "rrp": 899
+    },
+    {
+      "date": "2026-12-24",
+      "prices": {
+        "jbhifi": 899,
+        "goodguys": 899
+      },
+      "bestPrice": 899,
+      "rrp": 999
     }
   ]
 }

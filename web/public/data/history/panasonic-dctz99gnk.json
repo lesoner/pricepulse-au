@@ -1,7 +1,7 @@
 {
   "id": "panasonic-dctz99gnk",
-  "title": "Panasonic LUMIX TZ99 - Black Digital Compact Camera",
-  "rrp": 999,
+  "title": "Panasonic LUMIX TZ99 30x Zoom Compact Camera (Black)",
+  "rrp": 899,
   "points": [
     {
       "date": "2026-12-16",
@@ -38,6 +38,15 @@
       },
       "bestPrice": 899,
       "rrp": 999
+    },
+    {
+      "date": "2026-12-24",
+      "prices": {
+        "camerahouse": 799,
+        "jbhifi": 799
+      },
+      "bestPrice": 799,
+      "rrp": 899
     }
   ]
 }

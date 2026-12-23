@@ -1,7 +1,7 @@
 {
   "id": "hp-d6fe3pa",
   "title": "HP 15.6\" AMD Ryzen 5 8GB 512GB Laptop",
-  "rrp": 1299,
+  "rrp": 1499,
   "points": [
     {
       "date": "2026-11-28",
@@ -218,6 +218,15 @@
       },
       "bestPrice": 919,
       "rrp": 1299
+    },
+    {
+      "date": "2026-12-24",
+      "prices": {
+        "goodguys": 919,
+        "jbhifi": 929
+      },
+      "bestPrice": 919,
+      "rrp": 1499
     }
   ]
 }

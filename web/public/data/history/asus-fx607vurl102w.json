@@ -1,6 +1,6 @@
 {
   "id": "asus-fx607vurl102w",
-  "title": "ASUS TUF F16 16\" WUXGA 144Hz Gaming Laptop (Intel Core 5 - 210H)[GeForce RTX 4050]",
+  "title": "ASUS TUF Gaming F16 16\" WUXGA 144Hz Gaming Laptop (Intel Core 5 - 210H)[GeForce RTX 4050]",
   "rrp": 2699,
   "points": [
     {
@@ -41,6 +41,14 @@
         "jbhifi": 1349
       },
       "bestPrice": 1349,
+      "rrp": 2699
+    },
+    {
+      "date": "2026-12-24",
+      "prices": {
+        "jbhifi": 1485
+      },
+      "bestPrice": 1485,
       "rrp": 2699
     }
   ]

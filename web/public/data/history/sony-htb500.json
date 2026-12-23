@@ -1,6 +1,6 @@
 {
   "id": "sony-htb500",
-  "title": "Sony Bravia Theatre Bar 5 Soundbar",
+  "title": "Sony BRAVIA Theatre Bar 5 Soundbar",
   "rrp": 599,
   "points": [
     {
@@ -109,6 +109,15 @@
         "goodguys": 499
       },
       "bestPrice": 499,
+      "rrp": 599
+    },
+    {
+      "date": "2026-12-24",
+      "prices": {
+        "jbhifi": 399,
+        "goodguys": 399
+      },
+      "bestPrice": 399,
       "rrp": 599
     }
   ]

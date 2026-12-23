@@ -1,7 +1,7 @@
 {
   "id": "dell-570bbpj",
   "title": "Dell Wireless Mouse (Black)",
-  "rrp": 22,
+  "rrp": 18,
   "points": [
     {
       "date": "2026-11-28",
@@ -52,6 +52,16 @@
       },
       "bestPrice": 12,
       "rrp": 22
+    },
+    {
+      "date": "2026-12-24",
+      "prices": {
+        "goodguys": 12,
+        "mwave": 20.88,
+        "jbhifi": 22
+      },
+      "bestPrice": 12,
+      "rrp": 18
     }
   ]
 }

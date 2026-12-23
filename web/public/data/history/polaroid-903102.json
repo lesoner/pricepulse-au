@@ -1,7 +1,7 @@
 {
   "id": "polaroid-903102",
   "title": "Polaroid Go Generation 3 Instant Camera (Teal)",
-  "rrp": 159.95,
+  "rrp": 139,
   "points": [
     {
       "date": "2026-12-03",
@@ -212,6 +212,16 @@
       },
       "bestPrice": 117,
       "rrp": 159.95
+    },
+    {
+      "date": "2026-12-24",
+      "prices": {
+        "jbhifi": 117,
+        "officeworks": 119,
+        "teds": 159.95
+      },
+      "bestPrice": 117,
+      "rrp": 139
     }
   ]
 }

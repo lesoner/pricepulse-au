@@ -1,7 +1,7 @@
 {
   "id": "polaroid-907488",
   "title": "Polaroid Go Generation 3 Pokémon Instant Camera - Pikachu Edition",
-  "rrp": 159.95,
+  "rrp": 159,
   "points": [
     {
       "date": "2026-12-03",
@@ -191,6 +191,15 @@
       },
       "bestPrice": 137,
       "rrp": 159.95
+    },
+    {
+      "date": "2026-12-24",
+      "prices": {
+        "jbhifi": 137,
+        "teds": 159.95
+      },
+      "bestPrice": 137,
+      "rrp": 159
     }
   ]
 }

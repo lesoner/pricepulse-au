@@ -1,7 +1,7 @@
 {
   "id": "razer-rz0104870100",
   "title": "Razer Basilisk V3 X HyperSpeed Wireless Ergonomic Gaming Mouse",
-  "rrp": 129,
+  "rrp": 125,
   "points": [
     {
       "date": "2026-12-07",
@@ -185,6 +185,16 @@
       },
       "bestPrice": 99,
       "rrp": 129
+    },
+    {
+      "date": "2026-12-24",
+      "prices": {
+        "jbhifi": 99,
+        "mwave": 119,
+        "ple": 119
+      },
+      "bestPrice": 99,
+      "rrp": 125
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "id": "panasonic-dctz99gns",
   "title": "Panasonic LUMIX TZ99 30x Zoom Compact Camera (Silver)",
-  "rrp": 999,
+  "rrp": 848,
   "points": [
     {
       "date": "2026-11-28",
@@ -29,6 +29,15 @@
       },
       "bestPrice": 848,
       "rrp": 999
+    },
+    {
+      "date": "2026-12-24",
+      "prices": {
+        "camerahouse": 799,
+        "jbhifi": 799
+      },
+      "bestPrice": 799,
+      "rrp": 848
     }
   ]
 }

@@ -283,6 +283,17 @@
       },
       "bestPrice": 368,
       "rrp": 549
+    },
+    {
+      "date": "2026-12-24",
+      "prices": {
+        "mwave": 368,
+        "officeworks": 368,
+        "jbhifi": 369,
+        "goodguys": 369
+      },
+      "bestPrice": 368,
+      "rrp": 549
     }
   ]
 }

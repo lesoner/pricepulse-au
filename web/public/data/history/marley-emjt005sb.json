@@ -1,7 +1,7 @@
 {
   "id": "marley-emjt005sb",
   "title": "Marley Stir It Up Wireless 2 Turntable",
-  "rrp": 379,
+  "rrp": 499,
   "points": [
     {
       "date": "2026-12-03",
@@ -191,6 +191,15 @@
       },
       "bestPrice": 246,
       "rrp": 379
+    },
+    {
+      "date": "2026-12-24",
+      "prices": {
+        "jbhifi": 246,
+        "goodguys": 299
+      },
+      "bestPrice": 246,
+      "rrp": 499
     }
   ]
 }

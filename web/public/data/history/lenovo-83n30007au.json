@@ -1,7 +1,7 @@
 {
   "id": "lenovo-83n30007au",
-  "title": "[Outlet] New - IdeaPad Slim 3x (15\", Gen 10) Snapdragon",
-  "rrp": 1799,
+  "title": "Lenovo IdeaPad Slim 3 15.3\" Copilot+ PC 16GB 512GB Laptop",
+  "rrp": 1299,
   "points": [
     {
       "date": "2026-11-28",
@@ -70,6 +70,15 @@
       },
       "bestPrice": 719.6,
       "rrp": 1799
+    },
+    {
+      "date": "2026-12-24",
+      "prices": {
+        "jbhifi": 769,
+        "goodguys": 1099
+      },
+      "bestPrice": 769,
+      "rrp": 1299
     }
   ]
 }

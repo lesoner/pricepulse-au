@@ -1,6 +1,6 @@
 {
   "id": "samsung-smx620nzaaxsa",
-  "title": "Galaxy Tab S10 FE+ Wi-Fi",
+  "title": "Samsung Galaxy Tab S10 FE+ 13.1\" Wi-Fi 128GB (Grey)",
   "rrp": 1099,
   "points": [
     {
@@ -67,6 +67,17 @@
         "goodguys": 1099
       },
       "bestPrice": 657,
+      "rrp": 1099
+    },
+    {
+      "date": "2026-12-24",
+      "prices": {
+        "jbhifi": 799,
+        "samsung": 899,
+        "goodguys": 899,
+        "officeworks": 1097
+      },
+      "bestPrice": 799,
       "rrp": 1099
     }
   ]

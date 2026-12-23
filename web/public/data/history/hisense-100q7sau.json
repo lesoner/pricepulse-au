@@ -1,6 +1,6 @@
 {
   "id": "hisense-100q7sau",
-  "title": "Hisense 100\" Q7SAU 4K Hi-QLED Smart TV [2026]",
+  "title": "Hisense 100\" Q7SAU 4K Hi-QLED 144Hz Smart TV 2026",
   "rrp": 4995,
   "points": [
     {
@@ -233,6 +233,15 @@
       "prices": {
         "jbhifi": 2445,
         "goodguys": 2445
+      },
+      "bestPrice": 2445,
+      "rrp": 4995
+    },
+    {
+      "date": "2026-12-24",
+      "prices": {
+        "goodguys": 2445,
+        "jbhifi": 2474
       },
       "bestPrice": 2445,
       "rrp": 4995

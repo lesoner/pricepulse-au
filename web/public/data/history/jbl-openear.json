@@ -1,7 +1,7 @@
 {
   "id": "jbl-openear",
   "title": "JBL Sense Lite TWS Open-Ear Headphones (Black)",
-  "rrp": 169,
+  "rrp": 199,
   "points": [
     {
       "date": "2026-11-28",
@@ -314,6 +314,18 @@
       },
       "bestPrice": 69,
       "rrp": 169
+    },
+    {
+      "date": "2026-12-24",
+      "prices": {
+        "centrecom": 69,
+        "mwave": 69,
+        "jbhifi": 119,
+        "officeworks": 119,
+        "goodguys": 119
+      },
+      "bestPrice": 69,
+      "rrp": 199
     }
   ]
 }

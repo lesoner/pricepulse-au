@@ -1,6 +1,6 @@
 {
   "id": "samsung-smx626bzaeats",
-  "title": "Galaxy Tab S10 FE+ 5G",
+  "title": "Samsung Galaxy Tab S10 FE+ 13.1\" 5G 256GB (Grey)",
   "rrp": 1499,
   "points": [
     {
@@ -67,6 +67,16 @@
         "jbhifi": 1499
       },
       "bestPrice": 897,
+      "rrp": 1499
+    },
+    {
+      "date": "2026-12-24",
+      "prices": {
+        "jbhifi": 1199,
+        "goodguys": 1249,
+        "officeworks": 1447
+      },
+      "bestPrice": 1199,
       "rrp": 1499
     }
   ]
