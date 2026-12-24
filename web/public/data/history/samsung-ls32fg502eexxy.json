@@ -140,12 +140,11 @@
     {
       "date": "2026-12-25",
       "prices": {
-        "mwave": 279,
         "pccasegear": 349,
         "samsung": 349,
         "jbhifi": 479
       },
-      "bestPrice": 279,
+      "bestPrice": 349,
       "rrp": 599
     }
   ]

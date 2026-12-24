@@ -32,6 +32,16 @@
       },
       "bestPrice": 999,
       "rrp": 1599
+    },
+    {
+      "date": "2026-12-25",
+      "prices": {
+        "ple": 999,
+        "mwave": 1549,
+        "officeworks": 1599
+      },
+      "bestPrice": 999,
+      "rrp": 1599
     }
   ]
 }
