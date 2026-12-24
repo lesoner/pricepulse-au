@@ -83,12 +83,11 @@
     {
       "date": "2026-12-24",
       "prices": {
-        "mwave": 39,
         "jbhifi": 48,
         "officeworks": 48,
         "goodguys": 59
       },
-      "bestPrice": 39,
+      "bestPrice": 48,
       "rrp": 59
     }
   ]
