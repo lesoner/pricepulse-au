@@ -1,6 +1,6 @@
 {
   "id": "samsung-smr540nzwaxsa",
-  "title": "Samsung Galaxy Buds4 - White",
+  "title": "Galaxy Buds4",
   "rrp": 299,
   "points": [
     {
@@ -241,6 +241,17 @@
         "jbhifi": 194,
         "goodguys": 194,
         "samsung": 209.3
+      },
+      "bestPrice": 168,
+      "rrp": 299
+    },
+    {
+      "date": "2026-12-25",
+      "prices": {
+        "officeworks": 168,
+        "samsung": 209.3,
+        "jbhifi": 299,
+        "goodguys": 299
       },
       "bestPrice": 168,
       "rrp": 299

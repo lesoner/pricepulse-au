@@ -1,6 +1,6 @@
 {
   "id": "samsung-smx520nzaaxsa",
-  "title": "Samsung Galaxy Tab S10 FE 10.9\" Wi-Fi 128GB (Grey)",
+  "title": "Galaxy Tab S10 FE Wi-Fi",
   "rrp": 849,
   "points": [
     {
@@ -164,6 +164,17 @@
         "samsung": 649,
         "goodguys": 649,
         "officeworks": 847
+      },
+      "bestPrice": 649,
+      "rrp": 849
+    },
+    {
+      "date": "2026-12-25",
+      "prices": {
+        "samsung": 649,
+        "officeworks": 847,
+        "jbhifi": 849,
+        "goodguys": 849
       },
       "bestPrice": 649,
       "rrp": 849

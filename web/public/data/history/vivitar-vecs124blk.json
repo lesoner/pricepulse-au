@@ -1,7 +1,7 @@
 {
   "id": "vivitar-vecs124blk",
   "title": "Vivitar Popsnap Digital Camera - Black",
-  "rrp": 149,
+  "rrp": 69,
   "points": [
     {
       "date": "2026-11-28",
@@ -272,6 +272,15 @@
       },
       "bestPrice": 49,
       "rrp": 149
+    },
+    {
+      "date": "2026-12-25",
+      "prices": {
+        "officeworks": 49,
+        "goodguys": 49
+      },
+      "bestPrice": 49,
+      "rrp": 69
     }
   ]
 }

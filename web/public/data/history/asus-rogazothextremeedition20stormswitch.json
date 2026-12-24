@@ -10,6 +10,14 @@
       },
       "bestPrice": 899,
       "rrp": 999
+    },
+    {
+      "date": "2026-12-25",
+      "prices": {
+        "ple": 899
+      },
+      "bestPrice": 899,
+      "rrp": 999
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "id": "kodak-rk0501",
-  "title": "Kodak Snapic A1 35mm Film Camera (Rhino Grey)",
+  "title": "Kodak Snapic A1 35mm Film Camera - Rhino Grey",
   "rrp": 199,
   "points": [
     {
@@ -241,6 +241,16 @@
         "teds": 179.95
       },
       "bestPrice": 147,
+      "rrp": 199
+    },
+    {
+      "date": "2026-12-25",
+      "prices": {
+        "camerahouse": 179,
+        "teds": 179.95,
+        "jbhifi": 199
+      },
+      "bestPrice": 179,
       "rrp": 199
     }
   ]

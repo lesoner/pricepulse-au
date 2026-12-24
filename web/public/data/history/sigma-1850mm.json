@@ -1,7 +1,7 @@
 {
   "id": "sigma-1850mm",
   "title": "Sigma 18-50mm f/2.8 DC DN Contemporary Lens - Sony E-Mount",
-  "rrp": 649,
+  "rrp": 699.95,
   "points": [
     {
       "date": "2026-12-21",
@@ -38,6 +38,15 @@
       },
       "bestPrice": 499.95,
       "rrp": 649
+    },
+    {
+      "date": "2026-12-25",
+      "prices": {
+        "camerahouse": 569,
+        "teds": 594.96
+      },
+      "bestPrice": 569,
+      "rrp": 699.95
     }
   ]
 }

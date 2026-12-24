@@ -1,6 +1,6 @@
 {
   "id": "tcl-a65k",
-  "title": "TCL 3.1.2 Ch Soundbar with Audio by Bang & Olufsen",
+  "title": "TCL A65K 3.1.2 Ch 460W Soundbar with Audio by Bang & Olufsen",
   "rrp": 599,
   "points": [
     {
@@ -113,6 +113,15 @@
     },
     {
       "date": "2026-12-24",
+      "prices": {
+        "jbhifi": 499,
+        "goodguys": 499
+      },
+      "bestPrice": 499,
+      "rrp": 599
+    },
+    {
+      "date": "2026-12-25",
       "prices": {
         "jbhifi": 499,
         "goodguys": 499

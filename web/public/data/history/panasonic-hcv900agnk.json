@@ -1,7 +1,7 @@
 {
   "id": "panasonic-hcv900agnk",
-  "title": "Panasonic V900A Full HD Wide Angle 24x Zoom Camcorder",
-  "rrp": 899,
+  "title": "Panasonic HC-V900A Full HD Camcorder",
+  "rrp": 899.95,
   "points": [
     {
       "date": "2026-11-28",
@@ -245,6 +245,16 @@
       },
       "bestPrice": 549,
       "rrp": 899
+    },
+    {
+      "date": "2026-12-25",
+      "prices": {
+        "camerahouse": 549,
+        "teds": 599.95,
+        "jbhifi": 799
+      },
+      "bestPrice": 549,
+      "rrp": 899.95
     }
   ]
 }

@@ -119,6 +119,15 @@
       },
       "bestPrice": 499,
       "rrp": 599.95
+    },
+    {
+      "date": "2026-12-25",
+      "prices": {
+        "camerahouse": 499,
+        "teds": 509.96
+      },
+      "bestPrice": 499,
+      "rrp": 599.95
     }
   ]
 }
