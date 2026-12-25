@@ -1,7 +1,7 @@
 {
   "id": "lenovo-22alcto1wwau5",
   "title": "T14AMDG7_22AL_AU_C2_2CD",
-  "rrp": 2389,
+  "rrp": 2409,
   "points": [
     {
       "date": "2026-12-18",
@@ -10,6 +10,14 @@
       },
       "bestPrice": 1956,
       "rrp": 2389
+    },
+    {
+      "date": "2026-12-25",
+      "prices": {
+        "lenovo": 1976
+      },
+      "bestPrice": 1976,
+      "rrp": 2409
     }
   ]
 }

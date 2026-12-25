@@ -60,7 +60,8 @@
     {
       "date": "2026-12-25",
       "prices": {
-        "goodguys": 45
+        "goodguys": 45,
+        "mwave": 48
       },
       "bestPrice": 45,
       "rrp": 69
