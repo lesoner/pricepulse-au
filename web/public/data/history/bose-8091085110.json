@@ -1,7 +1,7 @@
 {
   "id": "bose-8091085110",
   "title": "Bose Bass Module 700",
-  "rrp": 1199,
+  "rrp": 1194,
   "points": [
     {
       "date": "2026-11-28",
@@ -47,6 +47,15 @@
       },
       "bestPrice": 948,
       "rrp": 1199
+    },
+    {
+      "date": "2026-12-26",
+      "prices": {
+        "goodguys": 828,
+        "jbhifi": 899
+      },
+      "bestPrice": 828,
+      "rrp": 1194
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "id": "hyperx-896455",
   "title": "HyperX Cloud Stinger 3 Wireless Gaming Headset (Black)",
-  "rrp": 159,
+  "rrp": 129,
   "points": [
     {
       "date": "2026-12-03",
@@ -151,11 +151,11 @@
       "prices": {
         "mwave": 57,
         "centrecom": 59,
-        "ple": 119,
-        "jbhifi": 120
+        "jbhifi": 120,
+        "ple": 159
       },
       "bestPrice": 57,
-      "rrp": 159
+      "rrp": 129
     }
   ]
 }

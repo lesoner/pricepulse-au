@@ -1,7 +1,7 @@
 {
   "id": "lenovo-83jq000dau",
   "title": "Lenovo Yoga 7 14\" Copilot+ Core Ultra 5 16GB 512GB 2-in-1 Laptop",
-  "rrp": 2199,
+  "rrp": 1899,
   "points": [
     {
       "date": "2026-11-28",
@@ -78,13 +78,12 @@
     {
       "date": "2026-12-26",
       "prices": {
-        "goodguys": 1399,
-        "officeworks": 1497,
-        "jbhifi": 1649,
-        "mwave": 3113.95
+        "jbhifi": 1399,
+        "officeworks": 1399,
+        "goodguys": 1399
       },
       "bestPrice": 1399,
-      "rrp": 2199
+      "rrp": 1899
     }
   ]
 }

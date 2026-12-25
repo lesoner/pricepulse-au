@@ -1,7 +1,7 @@
 {
   "id": "lenovo-83sx000mau",
   "title": "Lenovo Chrome 14M8911 14\" WUXGA Touch Chromebook (MTK540)[128GB/8GB]",
-  "rrp": 799,
+  "rrp": 649,
   "points": [
     {
       "date": "2026-11-28",
@@ -146,12 +146,12 @@
     {
       "date": "2026-12-26",
       "prices": {
+        "jbhifi": 449,
         "goodguys": 449,
-        "officeworks": 467,
-        "jbhifi": 495
+        "officeworks": 467
       },
       "bestPrice": 449,
-      "rrp": 799
+      "rrp": 649
     }
   ]
 }

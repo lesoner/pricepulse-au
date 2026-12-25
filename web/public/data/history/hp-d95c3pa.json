@@ -295,11 +295,11 @@
     {
       "date": "2026-12-26",
       "prices": {
+        "officeworks": 1297,
         "goodguys": 1399,
-        "officeworks": 1447,
         "mwave": 2783
       },
-      "bestPrice": 1399,
+      "bestPrice": 1297,
       "rrp": 1999
     }
   ]
