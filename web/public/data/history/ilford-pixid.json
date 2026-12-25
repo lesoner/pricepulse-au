@@ -1,6 +1,6 @@
 {
   "id": "ilford-pixid",
-  "title": "Ilford PIXI-D Digital Camera - Blue",
+  "title": "Ilford PIXI-D Digital Camera - Pink",
   "rrp": 99.95,
   "points": [
     {
@@ -81,6 +81,16 @@
         "camerahouse": 119.95
       },
       "bestPrice": 59.95,
+      "rrp": 99.95
+    },
+    {
+      "date": "2026-12-26",
+      "prices": {
+        "teds": 79.95,
+        "jbhifi": 99,
+        "camerahouse": 119.95
+      },
+      "bestPrice": 79.95,
       "rrp": 99.95
     }
   ]

@@ -1,7 +1,7 @@
 {
   "id": "hyperx-896381",
   "title": "HyperX Origins 2 1800 Mechanical Gaming Keyboard",
-  "rrp": 219,
+  "rrp": 169,
   "points": [
     {
       "date": "2026-11-28",
@@ -65,6 +65,15 @@
       },
       "bestPrice": 169,
       "rrp": 219
+    },
+    {
+      "date": "2026-12-26",
+      "prices": {
+        "jbhifi": 155,
+        "officeworks": 155
+      },
+      "bestPrice": 155,
+      "rrp": 169
     }
   ]
 }

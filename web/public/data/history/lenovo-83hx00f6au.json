@@ -163,6 +163,15 @@
       },
       "bestPrice": 1799,
       "rrp": 2899
+    },
+    {
+      "date": "2026-12-26",
+      "prices": {
+        "jbhifi": 1799,
+        "lenovo": 1899
+      },
+      "bestPrice": 1799,
+      "rrp": 2899
     }
   ]
 }

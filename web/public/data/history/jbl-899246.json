@@ -1,7 +1,7 @@
 {
   "id": "jbl-899246",
   "title": "JBL PartyBox On The Go 2 Plus with EasySing AI Karaoke Mics (Black)",
-  "rrp": 599,
+  "rrp": 449,
   "points": [
     {
       "date": "2026-11-28",
@@ -226,6 +226,14 @@
       },
       "bestPrice": 449,
       "rrp": 599
+    },
+    {
+      "date": "2026-12-26",
+      "prices": {
+        "jbhifi": 399
+      },
+      "bestPrice": 399,
+      "rrp": 449
     }
   ]
 }

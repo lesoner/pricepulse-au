@@ -133,6 +133,15 @@
       },
       "bestPrice": 599,
       "rrp": 799
+    },
+    {
+      "date": "2026-12-26",
+      "prices": {
+        "pccasegear": 599,
+        "samsung": 599
+      },
+      "bestPrice": 599,
+      "rrp": 799
     }
   ]
 }
