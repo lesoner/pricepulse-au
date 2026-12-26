@@ -74,6 +74,15 @@
       },
       "bestPrice": 1199,
       "rrp": 1599
+    },
+    {
+      "date": "2026-12-27",
+      "prices": {
+        "jbhifi": 1199,
+        "goodguys": 1399
+      },
+      "bestPrice": 1199,
+      "rrp": 1599
     }
   ]
 }

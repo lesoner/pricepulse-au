@@ -142,6 +142,16 @@
       },
       "bestPrice": 949,
       "rrp": 1349
+    },
+    {
+      "date": "2026-12-27",
+      "prices": {
+        "centrecom": 949,
+        "jbhifi": 999,
+        "ple": 1299
+      },
+      "bestPrice": 949,
+      "rrp": 1349
     }
   ]
 }

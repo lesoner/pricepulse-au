@@ -62,6 +62,16 @@
       },
       "bestPrice": 997,
       "rrp": 1869
+    },
+    {
+      "date": "2026-12-27",
+      "prices": {
+        "officeworks": 997,
+        "lenovo-outlet": 1214.85,
+        "jbhifi": 1499
+      },
+      "bestPrice": 997,
+      "rrp": 1869
     }
   ]
 }

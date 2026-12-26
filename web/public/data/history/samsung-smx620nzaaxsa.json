@@ -101,6 +101,17 @@
       },
       "bestPrice": 799,
       "rrp": 1099
+    },
+    {
+      "date": "2026-12-27",
+      "prices": {
+        "jbhifi": 799,
+        "officeworks": 799,
+        "samsung": 899,
+        "goodguys": 899
+      },
+      "bestPrice": 799,
+      "rrp": 1099
     }
   ]
 }

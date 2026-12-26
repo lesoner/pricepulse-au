@@ -50,6 +50,14 @@
       },
       "bestPrice": 4699,
       "rrp": 5599
+    },
+    {
+      "date": "2026-12-27",
+      "prices": {
+        "camerahouse": 4699
+      },
+      "bestPrice": 4699,
+      "rrp": 5599
     }
   ]
 }
