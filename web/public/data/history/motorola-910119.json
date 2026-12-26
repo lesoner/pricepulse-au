@@ -1,7 +1,7 @@
 {
   "id": "motorola-910119",
   "title": "moto g37 5G 128GB (PANTONE Impenetrable)",
-  "rrp": 399,
+  "rrp": 229,
   "points": [
     {
       "date": "2026-11-28",
@@ -51,6 +51,14 @@
       },
       "bestPrice": 197,
       "rrp": 399
+    },
+    {
+      "date": "2026-12-26",
+      "prices": {
+        "jbhifi": 198
+      },
+      "bestPrice": 198,
+      "rrp": 229
     }
   ]
 }

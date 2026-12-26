@@ -1,7 +1,7 @@
 {
   "id": "google-ga12138ca",
   "title": "Google Pixel 11 Pro 5G 512GB (Olive)",
-  "rrp": 2049,
+  "rrp": 1647,
   "points": [
     {
       "date": "2026-11-28",
@@ -56,6 +56,15 @@
       },
       "bestPrice": 1547,
       "rrp": 2049
+    },
+    {
+      "date": "2026-12-26",
+      "prices": {
+        "jbhifi": 1598,
+        "officeworks": 1647
+      },
+      "bestPrice": 1598,
+      "rrp": 1647
     }
   ]
 }

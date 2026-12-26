@@ -1,7 +1,7 @@
 {
   "id": "honor-x9dgd",
   "title": "HONOR X9d 5G 256GB (Sunrise Gold)",
-  "rrp": 699,
+  "rrp": 599,
   "points": [
     {
       "date": "2026-11-28",
@@ -128,11 +128,11 @@
     {
       "date": "2026-12-26",
       "prices": {
-        "officeworks": 597,
-        "jbhifi": 599
+        "jbhifi": 498,
+        "officeworks": 597
       },
-      "bestPrice": 597,
-      "rrp": 699
+      "bestPrice": 498,
+      "rrp": 599
     }
   ]
 }
