@@ -1,7 +1,7 @@
 {
   "id": "kodak-fz45wh",
-  "title": "Kodak Pixpro FZ45 Digital Compact Camera (White)",
-  "rrp": 178,
+  "title": "Kodak PIXPRO FZ45 Friendly Zoom Camera - White",
+  "rrp": 220,
   "points": [
     {
       "date": "2026-11-28",
@@ -52,6 +52,16 @@
       },
       "bestPrice": 148,
       "rrp": 178
+    },
+    {
+      "date": "2026-12-27",
+      "prices": {
+        "officeworks": 178,
+        "camerahouse": 199,
+        "jbhifi": 219
+      },
+      "bestPrice": 178,
+      "rrp": 220
     }
   ]
 }
