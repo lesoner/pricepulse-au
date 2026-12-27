@@ -181,6 +181,15 @@
       },
       "bestPrice": 249,
       "rrp": 329
+    },
+    {
+      "date": "2026-12-28",
+      "prices": {
+        "mwave": 249,
+        "ple": 249
+      },
+      "bestPrice": 249,
+      "rrp": 329
     }
   ]
 }

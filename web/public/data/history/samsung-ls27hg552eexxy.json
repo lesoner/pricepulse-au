@@ -59,6 +59,16 @@
       },
       "bestPrice": 199,
       "rrp": 249
+    },
+    {
+      "date": "2026-12-28",
+      "prices": {
+        "mwave": 199,
+        "pccasegear": 199,
+        "samsung": 199
+      },
+      "bestPrice": 199,
+      "rrp": 249
     }
   ]
 }

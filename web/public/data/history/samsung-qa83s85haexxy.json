@@ -252,6 +252,16 @@
       },
       "bestPrice": 5495,
       "rrp": 6495
+    },
+    {
+      "date": "2026-12-28",
+      "prices": {
+        "jbhifi": 5495,
+        "goodguys": 5495,
+        "samsung": 6499
+      },
+      "bestPrice": 5495,
+      "rrp": 6495
     }
   ]
 }
