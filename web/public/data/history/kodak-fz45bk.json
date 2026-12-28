@@ -1,7 +1,7 @@
 {
   "id": "kodak-fz45bk",
-  "title": "Kodak Pixpro FZ45 Digital Compact Camera (Black)",
-  "rrp": 178,
+  "title": "Kodak PIXPRO FZ45 Friendly Zoom Camera - Black",
+  "rrp": 220,
   "points": [
     {
       "date": "2026-11-28",
@@ -52,6 +52,16 @@
       },
       "bestPrice": 148,
       "rrp": 178
+    },
+    {
+      "date": "2026-12-29",
+      "prices": {
+        "officeworks": 148,
+        "camerahouse": 199,
+        "jbhifi": 219
+      },
+      "bestPrice": 148,
+      "rrp": 220
     }
   ]
 }

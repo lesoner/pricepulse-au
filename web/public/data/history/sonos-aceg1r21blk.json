@@ -1,6 +1,6 @@
 {
   "id": "sonos-aceg1r21blk",
-  "title": "Sonos Ace Active Noise Cancelling Over-Ear Headphones (Black)",
+  "title": "Sonos Ace Noise Cancelling Headphones",
   "rrp": 599,
   "points": [
     {
@@ -280,6 +280,15 @@
         "goodguys": 299
       },
       "bestPrice": 248,
+      "rrp": 599
+    },
+    {
+      "date": "2026-12-29",
+      "prices": {
+        "jbhifi": 299,
+        "goodguys": 299
+      },
+      "bestPrice": 299,
       "rrp": 599
     }
   ]
