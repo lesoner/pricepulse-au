@@ -1,7 +1,7 @@
 {
   "id": "hp-d3xj8pa",
   "title": "HP 15.6\" Athlon 8GB 256GB Laptop",
-  "rrp": 1199,
+  "rrp": 899,
   "points": [
     {
       "date": "2026-11-28",
@@ -276,11 +276,10 @@
       "date": "2026-12-28",
       "prices": {
         "jbhifi": 599,
-        "goodguys": 599,
-        "centrecom": 1099
+        "goodguys": 599
       },
       "bestPrice": 599,
-      "rrp": 1199
+      "rrp": 899
     }
   ]
 }

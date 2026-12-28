@@ -379,13 +379,13 @@
     {
       "date": "2026-12-28",
       "prices": {
+        "mwave": 402.3,
         "officeworks": 447,
         "jbhifi": 499,
         "goodguys": 499,
-        "mwave": 629,
         "ple": 699
       },
-      "bestPrice": 447,
+      "bestPrice": 402.3,
       "rrp": 699
     }
   ]
