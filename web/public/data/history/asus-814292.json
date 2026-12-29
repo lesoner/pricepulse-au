@@ -118,6 +118,7 @@
       "date": "2026-12-29",
       "prices": {
         "ple": 365,
+        "centrecom": 369,
         "jbhifi": 379
       },
       "bestPrice": 365,
