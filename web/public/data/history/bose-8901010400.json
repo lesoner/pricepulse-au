@@ -271,6 +271,14 @@
       },
       "bestPrice": 499,
       "rrp": 699
+    },
+    {
+      "date": "2026-12-30",
+      "prices": {
+        "goodguys": 499
+      },
+      "bestPrice": 499,
+      "rrp": 699
     }
   ]
 }
