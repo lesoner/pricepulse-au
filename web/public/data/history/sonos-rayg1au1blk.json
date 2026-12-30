@@ -1,6 +1,6 @@
 {
   "id": "sonos-rayg1au1blk",
-  "title": "Sonos Ray Soundbar (Black)",
+  "title": "Sonos Ray",
   "rrp": 349,
   "points": [
     {
@@ -253,6 +253,15 @@
         "goodguys": 279
       },
       "bestPrice": 277,
+      "rrp": 349
+    },
+    {
+      "date": "2026-12-30",
+      "prices": {
+        "jbhifi": 279,
+        "goodguys": 279
+      },
+      "bestPrice": 279,
       "rrp": 349
     }
   ]

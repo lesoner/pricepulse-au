@@ -1,7 +1,7 @@
 {
   "id": "samsung-qa75qn80hawxxy",
   "title": "Samsung 75\" QN80H NEO QLED 4K Mini LED Smart AI TV [2026]",
-  "rrp": 2995,
+  "rrp": 2999,
   "points": [
     {
       "date": "2026-11-28",
@@ -185,11 +185,12 @@
     {
       "date": "2026-12-30",
       "prices": {
+        "samsung": 2491,
         "jbhifi": 2495,
         "goodguys": 2495
       },
-      "bestPrice": 2495,
-      "rrp": 2995
+      "bestPrice": 2491,
+      "rrp": 2999
     }
   ]
 }

@@ -358,11 +358,12 @@
     {
       "date": "2026-12-30",
       "prices": {
+        "mwave": 113,
         "officeworks": 126,
         "jbhifi": 127,
         "goodguys": 129
       },
-      "bestPrice": 126,
+      "bestPrice": 113,
       "rrp": 229
     }
   ]

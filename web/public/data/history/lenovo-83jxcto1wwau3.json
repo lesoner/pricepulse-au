@@ -1,7 +1,7 @@
 {
   "id": "lenovo-83jxcto1wwau3",
   "title": "YGS714ILL10_AU_2CD_C1",
-  "rrp": 2199,
+  "rrp": 2349,
   "points": [
     {
       "date": "2026-11-28",
@@ -262,10 +262,10 @@
     {
       "date": "2026-12-30",
       "prices": {
-        "lenovo": 1599
+        "lenovo": 1749
       },
-      "bestPrice": 1599,
-      "rrp": 2199
+      "bestPrice": 1749,
+      "rrp": 2349
     }
   ]
 }

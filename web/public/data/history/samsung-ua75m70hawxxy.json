@@ -1,7 +1,7 @@
 {
   "id": "samsung-ua75m70hawxxy",
   "title": "Samsung 75\" M70H Mini LED 4K Smart AI TV [2026]",
-  "rrp": 1695,
+  "rrp": 1699,
   "points": [
     {
       "date": "2026-11-28",
@@ -248,12 +248,12 @@
     {
       "date": "2026-12-30",
       "prices": {
+        "samsung": 1233,
         "goodguys": 1233,
-        "jbhifi": 1242,
-        "samsung": 1699
+        "jbhifi": 1242
       },
       "bestPrice": 1233,
-      "rrp": 1695
+      "rrp": 1699
     }
   ]
 }
