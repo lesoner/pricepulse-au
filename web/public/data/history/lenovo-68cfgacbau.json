@@ -1,6 +1,6 @@
 {
   "id": "lenovo-68cfgacbau",
-  "title": "Lenovo Legion Pro LP 27Q-10 27\" QHD 280Hz OLED Gaming Monitor",
+  "title": "Lenovo Legion Pro 27Q-10 27\" QHD OLED Gaming Monitor",
   "rrp": 899,
   "points": [
     {
@@ -224,6 +224,18 @@
         "jbhifi": 699,
         "lenovo": 699,
         "goodguys": 699
+      },
+      "bestPrice": 697,
+      "rrp": 899
+    },
+    {
+      "date": "2026-12-31",
+      "prices": {
+        "officeworks": 697,
+        "centrecom": 699,
+        "lenovo": 699,
+        "goodguys": 699,
+        "jbhifi": 899
       },
       "bestPrice": 697,
       "rrp": 899

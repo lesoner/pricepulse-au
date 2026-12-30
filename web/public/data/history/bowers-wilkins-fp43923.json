@@ -1,6 +1,6 @@
 {
   "id": "bowers-wilkins-fp43923",
-  "title": "Bowers & Wilkins 606S3 Bookshelf Speakers (Oak)",
+  "title": "Bowers & Wilkins 606S3 Bookshelf Speakers",
   "rrp": 1499,
   "points": [
     {
@@ -165,6 +165,14 @@
     },
     {
       "date": "2026-12-30",
+      "prices": {
+        "jbhifi": 1349
+      },
+      "bestPrice": 1349,
+      "rrp": 1499
+    },
+    {
+      "date": "2026-12-31",
       "prices": {
         "jbhifi": 1349
       },

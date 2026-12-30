@@ -1,6 +1,6 @@
 {
   "id": "lg-oled65b6psa",
-  "title": "LG 65\" OLED AI B6 4K Smart TV [2026]",
+  "title": "LG 65 OLED TV B6 4K AI 2026",
   "rrp": 3295,
   "points": [
     {
@@ -127,6 +127,15 @@
         "goodguys": 2461
       },
       "bestPrice": 2461,
+      "rrp": 3295
+    },
+    {
+      "date": "2026-12-31",
+      "prices": {
+        "jbhifi": 2795,
+        "goodguys": 2795
+      },
+      "bestPrice": 2795,
       "rrp": 3295
     }
   ]

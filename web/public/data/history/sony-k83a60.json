@@ -1,6 +1,6 @@
 {
   "id": "sony-k83a60",
-  "title": "Sony 83\" BRAVIA 6 OLED 4K HDR Google TV with Gemini [2026]",
+  "title": "Sony 83\" BRAVIA 6 OLED 4K HDR Google TV with Gemini",
   "rrp": 6995,
   "points": [
     {
@@ -170,6 +170,15 @@
       "prices": {
         "jbhifi": 4612,
         "goodguys": 4612
+      },
+      "bestPrice": 4612,
+      "rrp": 6995
+    },
+    {
+      "date": "2026-12-31",
+      "prices": {
+        "goodguys": 4612,
+        "jbhifi": 4695
       },
       "bestPrice": 4612,
       "rrp": 6995

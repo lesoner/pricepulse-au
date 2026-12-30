@@ -12,6 +12,16 @@
       },
       "bestPrice": 315,
       "rrp": 445
+    },
+    {
+      "date": "2026-12-31",
+      "prices": {
+        "goodguys": 315,
+        "officeworks": 317,
+        "jbhifi": 319
+      },
+      "bestPrice": 315,
+      "rrp": 445
     }
   ]
 }

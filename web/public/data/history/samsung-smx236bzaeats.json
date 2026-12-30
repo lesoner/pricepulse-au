@@ -1,6 +1,6 @@
 {
   "id": "samsung-smx236bzaeats",
-  "title": "Samsung Galaxy Tab A11+ 11\" 5G 256GB (Grey)",
+  "title": "Samsung Galaxy Tab A11+ 5G 8GB 256GB - Grey",
   "rrp": 699,
   "points": [
     {
@@ -206,6 +206,17 @@
         "jbhifi": 569,
         "samsung": 569,
         "goodguys": 569
+      },
+      "bestPrice": 557,
+      "rrp": 699
+    },
+    {
+      "date": "2026-12-31",
+      "prices": {
+        "officeworks": 557,
+        "samsung": 569,
+        "goodguys": 569,
+        "jbhifi": 699
       },
       "bestPrice": 557,
       "rrp": 699

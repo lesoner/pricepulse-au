@@ -1,7 +1,7 @@
 {
   "id": "lenovo-67edgac1au",
-  "title": "Lenovo Legion 27-2C 27\" Full HD 280Hz Curved Gaming Monitor",
-  "rrp": 349,
+  "title": "Legion 27-2c(A26270FG0)27Monitor-HDMI",
+  "rrp": 329,
   "points": [
     {
       "date": "2026-11-28",
@@ -192,6 +192,16 @@
       },
       "bestPrice": 247,
       "rrp": 349
+    },
+    {
+      "date": "2026-12-31",
+      "prices": {
+        "officeworks": 247,
+        "lenovo": 249,
+        "jbhifi": 349
+      },
+      "bestPrice": 247,
+      "rrp": 329
     }
   ]
 }

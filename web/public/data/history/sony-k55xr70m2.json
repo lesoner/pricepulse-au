@@ -1,6 +1,6 @@
 {
   "id": "sony-k55xr70m2",
-  "title": "Sony 55\" BRAVIA 7 II True RGB Mini-LED AI 4K Google TV [2026]",
+  "title": "Sony 55\" BRAVIA 7 II True RGB 4K AI Google TV with Gemini 2026",
   "rrp": 2995,
   "points": [
     {
@@ -170,6 +170,15 @@
       "prices": {
         "jbhifi": 2212,
         "goodguys": 2212
+      },
+      "bestPrice": 2212,
+      "rrp": 2995
+    },
+    {
+      "date": "2026-12-31",
+      "prices": {
+        "goodguys": 2212,
+        "jbhifi": 2295
       },
       "bestPrice": 2212,
       "rrp": 2995

@@ -1,6 +1,6 @@
 {
   "id": "lg-50qned80bsa",
-  "title": "LG 50\" QNED80B EVO AI Mini-LED 4K Smart TV [2026]",
+  "title": "LG 50\" QNED80B EVO AI Mini LED 4K Smart TV 2026",
   "rrp": 1195,
   "points": [
     {
@@ -127,6 +127,15 @@
         "jbhifi": 895
       },
       "bestPrice": 887,
+      "rrp": 1195
+    },
+    {
+      "date": "2026-12-31",
+      "prices": {
+        "jbhifi": 995,
+        "goodguys": 995
+      },
+      "bestPrice": 995,
       "rrp": 1195
     }
   ]

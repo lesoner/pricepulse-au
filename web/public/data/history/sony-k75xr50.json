@@ -1,6 +1,6 @@
 {
   "id": "sony-k75xr50",
-  "title": "Sony 75\" BRAVIA 5 4K HDR Mini LED Full Array Google TV [2025]",
+  "title": "Sony 75\" Bravia 5 4K Mini LED TV 2025",
   "rrp": 3495,
   "points": [
     {
@@ -296,6 +296,15 @@
       "prices": {
         "jbhifi": 2745,
         "goodguys": 2745
+      },
+      "bestPrice": 2745,
+      "rrp": 3495
+    },
+    {
+      "date": "2026-12-31",
+      "prices": {
+        "goodguys": 2745,
+        "jbhifi": 2795
       },
       "bestPrice": 2745,
       "rrp": 3495

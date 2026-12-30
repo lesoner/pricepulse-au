@@ -1,7 +1,7 @@
 {
   "id": "tcl-75x11l",
   "title": "TCL 75\" X11L Ultimate SQD-Mini LED Google TV with Gemini [2026]",
-  "rrp": 7995,
+  "rrp": 4995,
   "points": [
     {
       "date": "2026-11-28",
@@ -299,6 +299,15 @@
       },
       "bestPrice": 3995,
       "rrp": 7995
+    },
+    {
+      "date": "2026-12-31",
+      "prices": {
+        "jbhifi": 3995,
+        "goodguys": 7995
+      },
+      "bestPrice": 3995,
+      "rrp": 4995
     }
   ]
 }

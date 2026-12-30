@@ -1,7 +1,7 @@
 {
   "id": "spacetalk-st3ft1",
   "title": "Spacetalk Adventurer 2 4G Frost",
-  "rrp": 349,
+  "rrp": 344,
   "points": [
     {
       "date": "2026-12-24",
@@ -72,6 +72,16 @@
       },
       "bestPrice": 199,
       "rrp": 349
+    },
+    {
+      "date": "2026-12-31",
+      "prices": {
+        "officeworks": 199,
+        "goodguys": 199,
+        "jbhifi": 349
+      },
+      "bestPrice": 199,
+      "rrp": 344
     }
   ]
 }

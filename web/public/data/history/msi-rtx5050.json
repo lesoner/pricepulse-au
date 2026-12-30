@@ -1,7 +1,7 @@
 {
   "id": "msi-rtx5050",
   "title": "MSI Cyborg 15.6\" i5 16GB 512GB RTX5050 8GB Gaming Laptop",
-  "rrp": 2649,
+  "rrp": 2449,
   "points": [
     {
       "date": "2026-11-28",
@@ -195,6 +195,18 @@
       },
       "bestPrice": 1929,
       "rrp": 2649
+    },
+    {
+      "date": "2026-12-31",
+      "prices": {
+        "ple": 1499,
+        "centrecom": 1699,
+        "mwave": 1999,
+        "goodguys": 2099,
+        "jbhifi": 2649
+      },
+      "bestPrice": 1499,
+      "rrp": 2449
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "id": "msi-rtx5070",
   "title": "MSI Crosshair 16\" i7 16GB 1TB RTX5070 8GB Gaming Laptop",
-  "rrp": 4599,
+  "rrp": 3899,
   "points": [
     {
       "date": "2026-11-28",
@@ -217,6 +217,19 @@
       },
       "bestPrice": 1599,
       "rrp": 4599
+    },
+    {
+      "date": "2026-12-31",
+      "prices": {
+        "centrecom": 1599,
+        "mwave": 1599,
+        "ple": 2399,
+        "goodguys": 3149,
+        "officeworks": 3597,
+        "jbhifi": 4599
+      },
+      "bestPrice": 1599,
+      "rrp": 3899
     }
   ]
 }

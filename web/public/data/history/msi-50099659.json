@@ -1,7 +1,7 @@
 {
   "id": "msi-50099659",
   "title": "MSI Modern 14S 14\" Core 5 8GB 512GB Laptop",
-  "rrp": 1799,
+  "rrp": 1449,
   "points": [
     {
       "date": "2026-11-28",
@@ -164,6 +164,15 @@
       },
       "bestPrice": 1199,
       "rrp": 1799
+    },
+    {
+      "date": "2026-12-31",
+      "prices": {
+        "goodguys": 1199,
+        "jbhifi": 1799
+      },
+      "bestPrice": 1199,
+      "rrp": 1449
     }
   ]
 }

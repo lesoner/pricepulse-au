@@ -1,7 +1,7 @@
 {
   "id": "hisense-55u7sau",
   "title": "Hisense 55\" U7SAU Mini LED Hi-QLED 4K Smart AI TV [2026]",
-  "rrp": 1395,
+  "rrp": 1295,
   "points": [
     {
       "date": "2026-11-28",
@@ -299,6 +299,15 @@
       },
       "bestPrice": 944,
       "rrp": 1395
+    },
+    {
+      "date": "2026-12-31",
+      "prices": {
+        "jbhifi": 944,
+        "goodguys": 1395
+      },
+      "bestPrice": 944,
+      "rrp": 1295
     }
   ]
 }

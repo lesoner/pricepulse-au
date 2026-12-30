@@ -1,6 +1,6 @@
 {
   "id": "lenovo-83hh0005au",
-  "title": "Lenovo Duet 11\" WUXGA Chromebook Laptop (MTK838)[128GB/4GB]",
+  "title": "Lenovo Duet 11 11\" MTK 838 4GB 128GB eMMC Touch Chromebook",
   "rrp": 599,
   "points": [
     {
@@ -189,6 +189,16 @@
         "jbhifi": 389,
         "officeworks": 389,
         "goodguys": 449
+      },
+      "bestPrice": 389,
+      "rrp": 599
+    },
+    {
+      "date": "2026-12-31",
+      "prices": {
+        "officeworks": 389,
+        "goodguys": 449,
+        "jbhifi": 799
       },
       "bestPrice": 389,
       "rrp": 599

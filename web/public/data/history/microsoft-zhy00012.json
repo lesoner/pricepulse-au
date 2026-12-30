@@ -1,7 +1,7 @@
 {
   "id": "microsoft-zhy00012",
   "title": "Microsoft Surface Pro (11th Ed) Copilot+ PC 13\" X Plus 10 Core 16GB 512GB - Plat",
-  "rrp": 2399,
+  "rrp": 2199,
   "points": [
     {
       "date": "2026-12-17",
@@ -142,6 +142,16 @@
       },
       "bestPrice": 1397,
       "rrp": 2399
+    },
+    {
+      "date": "2026-12-31",
+      "prices": {
+        "officeworks": 1397,
+        "goodguys": 1447,
+        "jbhifi": 2399
+      },
+      "bestPrice": 1397,
+      "rrp": 2199
     }
   ]
 }

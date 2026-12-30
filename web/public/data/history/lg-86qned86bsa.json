@@ -1,6 +1,6 @@
 {
   "id": "lg-86qned86bsa",
-  "title": "LG 86\" QNED86B EVO AI Mini-LED 4K Smart TV [2026]",
+  "title": "LG 86\" QNED86B EVO AI Mini LED 4K Smart TV 2026",
   "rrp": 3995,
   "points": [
     {
@@ -167,6 +167,15 @@
     },
     {
       "date": "2026-12-30",
+      "prices": {
+        "jbhifi": 2866,
+        "goodguys": 2866
+      },
+      "bestPrice": 2866,
+      "rrp": 3995
+    },
+    {
+      "date": "2026-12-31",
       "prices": {
         "jbhifi": 2866,
         "goodguys": 2866

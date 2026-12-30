@@ -1,6 +1,6 @@
 {
   "id": "lenovo-68f6gacbau",
-  "title": "Lenovo Legion 34W-2C 34\" WQHD 240Hz Curved Gaming Monitor",
+  "title": "Lenovo Legion 34W-2c 34\" WQHD Curved Gaming Monitor",
   "rrp": 699,
   "points": [
     {
@@ -175,6 +175,15 @@
       "prices": {
         "jbhifi": 399,
         "goodguys": 399
+      },
+      "bestPrice": 399,
+      "rrp": 699
+    },
+    {
+      "date": "2026-12-31",
+      "prices": {
+        "goodguys": 399,
+        "jbhifi": 699
       },
       "bestPrice": 399,
       "rrp": 699

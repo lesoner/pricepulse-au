@@ -1,6 +1,6 @@
 {
   "id": "lenovo-83sx000nau",
-  "title": "Lenovo Chrome 14M8911 14\" WUXGA Chromebook (MTK540)[128GB/4GB]",
+  "title": "Lenovo IdeaPad Slim 3 14\" MTK540 4GB 128GB Chromebook",
   "rrp": 549,
   "points": [
     {
@@ -141,6 +141,16 @@
         "goodguys": 399
       },
       "bestPrice": 339,
+      "rrp": 549
+    },
+    {
+      "date": "2026-12-31",
+      "prices": {
+        "officeworks": 367,
+        "goodguys": 399,
+        "jbhifi": 649
+      },
+      "bestPrice": 367,
       "rrp": 549
     }
   ]

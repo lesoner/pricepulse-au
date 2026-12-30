@@ -1,6 +1,6 @@
 {
   "id": "microsoft-ep277854",
-  "title": "Microsoft Surface Laptop 13-Inch Snapdragon X2 Plus 512GB/24GB Black (2nd Edition)",
+  "title": "Microsoft Surface Laptop 13\" Snapdragon X2 Plus 6 Core 24GB 512GB - Graphite",
   "rrp": 2599,
   "points": [
     {
@@ -170,6 +170,15 @@
       "prices": {
         "jbhifi": 2199,
         "goodguys": 2199
+      },
+      "bestPrice": 2199,
+      "rrp": 2599
+    },
+    {
+      "date": "2026-12-31",
+      "prices": {
+        "goodguys": 2199,
+        "jbhifi": 2599
       },
       "bestPrice": 2199,
       "rrp": 2599

@@ -1,6 +1,6 @@
 {
   "id": "lg-65qned90bsa",
-  "title": "LG 65\" QNED90B EVO AI Mini-LED 4K Smart TV [2026]",
+  "title": "LG 65\" QNED90B EVO AI MINI LED 4K SMART TV 2026",
   "rrp": 2195,
   "points": [
     {
@@ -127,6 +127,15 @@
         "goodguys": 1671
       },
       "bestPrice": 1671,
+      "rrp": 2195
+    },
+    {
+      "date": "2026-12-31",
+      "prices": {
+        "goodguys": 1895,
+        "jbhifi": 2195
+      },
+      "bestPrice": 1895,
       "rrp": 2195
     }
   ]

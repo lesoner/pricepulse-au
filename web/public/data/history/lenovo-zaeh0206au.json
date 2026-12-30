@@ -1,7 +1,7 @@
 {
   "id": "lenovo-zaeh0206au",
-  "title": "Lenovo Tab TB311FU 10\" WUXGA 64GB Tablet",
-  "rrp": 349,
+  "title": "Lenovo Tab 10\" 4GB 64GB Tablet",
+  "rrp": 299,
   "points": [
     {
       "date": "2026-11-28",
@@ -332,6 +332,16 @@
       },
       "bestPrice": 227,
       "rrp": 349
+    },
+    {
+      "date": "2026-12-31",
+      "prices": {
+        "officeworks": 227,
+        "goodguys": 229,
+        "jbhifi": 349
+      },
+      "bestPrice": 227,
+      "rrp": 299
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "id": "microsoft-ep259511",
-  "title": "Microsoft Surface Laptop 13.8-inch Snapdragon X2 Elite 512GB/16GB Jade (8th Edition)",
+  "title": "Microsoft Surface Laptop 13.8\" Snapdragon X2 Elite 12 Core 16GB 512GB 8th Edition - Jade",
   "rrp": 2899,
   "points": [
     {
@@ -170,6 +170,15 @@
       "prices": {
         "jbhifi": 1999,
         "goodguys": 1999
+      },
+      "bestPrice": 1999,
+      "rrp": 2899
+    },
+    {
+      "date": "2026-12-31",
+      "prices": {
+        "goodguys": 1999,
+        "jbhifi": 2899
       },
       "bestPrice": 1999,
       "rrp": 2899

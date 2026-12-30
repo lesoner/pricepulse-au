@@ -1,6 +1,6 @@
 {
   "id": "jbl-780nc",
-  "title": "JBL Tune 780NC Wireless Over-Ear Noise Cancelling Headphones (Black)",
+  "title": "JBL Live 780NC Wireless Over-Ear Noise Cancelling Headphones - Black",
   "rrp": 299,
   "points": [
     {
@@ -298,6 +298,15 @@
         "goodguys": 175
       },
       "bestPrice": 149,
+      "rrp": 299
+    },
+    {
+      "date": "2026-12-31",
+      "prices": {
+        "goodguys": 175,
+        "jbhifi": 229
+      },
+      "bestPrice": 175,
       "rrp": 299
     }
   ]

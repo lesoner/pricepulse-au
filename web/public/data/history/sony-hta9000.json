@@ -1,6 +1,6 @@
 {
   "id": "sony-hta9000",
-  "title": "Sony BRAVIA HTA9000 Theatre Bar 9 Soundbar",
+  "title": "Sony Bravia Bar 9",
   "rrp": 1799,
   "points": [
     {
@@ -170,6 +170,15 @@
       "prices": {
         "jbhifi": 1199,
         "goodguys": 1199
+      },
+      "bestPrice": 1199,
+      "rrp": 1799
+    },
+    {
+      "date": "2026-12-31",
+      "prices": {
+        "goodguys": 1199,
+        "jbhifi": 1299
       },
       "bestPrice": 1199,
       "rrp": 1799

@@ -1,7 +1,7 @@
 {
   "id": "lenovo-68f3gacbau",
-  "title": "Lenovo LOQ 27Q-10 27\" QHD 180Hz Fast IPS Gaming Monitor",
-  "rrp": 299,
+  "title": "Lenovo LOQ 27Q-10 27\" QHD Gaming Monitor",
+  "rrp": 399,
   "points": [
     {
       "date": "2026-11-28",
@@ -211,6 +211,18 @@
       },
       "bestPrice": 197,
       "rrp": 299
+    },
+    {
+      "date": "2026-12-31",
+      "prices": {
+        "officeworks": 197,
+        "centrecom": 199,
+        "lenovo": 199,
+        "goodguys": 229,
+        "jbhifi": 299
+      },
+      "bestPrice": 197,
+      "rrp": 399
     }
   ]
 }

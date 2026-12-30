@@ -1,6 +1,6 @@
 {
   "id": "lenovo-68f1gacbau",
-  "title": "Lenovo LOQ 24-10 23.8\" FHD 200Hz Gaming Monitor",
+  "title": "Lenovo LOQ 24-10 24\" FHD Gaming Monitor",
   "rrp": 199,
   "points": [
     {
@@ -208,6 +208,17 @@
         "lenovo": 129,
         "goodguys": 129,
         "jbhifi": 139
+      },
+      "bestPrice": 99,
+      "rrp": 199
+    },
+    {
+      "date": "2026-12-31",
+      "prices": {
+        "centrecom": 99,
+        "lenovo": 129,
+        "goodguys": 129,
+        "jbhifi": 199
       },
       "bestPrice": 99,
       "rrp": 199
