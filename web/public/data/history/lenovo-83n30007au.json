@@ -1,7 +1,7 @@
 {
   "id": "lenovo-83n30007au",
   "title": "Lenovo IdeaPad Slim 3 15.3\" Copilot+ PC 16GB 512GB Laptop",
-  "rrp": 1499,
+  "rrp": 1299,
   "points": [
     {
       "date": "2026-11-28",
@@ -129,11 +129,10 @@
       "date": "2026-12-30",
       "prices": {
         "jbhifi": 769,
-        "goodguys": 1099,
-        "centrecom": 1199
+        "goodguys": 1099
       },
       "bestPrice": 769,
-      "rrp": 1499
+      "rrp": 1299
     }
   ]
 }
