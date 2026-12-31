@@ -283,6 +283,16 @@
       },
       "bestPrice": 798,
       "rrp": 899.95
+    },
+    {
+      "date": "2027-01-01",
+      "prices": {
+        "officeworks": 798,
+        "camerahouse": 799,
+        "teds": 849.95
+      },
+      "bestPrice": 798,
+      "rrp": 899.95
     }
   ]
 }

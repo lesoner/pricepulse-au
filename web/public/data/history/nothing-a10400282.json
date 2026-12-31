@@ -1,7 +1,7 @@
 {
   "id": "nothing-a10400282",
-  "title": "NOTHING Phone (4a) 5G 8+128GB (Black)",
-  "rrp": 649,
+  "title": "Nothing Phone (4a) 128GB Black",
+  "rrp": 849,
   "points": [
     {
       "date": "2026-11-28",
@@ -191,6 +191,15 @@
       },
       "bestPrice": 529,
       "rrp": 649
+    },
+    {
+      "date": "2027-01-01",
+      "prices": {
+        "goodguys": 539,
+        "jbhifi": 699
+      },
+      "bestPrice": 539,
+      "rrp": 849
     }
   ]
 }

@@ -218,6 +218,15 @@
       },
       "bestPrice": 3266,
       "rrp": 5295
+    },
+    {
+      "date": "2027-01-01",
+      "prices": {
+        "jbhifi": 3266,
+        "goodguys": 3266
+      },
+      "bestPrice": 3266,
+      "rrp": 5295
     }
   ]
 }

@@ -263,6 +263,15 @@
       },
       "bestPrice": 137,
       "rrp": 159
+    },
+    {
+      "date": "2027-01-01",
+      "prices": {
+        "jbhifi": 137,
+        "teds": 159.95
+      },
+      "bestPrice": 137,
+      "rrp": 159
     }
   ]
 }

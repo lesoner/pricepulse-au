@@ -1,6 +1,6 @@
 {
   "id": "sonos-e10g1au1",
-  "title": "Sonos Era 100 Smart Speaker (White)",
+  "title": "Sonos Era 100 - White",
   "rrp": 319,
   "points": [
     {
@@ -179,6 +179,15 @@
       "prices": {
         "jbhifi": 277,
         "goodguys": 277
+      },
+      "bestPrice": 277,
+      "rrp": 319
+    },
+    {
+      "date": "2027-01-01",
+      "prices": {
+        "goodguys": 277,
+        "jbhifi": 319
       },
       "bestPrice": 277,
       "rrp": 319

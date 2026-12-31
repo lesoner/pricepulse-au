@@ -1,6 +1,6 @@
 {
   "id": "sonos-five1au1blk",
-  "title": "Sonos Five Wireless Speaker (Black)",
+  "title": "Sonos Five Black",
   "rrp": 899,
   "points": [
     {
@@ -179,6 +179,15 @@
       "prices": {
         "jbhifi": 697,
         "goodguys": 697
+      },
+      "bestPrice": 697,
+      "rrp": 899
+    },
+    {
+      "date": "2027-01-01",
+      "prices": {
+        "goodguys": 697,
+        "jbhifi": 899
       },
       "bestPrice": 697,
       "rrp": 899

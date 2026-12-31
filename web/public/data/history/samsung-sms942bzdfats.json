@@ -194,6 +194,14 @@
       },
       "bestPrice": 1549,
       "rrp": 1949
+    },
+    {
+      "date": "2027-01-01",
+      "prices": {
+        "samsung": 1549
+      },
+      "bestPrice": 1549,
+      "rrp": 1949
     }
   ]
 }

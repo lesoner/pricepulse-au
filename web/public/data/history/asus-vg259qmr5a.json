@@ -11,6 +11,15 @@
       },
       "bestPrice": 199,
       "rrp": 299
+    },
+    {
+      "date": "2027-01-01",
+      "prices": {
+        "pccasegear": 199,
+        "ple": 199
+      },
+      "bestPrice": 199,
+      "rrp": 299
     }
   ]
 }

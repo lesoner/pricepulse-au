@@ -186,6 +186,14 @@
       },
       "bestPrice": 1499.6,
       "rrp": 3749
+    },
+    {
+      "date": "2027-01-01",
+      "prices": {
+        "lenovo-outlet": 1499.6
+      },
+      "bestPrice": 1499.6,
+      "rrp": 3749
     }
   ]
 }

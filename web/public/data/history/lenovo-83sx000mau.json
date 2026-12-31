@@ -1,6 +1,6 @@
 {
   "id": "lenovo-83sx000mau",
-  "title": "Lenovo Chrome 14M8911 14\" WUXGA Touch Chromebook (MTK540)[128GB/8GB]",
+  "title": "Lenovo IdeaPad Slim 3 14\" MTK540 8GB 128GB Touch Chromebook",
   "rrp": 649,
   "points": [
     {
@@ -199,6 +199,16 @@
         "jbhifi": 449,
         "goodguys": 449,
         "officeworks": 467
+      },
+      "bestPrice": 449,
+      "rrp": 649
+    },
+    {
+      "date": "2027-01-01",
+      "prices": {
+        "goodguys": 449,
+        "officeworks": 467,
+        "jbhifi": 799
       },
       "bestPrice": 449,
       "rrp": 649
