@@ -6,7 +6,8 @@
     {
       "date": "2026-12-31",
       "prices": {
-        "samsung": 1199
+        "samsung": 1199,
+        "ple": 1349
       },
       "bestPrice": 1199,
       "rrp": 1599

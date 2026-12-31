@@ -1,7 +1,7 @@
 {
   "id": "sigma-emount",
   "title": "Sigma 30mm f/1.4 DC DN Contemporary Lens - Sony E-Mount",
-  "rrp": 1099.95,
+  "rrp": 539,
   "points": [
     {
       "date": "2026-12-21",
@@ -103,11 +103,10 @@
       "date": "2026-12-31",
       "prices": {
         "camerahouse": 399,
-        "jbhifi": 529,
-        "teds": 934.96
+        "jbhifi": 529
       },
       "bestPrice": 399,
-      "rrp": 1099.95
+      "rrp": 539
     }
   ]
 }

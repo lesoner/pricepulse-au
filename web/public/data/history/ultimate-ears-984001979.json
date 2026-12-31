@@ -222,11 +222,12 @@
     {
       "date": "2026-12-31",
       "prices": {
+        "centrecom": 99,
         "goodguys": 167,
         "jbhifi": 169,
         "officeworks": 225
       },
-      "bestPrice": 167,
+      "bestPrice": 99,
       "rrp": 229
     }
   ]

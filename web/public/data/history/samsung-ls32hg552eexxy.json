@@ -221,6 +221,7 @@
       "date": "2026-12-31",
       "prices": {
         "mwave": 240.96,
+        "ple": 249,
         "samsung": 249,
         "jbhifi": 479
       },

@@ -173,6 +173,7 @@
     {
       "date": "2026-12-31",
       "prices": {
+        "ple": 349,
         "samsung": 349
       },
       "bestPrice": 349,
