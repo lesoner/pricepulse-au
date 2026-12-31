@@ -1,7 +1,7 @@
 {
   "id": "tcl-s55h",
-  "title": "TCL S55H 2.1ch Dolby Atmos Soundbar with Wireless Subwoofer",
-  "rrp": 299,
+  "title": "TCL 2.1 Ch Dolby Atmos 220W Soundbar",
+  "rrp": 249,
   "points": [
     {
       "date": "2026-11-28",
@@ -173,6 +173,15 @@
       },
       "bestPrice": 199,
       "rrp": 299
+    },
+    {
+      "date": "2026-12-31",
+      "prices": {
+        "goodguys": 198,
+        "jbhifi": 249
+      },
+      "bestPrice": 198,
+      "rrp": 249
     }
   ]
 }

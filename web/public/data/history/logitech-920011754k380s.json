@@ -359,12 +359,12 @@
     {
       "date": "2026-12-31",
       "prices": {
-        "officeworks": 48,
         "jbhifi": 49,
         "goodguys": 49,
-        "centrecom": 59
+        "centrecom": 59,
+        "officeworks": 89
       },
-      "bestPrice": 48,
+      "bestPrice": 49,
       "rrp": 89
     }
   ]

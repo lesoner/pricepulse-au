@@ -1,7 +1,7 @@
 {
   "id": "jbl-895994",
   "title": "JBL Live Beam 4 TWS Adaptive Noise Cancelling Earbuds (Green)",
-  "rrp": 219,
+  "rrp": 199,
   "points": [
     {
       "date": "2026-12-03",
@@ -218,6 +218,14 @@
       },
       "bestPrice": 199,
       "rrp": 219
+    },
+    {
+      "date": "2026-12-31",
+      "prices": {
+        "jbhifi": 179
+      },
+      "bestPrice": 179,
+      "rrp": 199
     }
   ]
 }

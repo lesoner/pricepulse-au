@@ -1,6 +1,6 @@
 {
   "id": "hisense-85ur9sau",
-  "title": "Hisense 85\" UR9SAU RGB 4K MiniLED 180Hz TV 2026",
+  "title": "Hisense 85\" UR9SAU ULED 4K UHD RGB Mini-LED Smart TV [2026]",
   "rrp": 6995,
   "points": [
     {
@@ -303,10 +303,10 @@
     {
       "date": "2026-12-31",
       "prices": {
-        "goodguys": 3877,
-        "jbhifi": 6995
+        "jbhifi": 3381,
+        "goodguys": 3877
       },
-      "bestPrice": 3877,
+      "bestPrice": 3381,
       "rrp": 6995
     }
   ]

@@ -1,7 +1,7 @@
 {
   "id": "sony-kd32w830k",
   "title": "Sony 32\" W830K BRAVIA LED HDR Google TV",
-  "rrp": 495,
+  "rrp": 477,
   "points": [
     {
       "date": "2026-11-28",
@@ -47,6 +47,15 @@
       },
       "bestPrice": 399,
       "rrp": 495
+    },
+    {
+      "date": "2026-12-31",
+      "prices": {
+        "jbhifi": 349,
+        "officeworks": 349
+      },
+      "bestPrice": 349,
+      "rrp": 477
     }
   ]
 }

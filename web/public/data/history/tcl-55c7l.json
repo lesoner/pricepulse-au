@@ -1,6 +1,6 @@
 {
   "id": "tcl-55c7l",
-  "title": "TCL 55\" C7L SQD-Mini LED 4K UHD Google TV with Gemini [2026]",
+  "title": "TCL 55\" C7L Premium SQD-MINI LED Google TV with Gemini 2026",
   "rrp": 1795,
   "points": [
     {
@@ -298,6 +298,15 @@
         "jbhifi": 1088
       },
       "bestPrice": 1087,
+      "rrp": 1795
+    },
+    {
+      "date": "2026-12-31",
+      "prices": {
+        "jbhifi": 1395,
+        "goodguys": 1395
+      },
+      "bestPrice": 1395,
       "rrp": 1795
     }
   ]

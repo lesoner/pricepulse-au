@@ -1,6 +1,6 @@
 {
   "id": "tcl-50p7ls",
-  "title": "TCL 50\" P7LS QLED 4K UHD Google TV with Gemini [2026]",
+  "title": "TCL 50\" P7LS QLED Google TV with Gemini 2026",
   "rrp": 795,
   "points": [
     {
@@ -298,6 +298,15 @@
         "goodguys": 645
       },
       "bestPrice": 645,
+      "rrp": 795
+    },
+    {
+      "date": "2026-12-31",
+      "prices": {
+        "jbhifi": 695,
+        "goodguys": 699
+      },
+      "bestPrice": 695,
       "rrp": 795
     }
   ]

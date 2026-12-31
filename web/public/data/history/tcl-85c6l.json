@@ -1,6 +1,6 @@
 {
   "id": "tcl-85c6l",
-  "title": "TCL 85\" C6L QD-Mini LED 4K UHD Google TV with Gemini [2026]",
+  "title": "TCL 85\" C6L QD-MINI LED Google TV with Gemini 2026",
   "rrp": 2795,
   "points": [
     {
@@ -298,6 +298,15 @@
         "jbhifi": 1887
       },
       "bestPrice": 1886,
+      "rrp": 2795
+    },
+    {
+      "date": "2026-12-31",
+      "prices": {
+        "jbhifi": 2595,
+        "goodguys": 2595
+      },
+      "bestPrice": 2595,
       "rrp": 2795
     }
   ]
