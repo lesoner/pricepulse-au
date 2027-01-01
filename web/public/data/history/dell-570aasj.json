@@ -133,6 +133,16 @@
       },
       "bestPrice": 10,
       "rrp": 15
+    },
+    {
+      "date": "2027-01-02",
+      "prices": {
+        "centrecom": 10,
+        "goodguys": 10,
+        "jbhifi": 17
+      },
+      "bestPrice": 10,
+      "rrp": 15
     }
   ]
 }

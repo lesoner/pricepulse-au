@@ -249,6 +249,15 @@
       },
       "bestPrice": 349,
       "rrp": 439
+    },
+    {
+      "date": "2027-01-02",
+      "prices": {
+        "jbhifi": 349,
+        "ple": 349
+      },
+      "bestPrice": 349,
+      "rrp": 439
     }
   ]
 }

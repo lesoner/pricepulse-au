@@ -1,6 +1,6 @@
 {
   "id": "samsung-hwb650fxy",
-  "title": "Samsung 3.1ch Soundbar",
+  "title": "B-series Soundbar HW-B650F 3.1 ch Subwoofer",
   "rrp": 599,
   "points": [
     {
@@ -241,6 +241,17 @@
         "jbhifi": 399,
         "samsung": 399,
         "goodguys": 399
+      },
+      "bestPrice": 398,
+      "rrp": 599
+    },
+    {
+      "date": "2027-01-02",
+      "prices": {
+        "officeworks": 398,
+        "samsung": 399,
+        "jbhifi": 599,
+        "goodguys": 599
       },
       "bestPrice": 398,
       "rrp": 599

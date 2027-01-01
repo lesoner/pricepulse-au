@@ -1,6 +1,6 @@
 {
   "id": "samsung-hwqs700fxy",
-  "title": "Samsung 3.1.2ch Dolby Atmos Soundbar",
+  "title": "Q-series Soundbar HW-QS700F 3.1.2 ch Subwoofer",
   "rrp": 999,
   "points": [
     {
@@ -221,6 +221,16 @@
         "samsung": 699
       },
       "bestPrice": 594,
+      "rrp": 999
+    },
+    {
+      "date": "2027-01-02",
+      "prices": {
+        "samsung": 699,
+        "jbhifi": 999,
+        "goodguys": 999
+      },
+      "bestPrice": 699,
       "rrp": 999
     }
   ]

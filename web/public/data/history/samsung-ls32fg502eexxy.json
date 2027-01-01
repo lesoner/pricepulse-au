@@ -226,6 +226,18 @@
       },
       "bestPrice": 265.05,
       "rrp": 599
+    },
+    {
+      "date": "2027-01-02",
+      "prices": {
+        "mwave": 265.05,
+        "pccasegear": 349,
+        "ple": 349,
+        "samsung": 349,
+        "jbhifi": 479
+      },
+      "bestPrice": 265.05,
+      "rrp": 599
     }
   ]
 }

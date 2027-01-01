@@ -128,6 +128,15 @@
       },
       "bestPrice": 45,
       "rrp": 69
+    },
+    {
+      "date": "2027-01-02",
+      "prices": {
+        "goodguys": 45,
+        "mwave": 48
+      },
+      "bestPrice": 45,
+      "rrp": 69
     }
   ]
 }

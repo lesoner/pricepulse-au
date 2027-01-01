@@ -124,6 +124,15 @@
       },
       "bestPrice": 20,
       "rrp": 29
+    },
+    {
+      "date": "2027-01-02",
+      "prices": {
+        "centrecom": 10,
+        "goodguys": 20
+      },
+      "bestPrice": 10,
+      "rrp": 29
     }
   ]
 }

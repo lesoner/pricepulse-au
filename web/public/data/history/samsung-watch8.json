@@ -1,7 +1,7 @@
 {
   "id": "samsung-watch8",
-  "title": "Samsung Galaxy Watch8  LTE 44mm (Graphite)",
-  "rrp": 799,
+  "title": "Samsung Galaxy Watch8  Classic 46mm (White)",
+  "rrp": 999,
   "points": [
     {
       "date": "2026-11-28",
@@ -343,6 +343,16 @@
       },
       "bestPrice": 396,
       "rrp": 799
+    },
+    {
+      "date": "2027-01-02",
+      "prices": {
+        "jbhifi": 449,
+        "officeworks": 647,
+        "goodguys": 649
+      },
+      "bestPrice": 449,
+      "rrp": 999
     }
   ]
 }

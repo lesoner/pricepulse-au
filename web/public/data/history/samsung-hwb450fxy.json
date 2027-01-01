@@ -1,6 +1,6 @@
 {
   "id": "samsung-hwb450fxy",
-  "title": "Samsung 2.1ch Soundbar",
+  "title": "B-series Soundbar HW-B450F 2.1 ch Subwoofer",
   "rrp": 449,
   "points": [
     {
@@ -196,6 +196,16 @@
         "jbhifi": 299,
         "samsung": 299,
         "goodguys": 299
+      },
+      "bestPrice": 299,
+      "rrp": 449
+    },
+    {
+      "date": "2027-01-02",
+      "prices": {
+        "samsung": 299,
+        "jbhifi": 449,
+        "goodguys": 449
       },
       "bestPrice": 299,
       "rrp": 449
