@@ -1,7 +1,7 @@
 {
   "id": "lenovo-68f5gacbau",
   "title": "Legion 32Q-2c(G26315QG0)31.5Monitor-HDMI",
-  "rrp": 599,
+  "rrp": 109998.9,
   "points": [
     {
       "date": "2026-12-01",
@@ -272,6 +272,16 @@
       },
       "bestPrice": 369,
       "rrp": 599
+    },
+    {
+      "date": "2027-01-01",
+      "prices": {
+        "lenovo": 369,
+        "jbhifi": 499,
+        "officeworks": 499
+      },
+      "bestPrice": 369,
+      "rrp": 109998.9
     }
   ]
 }

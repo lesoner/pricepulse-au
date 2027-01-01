@@ -231,10 +231,10 @@
     {
       "date": "2027-01-01",
       "prices": {
-        "officeworks": 29,
-        "jbhifi": 29.95
+        "jbhifi": 29.95,
+        "officeworks": 64
       },
-      "bestPrice": 29,
+      "bestPrice": 29.95,
       "rrp": 38
     }
   ]

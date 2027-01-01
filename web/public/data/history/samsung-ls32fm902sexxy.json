@@ -156,11 +156,11 @@
     {
       "date": "2027-01-01",
       "prices": {
-        "officeworks": 1797,
         "samsung": 1999,
+        "officeworks": 2497,
         "jbhifi": 2499
       },
-      "bestPrice": 1797,
+      "bestPrice": 1999,
       "rrp": 2499
     }
   ]
