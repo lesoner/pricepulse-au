@@ -1,7 +1,7 @@
 {
   "id": "lenovo-f0hmx00br1",
   "title": "Refurbished - IdeaCentre AIO i (27\", Gen 9)",
-  "rrp": 1599,
+  "rrp": 1209,
   "points": [
     {
       "date": "2026-12-21",
@@ -102,11 +102,10 @@
     {
       "date": "2027-01-02",
       "prices": {
-        "lenovo-outlet": 604.5,
-        "centrecom": 1247
+        "lenovo-outlet": 604.5
       },
       "bestPrice": 604.5,
-      "rrp": 1599
+      "rrp": 1209
     }
   ]
 }
