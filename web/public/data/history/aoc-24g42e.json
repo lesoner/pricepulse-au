@@ -259,6 +259,7 @@
     {
       "date": "2027-01-02",
       "prices": {
+        "centrecom": 119,
         "jbhifi": 119,
         "ple": 119
       },

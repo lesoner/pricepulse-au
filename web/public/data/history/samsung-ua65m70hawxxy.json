@@ -1,7 +1,7 @@
 {
   "id": "samsung-ua65m70hawxxy",
   "title": "Samsung 65\" M70H Mini LED 4K Smart TV 2026",
-  "rrp": 1299,
+  "rrp": 1295,
   "points": [
     {
       "date": "2026-11-28",
@@ -213,12 +213,12 @@
     {
       "date": "2027-01-02",
       "prices": {
-        "samsung": 896,
         "jbhifi": 1212,
-        "goodguys": 1212
+        "goodguys": 1212,
+        "samsung": 1299
       },
-      "bestPrice": 896,
-      "rrp": 1299
+      "bestPrice": 1212,
+      "rrp": 1295
     }
   ]
 }

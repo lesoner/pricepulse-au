@@ -230,6 +230,7 @@
     {
       "date": "2027-01-02",
       "prices": {
+        "centrecom": 249,
         "mwave": 249,
         "ple": 249
       },

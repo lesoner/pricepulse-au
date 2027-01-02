@@ -1,7 +1,7 @@
 {
   "id": "canon-r50vb",
   "title": "Canon EOS R50 V Mirrorless Vlog Camera [Body Only]",
-  "rrp": 1199.95,
+  "rrp": 1169,
   "points": [
     {
       "date": "2026-12-17",
@@ -167,11 +167,11 @@
       "date": "2027-01-02",
       "prices": {
         "camerahouse": 899,
-        "teds": 899.96,
-        "jbhifi": 994
+        "jbhifi": 994,
+        "teds": 999.95
       },
       "bestPrice": 899,
-      "rrp": 1199.95
+      "rrp": 1169
     }
   ]
 }

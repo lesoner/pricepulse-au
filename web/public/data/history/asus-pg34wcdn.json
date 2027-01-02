@@ -36,6 +36,7 @@
     {
       "date": "2027-01-02",
       "prices": {
+        "centrecom": 1799,
         "mwave": 1799,
         "pccasegear": 1799,
         "ple": 1799

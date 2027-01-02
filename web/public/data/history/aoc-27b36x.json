@@ -1,7 +1,7 @@
 {
   "id": "aoc-27b36x",
   "title": "AOC 27B36X - 27\" 1080p 144Hz IPS Monitor",
-  "rrp": 174,
+  "rrp": 199,
   "points": [
     {
       "date": "2026-12-15",
@@ -190,10 +190,11 @@
       "prices": {
         "mwave": 115,
         "pccasegear": 115,
-        "ple": 115
+        "ple": 115,
+        "centrecom": 159
       },
       "bestPrice": 115,
-      "rrp": 174
+      "rrp": 199
     }
   ]
 }

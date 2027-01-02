@@ -1,7 +1,7 @@
 {
   "id": "samsung-mra75r95hawxxy",
   "title": "Samsung 75\" R95H Micro RGB 4K Smart AI TV [2026]",
-  "rrp": 7999,
+  "rrp": 7995,
   "points": [
     {
       "date": "2026-11-28",
@@ -227,11 +227,11 @@
       "date": "2027-01-02",
       "prices": {
         "jbhifi": 4476,
-        "samsung": 4476,
-        "goodguys": 4476
+        "goodguys": 4476,
+        "samsung": 7999
       },
       "bestPrice": 4476,
-      "rrp": 7999
+      "rrp": 7995
     }
   ]
 }

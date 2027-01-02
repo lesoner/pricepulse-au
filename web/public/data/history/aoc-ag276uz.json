@@ -170,10 +170,11 @@
     {
       "date": "2027-01-02",
       "prices": {
+        "centrecom": 769,
         "jbhifi": 799,
         "ple": 799
       },
-      "bestPrice": 799,
+      "bestPrice": 769,
       "rrp": 999
     }
   ]

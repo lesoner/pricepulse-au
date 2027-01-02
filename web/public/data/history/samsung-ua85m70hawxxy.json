@@ -1,7 +1,7 @@
 {
   "id": "samsung-ua85m70hawxxy",
   "title": "Samsung 85\" M70H Mini LED 4K Smart TV 2026",
-  "rrp": 2499,
+  "rrp": 2495,
   "points": [
     {
       "date": "2026-11-28",
@@ -216,12 +216,12 @@
     {
       "date": "2027-01-02",
       "prices": {
-        "samsung": 1808,
         "goodguys": 1808,
-        "jbhifi": 2261
+        "jbhifi": 2261,
+        "samsung": 2499
       },
       "bestPrice": 1808,
-      "rrp": 2499
+      "rrp": 2495
     }
   ]
 }

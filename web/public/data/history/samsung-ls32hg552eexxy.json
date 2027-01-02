@@ -243,6 +243,7 @@
       "date": "2027-01-02",
       "prices": {
         "mwave": 240.96,
+        "centrecom": 249,
         "ple": 249,
         "samsung": 249,
         "jbhifi": 479
