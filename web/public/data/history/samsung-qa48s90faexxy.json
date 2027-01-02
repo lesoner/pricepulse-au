@@ -326,6 +326,15 @@
       },
       "bestPrice": 1695,
       "rrp": 2499
+    },
+    {
+      "date": "2027-01-03",
+      "prices": {
+        "goodguys": 1695,
+        "samsung": 1799
+      },
+      "bestPrice": 1695,
+      "rrp": 2499
     }
   ]
 }

@@ -292,6 +292,16 @@
       },
       "bestPrice": 369,
       "rrp": 109998.9
+    },
+    {
+      "date": "2027-01-03",
+      "prices": {
+        "lenovo": 369,
+        "jbhifi": 499,
+        "officeworks": 499
+      },
+      "bestPrice": 369,
+      "rrp": 109998.9
     }
   ]
 }

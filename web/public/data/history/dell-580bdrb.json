@@ -1,7 +1,7 @@
 {
   "id": "dell-580bdrb",
   "title": "Dell Pro 5 Wireless Keyboard (Black)",
-  "rrp": 69,
+  "rrp": 49,
   "points": [
     {
       "date": "2026-11-28",
@@ -153,6 +153,16 @@
       },
       "bestPrice": 35,
       "rrp": 69
+    },
+    {
+      "date": "2027-01-03",
+      "prices": {
+        "mwave": 24.95,
+        "goodguys": 35,
+        "jbhifi": 59
+      },
+      "bestPrice": 24.95,
+      "rrp": 49
     }
   ]
 }

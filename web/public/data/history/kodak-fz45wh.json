@@ -122,6 +122,16 @@
       },
       "bestPrice": 178,
       "rrp": 220
+    },
+    {
+      "date": "2027-01-03",
+      "prices": {
+        "officeworks": 178,
+        "camerahouse": 199,
+        "jbhifi": 219
+      },
+      "bestPrice": 178,
+      "rrp": 220
     }
   ]
 }

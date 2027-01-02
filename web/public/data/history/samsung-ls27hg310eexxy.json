@@ -1,7 +1,7 @@
 {
   "id": "samsung-ls27hg310eexxy",
   "title": "27\" Essential G3 G31H FHD 144Hz Gaming Monitor",
-  "rrp": 235,
+  "rrp": 199,
   "points": [
     {
       "date": "2026-11-28",
@@ -114,6 +114,16 @@
       },
       "bestPrice": 139,
       "rrp": 235
+    },
+    {
+      "date": "2027-01-03",
+      "prices": {
+        "officeworks": 139,
+        "samsung": 139,
+        "jbhifi": 229
+      },
+      "bestPrice": 139,
+      "rrp": 199
     }
   ]
 }
